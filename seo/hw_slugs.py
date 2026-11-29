@@ -34,6 +34,7 @@ SLUGS = {
     "孟德尔": "mendel",
     "帕斯卡": "pascal",
     "王安石": "wang-anshi",
+    "刘备": "liu-bei",
     "卡夫卡": "kafka",
     "大癫狂": "popular-delusions",
     "托尔斯坦·凡勃伦": "veblen",

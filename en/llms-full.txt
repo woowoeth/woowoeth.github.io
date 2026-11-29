@@ -1,7 +1,7 @@
-# OurWord — 226 people and books on how the world actually works, across 2,600 years
+# OurWord — 227 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 226 entrys.
+# Full corpus, plain text. 227 entrys.
 
 ========================================================================
 ## Albert Einstein
@@ -849,7 +849,7 @@ Put forward ability alone, and I will use it. If only blameless men could serve,
 Liu Bang — Two ways of holding people: Liu Bang gave away money and trust, Cao Cao built rules and screened for ability. Han Feizi — The theory and its practitioner. Han Feizi wrote the system down; cutting his hair in place of his head is that system demonstrated on the man at the top. Duke Wen of Jin — Both faced people who had wavered. After Guandu, Cao Cao found letters his own officers had sent the enemy and burned them unread, clearing a whole group at once. Duke Wen faced them one at a time at his door, the man who had hunted him and the servant who ran off with his stores. He shut the door first, and opened it once they had made their case.
 
 ### Further
-Liu Bang Sun Tzu Han Feizi Sima Yi Guan Zhong Zhuge Liang Shang Yang Zhu Yuanzhang The Comprehensive Mirror Guo Jia Machiavelli Duke Wen of Jin
+Liu Bang Sun Tzu Han Feizi Sima Yi Guan Zhong Zhuge Liang Shang Yang Zhu Yuanzhang The Comprehensive Mirror Guo Jia Machiavelli Duke Wen of Jin Liu Bei
 
 ========================================================================
 ## Carl Jung
@@ -4076,10 +4076,44 @@ The next time you hire, write down two answers before the offer goes out: what i
 In the tent, settling a victory a thousand miles off, Zhang Liang beats me. These three are exceptional men, and I could use them. Scatter wealth and people gather. Hoard it and they scatter.
 
 ### Q: What should I read alongside?
-Xiang Yu — Both came out of the same collapse. Liu Bang gave things away and won the empire; Xiang Yu held on to everything and won the legend. Cao Cao — Two masters of using people, working from opposite ends: Liu Bang through generosity, Cao Cao through system. Zhu Yuanzhang — Two emperors from the bottom, opposite policies on the men who got them there: Liu Bang scattered wealth to hold them, Zhu Yuanzhang killed them to be safe. Liu Xiu — Both were founders who had to deal with veterans. Under Liu Bang Han Xin was killed, Peng Yue was minced and Ying Bu was executed; under Liu Xiu Jia Fu and Deng Yu gave up their armies and got marquisates, Special Advancement and a seat in counsel. Liu Bang's page is about using people better than yourself; this one is about what to do with them afterwards.
+Xiang Yu — Both came out of the same collapse. Liu Bang gave things away and won the empire; Xiang Yu held on to everything and won the legend. Cao Cao — Two masters of using people, working from opposite ends: Liu Bang through generosity, Cao Cao through system. Zhu Yuanzhang — Two emperors from the bottom, opposite policies on the men who got them there: Liu Bang scattered wealth to hold them, Zhu Yuanzhang killed them to be safe. Liu Xiu — Both were founders who had to deal with veterans. Under Liu Bang Han Xin was killed, Peng Yue was minced and Ying Bu was executed; under Liu Xiu Jia Fu and Deng Yu gave up their armies and got marquisates, Special Advancement and a seat in counsel. Liu Bang's page is about using people better than yourself; this one is about what to do with them afterwards. Liu Bei — Liu Bei claimed descent from the Han imperial house and fought under its banner four centuries after Liu Bang founded it. Both rose from ordinary families on the strength of able men around them. When Liu Bang lost his temper, a kick under the table from Zhang Liang and Chen Ping could turn him round mid-sentence. Liu Bei rarely showed anger at all, yet when he finally did, before the eastern war, no one could turn him. One could be pulled back in a rage; the other was calm until he wasn't, and then nobody could reach him.
 
 ### Further
-Han Xin Zhang Liang Cao Cao Li Shimin Wu Zetian Zhu Yuanzhang Mao Zedong Julius Caesar Xiang Yu Machiavelli Records of the Grand Historian Xiao He Liu Xiu Chen Ping Emperor Wu of Han
+Han Xin Zhang Liang Cao Cao Li Shimin Wu Zetian Zhu Yuanzhang Mao Zedong Julius Caesar Xiang Yu Machiavelli Records of the Grand Historian Xiao He Liu Xiu Chen Ping Emperor Wu of Han Liu Bei
+
+========================================================================
+## Liu Bei
+URL: https://ourword.ai/en/i/liu-bei/
+Tags: Power and organisation, Qin, Han and the Six Dynasties, People first
+
+Liu Bei (Late Han · Shu Han · 161–223) — People first. Founding emperor of Shu Han, one of the Three Kingdoms. Orphaned young, he sold straw sandals and mats with his mother, raised a band of local men against the Yellow…
+
+### Q: What did this one leave behind?
+Founding emperor of Shu Han, one of the Three Kingdoms. Orphaned young, he sold straw sandals and mats with his mother, raised a band of local men against the Yellow Turbans, and spent the next twenty years with few troops and no land, serving in turn under Gongsun Zan, Tao Qian, Cao Cao, Yuan Shao and Liu Biao. In his forties he was still a guest in Jingzhou. After Red Cliffs he took Jingzhou, Yi province and Hanzhong, proclaimed himself emperor in 221, lost a war against Sun Quan, and died in 223 aged sixty-three. The histories say he spoke little and never let his face show his feelings.
+
+### Q: What actually happened?
+In 208 Cao Cao marched south, Liu Biao died, and his son surrendered. Liu Bei fell back from Fancheng. Officials and townspeople of Jingzhou followed him until, at Dangyang, he had over a hundred thousand people and thousands of baggage carts, moving barely ten li a day. Someone urged him to hurry ahead and hold Jiangling. To do great things, he answered, you must put people first; they have come to me, how can I abandon them? Cao Cao's cavalry caught them at Changban. Liu Bei fled with a few dozen riders, leaving his wife and children behind.
+
+### The parts · Shield the newcomer from the old guard
+As Liu Bei grew close to Zhuge Liang, Guan Yu and Zhang Fei grumbled. Liu Bei told them that having Kongming was like a fish having water, and asked them to say no more. They stopped. When you bring someone in, the old hands' resentment is yours to answer. e.g. You hire an outsider to run a team and the veterans mutter. Speak up for the new person in front of them, once, yourself.
+
+### The parts · Hand it over all the way
+Dying at Yong'an, he told Zhuge Liang his talent was ten times Cao Pi's; if the heir was worth helping, help him, and if not, take the throne yourself. He ordered his son to serve the chancellor as he would a father. e.g. When you hand over a role, hand over the authority too, in front of the team. Don't add: you can still come to me.
+
+### The parts · Small things, for his son
+His last edict to his heir said a man who reaches fifty has not died young, and he was past sixty. Then: do no wrong because it is small, and do not skip a good deed because it is small. Only worth and virtue win people over. Your father's was thin; don't copy him. e.g. With children, skip the big speeches. Hold the line on the small this-once-won't-matter things, starting with yourself.
+
+### Q: How do I use it today?
+This week think of one person you brought in, promoted, or recently handed work to. Ask whether you have ever spoken up for them when others resented them, and whether you really handed the work over or kept half of it. Fix whichever one you haven't done.
+
+### Lines to keep
+Having him is like a fish having water. They came to me. How can I abandon them? Do no wrong because it is small.
+
+### Q: What should I read alongside?
+Liu Bang — Liu Bei claimed descent from the Han imperial house and fought under its banner four centuries after Liu Bang founded it. Both rose from ordinary families on the strength of able men around them. When Liu Bang lost his temper, a kick under the table from Zhang Liang and Chen Ping could turn him round mid-sentence. Liu Bei rarely showed anger at all, yet when he finally did, before the eastern war, no one could turn him. One could be pulled back in a rage; the other was calm until he wasn't, and then nobody could reach him.
+
+### Further
+Zhuge Liang Cao Cao Liu Bang
 
 ========================================================================
 ## Liu Xiu
@@ -8172,7 +8206,7 @@ I shall bend to the task until my strength is spent, and only then stop. Without
 Sima Yi — Talent against longevity: Zhuge Liang burned out at fifty-four, Sima Yi waited until seventy-three and collected everything. Fan Li — Two answers to having succeeded: Fan Li walked away at the summit, Zhuge Liang never put it down at all. Guan Zhong — Two first ministers serving an ambitious lord. Guan Zhong's man became hegemon; Zhuge Liang's cause never arrived. Zhang Juzheng — Two tragedies of being irreplaceable: after Zhuge Liang there was nobody to take over, after Zhang Juzheng the whole programme collapsed at once. Guo Jia — The two great advisers of the age divide on risk: Guo Jia looks for the move nobody expects and takes the narrow window, Zhuge Liang builds the position that cannot be knocked over. Liu Xiu — Both acted against someone close: Zhuge Liang executed Ma Su, whom he valued, to keep military law; Liu Xiu, in the same survey, struck hard at governors without merit and left the veteran Liu Long a way out. One is about no favourites; the other about how closeness makes holes in a rule.
 
 ### Further
-Cao Cao Sun Tzu Zeng Guofan Fan Li Sima Yi Li Shimin The Comprehensive Mirror Liu Xiu
+Cao Cao Sun Tzu Zeng Guofan Fan Li Sima Yi Li Shimin The Comprehensive Mirror Liu Xiu Liu Bei
 
 ========================================================================
 ## Zichan
@@ -17011,6 +17045,72 @@ Where it goes wrong: treating the reversal as a loss of face and pushing through
 A man who settles the lords becomes a real king. Why acting?
 Zhang Liang and Chen Ping trod on his foot, then spoke into his ear.
 The king of Han understood, and went on swearing.
+
+========================================================================
+## Liu Bei · If Fa Zheng were still here
+URL: https://ourword.ai/en/i/liu-bei/if-fa-zheng-were-here/
+Source: Records of the Three Kingdoms (Chen Shou), biographies of Liu Bei, Fa Zheng and Qin Mi, with Pei Songzhi's commentary
+Tags: Deep read, Liu Bei, Nobody can argue a man out of a rage, but someone can stand in front of him
+
+The histories say his face never showed anger or joy. When a man that composed finally loses his temper, who can stop him?
+
+### Q: What actually happened?
+Sun Quan ambushed Guan Yu, Liu Bei's oldest companion, and took Jingzhou. Three months after proclaiming himself emperor, Liu Bei marched east against him. Sun Quan wrote asking for peace; Liu Bei, in a fury, refused. His ministers kept objecting and he heeded none of them. Qin Mi warned the timing was wrong and was thrown in prison. The next summer Lu Xun routed his army at Xiaoting. Zhuge Liang sighed that had Fa Zheng still been alive, he could have held the emperor back.
+
+### The parts · The one time he turned back
+Years earlier, losing a fight against Cao Cao, Liu Bei was too angry to withdraw and nobody dared speak. Arrows fell like rain. Fa Zheng stepped in front of him. Get clear, Liu Bei told him. You stand under them, said Fa Zheng, why not I? Then we go together, said Liu Bei.
+e.g. The founder wants to ship tonight. The senior engineer does not argue; she says she will stay up with him and take the first call if it breaks.
+
+### The parts · Many voices, nobody who can stop you
+There was no shortage of advice before the eastern campaign. He ignored all of it, and the bluntest critic went to jail. Fa Zheng had never argued; he put the cost in front of Liu Bei's eyes. An angry man cannot hear reasons, but he can still see who is standing beside him.
+e.g. Your whole team messages you not to send that email and you read none of it. One colleague walks over and sits down next to you.
+
+### The parts · Choose that person while you are calm
+Fa Zheng died at forty-five, the year after Liu Bei became King of Hanzhong, and Liu Bei wept for days. The eastern war came the following year. Zhuge Liang's sigh was not about strategy. It was about one person, and by then he was gone.
+e.g. On a quiet day, tell your co-founder: if I am angry and want to decide something, you may make it wait overnight.
+
+### Q: How do I use it today?
+Where you are: someone has come at you and you have decided to hit back. People keep urging you to calm down and every word annoys you more.
+Ask first: is there one person I agreed, on a calm day, could stop me at a moment like this, and will I let them come close now?
+Where it goes wrong: reading it as find someone to decide for you. Fa Zheng made no decision for Liu Bei; he stood under the arrows so Liu Bei could see the cost, and the order to retreat was Liu Bei's own. Nor does it mean obey every objection. Plenty of people objected to the eastern war. What was missing was the one he trusted who would stand there with him.
+
+### Lines to keep
+An angry man hears no reasons, but sees who stands beside him.
+Pick the person who can stop you before you need stopping.
+A hundred objections cannot do what one right person can.
+
+========================================================================
+## Liu Bei · Soft in the saddle
+URL: https://ourword.ai/en/i/liu-bei/flesh-on-the-thighs/
+Source: Records of the Three Kingdoms (Chen Shou), biography of Liu Bei, with Pei Songzhi's commentary quoting the Jiuzhou Chunqiu and the Han Jin Chunqiu
+Tags: Deep read, Liu Bei, The chance you missed is not the verdict; the next one is
+
+Fat on the thighs. In middle age, living on someone else's terms with nothing built, what do you do next?
+
+### Q: What actually happened?
+Driven south by Cao Cao, Liu Bei took refuge with Liu Biao, governor of Jingzhou, who stationed him at Xinye. He stayed for years. Once, rising from Liu Biao's table to visit the privy, he noticed flesh had grown on his inner thighs and wept. Back at the table Liu Biao asked what was wrong. I used to live in the saddle, he said, and my thighs were lean. Now I no longer ride. The days gallop past, old age is coming, and I have built nothing.
+
+### The parts · After the tears, still looking for an opening
+He was in his early forties, treated as an honoured guest and quietly distrusted. In 207, when Cao Cao marched far north against the Wuhuan, Liu Bei urged Liu Biao to strike the undefended capital. Liu Biao did not. A guest has no say, but Liu Bei still spoke.
+e.g. Moved to a side role this year, you still write up the opportunity you see on one page and hand it in.
+
+### The parts · The chance that got away
+When Cao Cao came home victorious, Liu Biao admitted that ignoring Liu Bei had cost him a great opportunity. Liu Bei replied that with the realm split and fighting every day, openings would never run out; if they could seize a later one, this one was not worth regretting.
+e.g. Someone else got the project. In the review, ask less what if, and more what I will be missing when the next one comes.
+
+### The parts · In the same years, he went to Longzhong
+During those years at Xinye he was told of Zhuge Liang and called on him three times before they met. Zhuge Liang was twenty years younger, held no office and farmed his own fields. Liu Bei did not try to out-ride anyone. He went to find someone who saw further.
+e.g. Changing fields at forty, take someone younger who knows the trade better than you to dinner, and listen.
+
+### Q: How do I use it today?
+Where you are: around forty, comfortable enough on someone else's ground, skills intact, nothing built; and you have just watched a chance you should have taken go by.
+Ask first: am I grieving the chance I missed, or working out what I will lack when the next one arrives?
+Where it goes wrong: reading it as relax, there will be other chances, just wait. Liu Bei was not waiting. He pressed Liu Biao to act, the able men of Jingzhou kept coming over to him, and he went three times to find Zhuge Liang. Openings never run out only for someone who stays ready; the unready miss the next one too.
+
+### Lines to keep
+A missed chance is not the verdict. The next one is.
+Fat on the thighs means the horse stood still too long.
+Openings never run out; only the ready can take them.
 
 ========================================================================
 ## Liu Xiu · A Heart Placed in Another Man's Belly

@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 226 people and books on how the world actually works, across 2,600 years
+> 227 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 226 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 227 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 226 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 227 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -21,7 +21,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [工业时代](https://ourword.ai/t/industrial-age/) — 71
 - [现代](https://ourword.ai/t/modern/) — 63
 - [先秦与古典时代](https://ourword.ai/t/classical-era/) — 38
-- [权力与组织](https://ourword.ai/t/power/) — 33
+- [权力与组织](https://ourword.ai/t/power/) — 34
 - [心智与情绪](https://ourword.ai/t/mind/) — 26
 - [学习与成长](https://ourword.ai/t/learning/) — 24
 - [财富与风险](https://ourword.ai/t/wealth/) — 23
@@ -30,8 +30,8 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [识人与相处](https://ourword.ai/t/people/) — 20
 - [世界如何运转](https://ourword.ai/t/world/) — 20
 - [家庭与关系](https://ourword.ai/t/family/) — 19
+- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 19
 - [中古](https://ourword.ai/t/medieval/) — 19
-- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 18
 - [身心与生活](https://ourword.ai/t/living/) — 18
 - [近世](https://ourword.ai/t/early-modern/) — 17
 
@@ -307,6 +307,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [刘邦 · 三个不如](https://ourword.ai/i/liu-bang/three-i-cannot/): 刘邦 · 三个不如——承认别人比你强。开国庆功宴上他问了一个问题，然后自己给了答案。这一篇要回答的是：那个答案为什么是一种权力，而不是谦虚。
 - [刘邦 · 约法三章](https://ourword.ai/i/liu-bang/three-articles/): 刘邦 · 约法三章——先给一份能记住的规则。刚进入一个陌生地盘，第一件事做什么？这一篇要回答的是：他为什么把整部秦法换成了三句话。
 - [刘邦 · 当场改口](https://ourword.ai/i/liu-bang/changing-mid-sentence/): 刘邦 · 当场改口——被踩一脚就换答案。话已经说出口一半，发现说错了怎么办？这一篇要回答的是：刘邦的做法难看，但每一次都对。
+- [刘备 · 法孝直若在](https://ourword.ai/i/liu-bei/if-fa-zheng-were-here/): 刘备 · 法孝直若在——上了头的人谁也劝不动，除非有个人站到他前面去。史书说他喜怒不形于色。这一篇要回答的是：一个平时最沉得住气的人上了头，谁拦得住他。
+- [刘备 · 髀肉复生](https://ourword.ai/i/liu-bei/flesh-on-the-thighs/): 刘备 · 髀肉复生——错过的那一回不算数，算数的是下一回。大腿上长了肉。这一篇要回答的是：人到中年，寄人篱下，一事无成，接下来怎么办。
 - [刘秀 · 推赤心置人腹中](https://ourword.ai/i/liu-xiu/bare-heart/): 刘秀 · 推赤心置人腹中——新并进来的人个个防着你，先做一件让他们看见你不防的事。刚并进来的人个个防着你，你也防着他们。这一篇要回答的是：刘秀受降铜马之后，为什么自己带着轻骑，把降兵的营一个个走了一遍。
 - [刘秀 · 罢左右将军](https://ourword.ai/i/liu-xiu/retiring-the-generals/): 刘秀 · 罢左右将军——功臣的权和位分开给：收回的是兵，留下的是位子和说话的份。跟你最久的人功劳大，位子配不上眼下的局面。这一篇要回答的是：刘秀怎么把兵权收回来，又不让功臣寒心。
 - [刘秀 · 不可问](https://ourword.ai/i/liu-xiu/the-unaskable-counties/): 刘秀 · 不可问——立规矩查所有人之前，先看规矩里有没有给自己人留的门。你要查所有人，可名单上有几个名字没人敢碰。这一篇要回答的是：刘秀查垦田户口时，是怎么发现「不可问」那几个字的。
@@ -592,7 +594,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (226 entrys)
+## Index (227 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -621,6 +623,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [凯恩斯](https://ourword.ai/i/keynes/): 凯恩斯（英国·1883—1946）——不确定。英国经济学家，1883年生于剑桥，1936年出版《就业、利息和货币通论》，被视为宏观经济学的开创者。他也是个亲手管钱的人：替剑桥国王学院和几家保险公司管基金，自己炒过外汇，亏过，也翻过身。他一辈子问的是同一件事：人在不知道未来的时候，怎么做决定。他的答案有三层：先承认有些事根本算
 - [凯撒](https://ourword.ai/i/caesar/): 凯撒（罗马·前100-前44）——渡河。罗马最著名的将军与独裁者，「骰子已经掷出」是他最著名的一句话。从一个负债累累的贵族子弟，到征服高卢、赢得内战、成为罗马终身独裁官——他用二十年走完了这条路。他死于元老院，被他以为信任的人刺杀。他是拿破仑的精神前辈，西方历史上「权力崛起与崩溃」最完整的弧线之一。
 - [凯文·凯利](https://ourword.ai/i/kevin-kelly/): 凯文·凯利（2008年·《连线》创刊主编）——铁杆粉丝。《连线》杂志创刊主编，2008年写了一篇短文，把独立创作者的生存问题变成一道算术：一千个铁杆粉丝，每人每年为你花一百美元，就是十万美元，够一个人活下去。他给铁杆粉丝的定义很硬——会买你做的一切，愿意开两百英里去看你演出。这道题真正的价值是把「成名」从必要条件里拿掉：你不需要一百万
+- [刘备](https://ourword.ai/i/liu-bei/): 刘备（东汉末·蜀汉·161-223）——人归吾。刘备，字玄德，涿郡涿县人，蜀汉的开国皇帝，《三国志》有《先主传》。少年丧父，和母亲以卖鞋织席为生；黄巾起事时带着乡里人从军，此后二十多年兵少地小，先后投靠过公孙瓒、陶谦、曹操、袁绍、刘表，四十多岁还寄住在荆州。赤壁之后取荆州、入益州、夺汉中，章武元年在成都称帝，次年东征孙权大败，
 - [刘晏](https://ourword.ai/i/liu-yan/): 刘晏（716-780年·唐）——钱流地上。唐代理财家，字士安，曹州南华人。安史之乱把唐朝的财政打空了，他从代宗广德年间起领转运、盐铁、常平诸使近二十年，重修漕运、改盐法、办常平，把关中的粮价和盐价按住，而《新唐书》给他的评语是敛不及民而用度足——钱多出来了，税没有加到百姓头上。他留下的不是一条生财的门道，是两件更具体的事
 - [刘秀](https://ourword.ai/i/liu-xiu/): 刘秀（东汉·前5-57）——收编。东汉开国之君，本纪在《后汉书》。南阳蔡阳人，汉室远支，起兵之前在家种田，公元25年称帝，36年灭公孙述，天下大致重新统一。这一页不讲他怎么打仗，讲他怎么带人：刚并进来的一大批降兵怎么让他们安心，最早跟着他的功臣怎么收回兵权又不寒心，规矩要查所有人的时候怎么发现自己人被排除在外。
 - [刘邦](https://ourword.ai/i/liu-bang/): 刘邦（汉·前256-前195）——用人。历史上最著名的「草根逆袭」案例。起点：一个基层官吏。终点：汉朝开国皇帝。他的唯一技能是「用人」——不是最聪明的，不是最能打的，但最擅长让比他强的人为他效力。

@@ -12,6 +12,8 @@ SCENES = [
 
 # ── 决策 ──
 ("情绪上头", "要做决定", [
+    ("我在气头上，谁劝都听不进去。",
+     [("liu-bei", "if-fa-zheng-were-here")]),
     ("这件事为什么让我这么难受？",
      [("epictetus", "judgments-not-things"), ("epictetus", "dichotomy")]),
     ("火已经上来了，怎么压住？",
@@ -481,6 +483,8 @@ SCENES = [
       ("han-feizi", "not-counting-on-goodness")]),
 ]),
 ("听不到实话", "带人", [
+    ("能拦得住我的那个人，已经不在了。",
+     [("liu-bei", "if-fa-zheng-were-here")]),
     ("汇报都很好，我却总觉得不对。",
      [("grove", "inflection-and-cassandras"), ("li-shimin", "hearing-all-sides")]),
     ("上次说真话的人，后来怎样了？",
@@ -1658,6 +1662,8 @@ SCENES = [
      [("granovetter", "weak-ties"), ("harvard-study", "social-fitness")]),
 ]),
 ("人到中年", "人生转弯", [
+    ("四十多了，我还什么都没建起来。",
+     [("liu-bei", "flesh-on-the-thighs")]),
     ("这些年攒的，还用得上吗。",
      [("churchill", "sixty-five"), ("du-fu", "the-thatched-hut")]),
     ("四十多了从头开始，还来得及吗。",
@@ -1752,6 +1758,8 @@ SCENES = [
      [("mendel", "pick-the-pea")]),
 ]),
 ("被晾在一边", "使不上劲", [
+    ("寄人篱下好几年，我说的话没人用。",
+     [("liu-bei", "flesh-on-the-thighs")]),
     ("没人再找我商量了。",
      [("churchill", "wilderness-years"), ("su-shi", "east-slope")]),
     ("被边缘之后，我多出了很多时间。",

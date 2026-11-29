@@ -716,6 +716,12 @@ QUOTE_ASKS = {
     "kafka/his-objection":
         "我想好了怎么说，可只想了我这边。",
 
+    # 刘备
+    "liu-bei/if-fa-zheng-were-here":
+        "我在气头上，谁劝都听不进去。",
+    "liu-bei/flesh-on-the-thighs":
+        "四十多了，我还什么都没建起来。",
+
     # 王安石
     "wang-anshi/fang-zhongyong":
         "小时候都说我聪明，现在我很普通。",

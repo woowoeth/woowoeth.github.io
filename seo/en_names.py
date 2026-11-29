@@ -119,6 +119,7 @@ NAMES = {
     "kafka": ("Franz Kafka", "Family and relationships"),
     "gou-jian": ("Goujian of Yue", "Strategy and competition"),
     "wang-anshi": ("Wang Anshi", "Learning and growth"),
+    "liu-bei": ("Liu Bei", "Power and organisation"),
     "popular-delusions": ("Extraordinary Popular Delusions", "Money and risk"),
     "influence": ("Influence", "Reading people"),
     "konnikova": ("Maria Konnikova", "Reading people"),
