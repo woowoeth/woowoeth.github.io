@@ -716,6 +716,12 @@ QUOTE_ASKS = {
     "kafka/his-objection":
         "我想好了怎么说，可只想了我这边。",
 
+    # 弗吉尼亚·伍尔夫
+    "woolf/thirteen-children":
+        "我忙了这么多年，手里没有自己的钱。",
+    "woolf/write-in-a-rage":
+        "我带着火气做的东西，回头看全歪了。",
+
     # 刘备
     "liu-bei/if-fa-zheng-were-here":
         "我在气头上，谁劝都听不进去。",

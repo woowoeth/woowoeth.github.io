@@ -1,11 +1,11 @@
 # OurWord (人類世界生存法則)
 
-> 227 people and books on how the world actually works, across 2,600 years
+> 228 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎麼處理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 227 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 228 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 227 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
+一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 228 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
 
 ## Read it
 
@@ -18,7 +18,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 71
+- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 72
 - [現代](https://ourword.ai/tw/t/modern/) — 63
 - [先秦與古典時代](https://ourword.ai/tw/t/classical-era/) — 38
 - [權力與組織](https://ourword.ai/tw/t/power/) — 34
@@ -27,9 +27,9 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [財富與風險](https://ourword.ai/tw/t/wealth/) — 23
 - [創業與產品](https://ourword.ai/tw/t/startups/) — 22
 - [謀略與競爭](https://ourword.ai/tw/t/strategy/) — 21
+- [家庭與關係](https://ourword.ai/tw/t/family/) — 20
 - [識人與相處](https://ourword.ai/tw/t/people/) — 20
 - [世界如何運轉](https://ourword.ai/tw/t/world/) — 20
-- [家庭與關係](https://ourword.ai/tw/t/family/) — 19
 - [秦漢至魏晉](https://ourword.ai/tw/t/han-wei/) — 19
 - [中古](https://ourword.ai/tw/t/medieval/) — 19
 - [身心與生活](https://ourword.ai/tw/t/living/) — 18
@@ -525,6 +525,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [唐納德·溫尼科特 · 躲起來，是盼著被找](https://ourword.ai/tw/i/winnicott/joy-to-be-hidden/): 唐納德·溫尼科特 · 躲起來，是盼著被找——門關上了，他不是不要你。孩子關上房門，一個字也不肯說。這一篇要回答的是：這時候該推門進去，還是該走開。
 - [唐納德·溫尼科特 · 太聽話的那個我](https://ourword.ai/tw/i/winnicott/the-compliant-self/): 唐納德·溫尼科特 · 太聽話的那個我——最成功的假我，旁人幾乎看不出來。你樣樣做得好，也從不讓人為難，可心裡空空的。這一篇要回答的是：這個好說話的你，是誰。
 - [唐納德·溫尼科特 · 有人在場的獨處](https://ourword.ai/tw/i/winnicott/alone-in-company/): 唐納德·溫尼科特 · 有人在場的獨處——能自己待著，是被人好好陪過的結果。兩個人在一間屋裡，半天誰也沒說話。這一篇要回答的是：這是涼了，還是熟了。
+- [弗吉尼亞·伍爾夫 · 十三個孩子的賬](https://ourword.ai/tw/i/woolf/thirteen-children/): 弗吉尼亞·伍爾夫 · 十三個孩子的賬——家裡的活不算數，先把它算成鐘點。忙了一輩子沒留下錢。這一篇要回答的是：家裡的活為什麼總像沒幹過，又該怎麼把它算出來。
+- [弗吉尼亞·伍爾夫 · 帶著氣寫](https://ourword.ai/tw/i/woolf/write-in-a-rage/): 弗吉尼亞·伍爾夫 · 帶著氣寫——委屈是真的，別讓它替你動筆。憋著一肚子氣。這一篇要回答的是：委屈明明是真的，帶著它做出來的東西為什麼會歪。
 - [武則天 · 不次除官](https://ourword.ai/tw/i/wu-zetian/promote-and-drop/): 武則天 · 不次除官——破格進，也快速退。她提拔的人裡有大量後來被貶被殺的。這一篇要回答的是：這套看似混亂的用人法為什麼有效。
 - [武則天 · 宰相安得失此人](https://ourword.ai/tw/i/wu-zetian/the-manifesto/): 武則天 · 宰相安得失此人——在罵你的檄文裡找人。一篇把你罵得體無完膚的文章送到面前。這一篇要回答的是：她讀到最狠的那句時說了什麼。
 - [項羽 · 破釜沉舟](https://ourword.ai/tw/i/xiang-yu/sinking-the-boats/): 項羽 · 破釜沉舟——一次性押上全部。鉅鹿之戰是他一生的頂點。這一篇要回答的是：讓他贏得那麼徹底的東西，為什麼後來一直沒變過。
@@ -594,7 +596,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫檢測儀](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (227 entrys)
+## Index (228 entrys)
 
 - [BJ·福格](https://ourword.ai/tw/i/bj-fogg/): BJ·福格（2019年·斯坦福行為設計實驗室）——小到不會失敗。斯坦福行為設計實驗室創始人，研究行為如何被設計出來。他給出一個公式：行為發生需要動機、能力、提示三者同時到位。多數人失敗在只調動機——靠決心和自我激勵——而動機天然起伏，靠它維持的習慣必然崩。他的主張相反：把行為縮到小得不需要動機，然後掛在一個已有的動作後面。
 - [C.S.劉易斯](https://ourword.ai/tw/i/cs-lewis/): C.S.劉易斯（1898-1963年·英國牛津）——妻子死後幾個月的日記。作家，牛津和劍橋的教授，寫過《納尼亞傳奇》和大量勸人信仰的書。五十八歲結婚，妻子喬伊四年後因癌症去世。之後幾個月他在四本練習簿上記自己的狀態，後來用筆名出版，就是《卿卿如晤》。收他是因為「重要的人走了」那六個問題，原來靠弗蘭克爾和蘇軾在答——一個是集中營的倖存者，一個是被貶的官員
@@ -677,6 +679,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [帕斯卡](https://ourword.ai/tw/i/pascal/): 帕斯卡（法國·1623-1662）——消遣。帕斯卡，法國數學家、物理學家、思想家。十九歲造出能做加減的計算器；液體壓強的帕斯卡定律是他的；1654 年和費馬通信討論賭局怎麼分錢，開了概率論的頭。三十九歲去世，朋友把他留下的札記編成《思想錄》，1670 年出版。收他，取《思想錄》裡講人為什麼停不下來的那幾段，只取對人的觀察，
 - [莊子](https://ourword.ai/tw/i/zhuangzi/): 莊子（戰國·約前369-前286年）——逍遙齊物。名周，宋國蒙人，道家第二座高峰。老子講柔弱勝剛強，是給用世者的兵法；莊子講逍遙齊物，是給個體的精神出路。他做過漆園小吏，此後終身不仕，窮到向人借米，卻拒絕了楚國相位。《莊子》三十三篇，用寓言把一件事說透：人被功名、是非、得失捆住時，如何贏回內心的自由。兩千年來，中國讀書人得意時讀
 - [弗蘭克爾](https://ourword.ai/tw/i/frankl/): 弗蘭克爾（奧地利·1905-1997）——意義。心理學家，納粹集中營倖存者，意義療法（Logotherapy）創始人。他在奧斯維辛集中營裡觀察到一個現象：同樣的極端條件下，有人崩潰，有人存活，差別不在於體力，而在於「有沒有活下去的理由」。他的核心命題：人類最後的自由，是在任何境遇中選擇自己態度的自由。
+- [弗吉尼亞·伍爾夫](https://ourword.ai/tw/i/woolf/): 弗吉尼亞·伍爾夫（英國·1882-1941）——自己的房間。弗吉尼亞·伍爾夫，英國小說家、評論家，《達洛維夫人》《到燈塔去》的作者，二十世紀現代主義小說的代表人物之一。1928 年 10 月她在劍橋的兩所女子學院講「女性與小說」，次年擴寫成《一間自己的房間》出版，結論只有一句：女人要寫小說，得有錢，還得有一間自己的房間。書裡的「我」是她設
 - [張一鳴](https://ourword.ai/tw/i/zhang-yiming/): 張一鳴（當代·1983-）——延遲滿足。字節跳動創始人，抖音和今日頭條的締造者。他的特點：極度理性，反對模糊，用算法驅動一切。他相信人的認知偏差是最大的效率損耗，因此把「延遲滿足」和「反模糊」當成了個人和團隊的核心操作系統。
 - [張居正](https://ourword.ai/tw/i/zhang-juzheng/): 張居正（明·1525-1582）——改。明朝兩百七十餘年，唯一一個真正做到「改變國家」的宰相。萬曆新政期間，他推行一條鞭法（稅制改革）、考成法（官員考核）、清丈田畝——國庫從虧空變為儲銀400萬兩。他活著時權傾天下，死後不到一年被清算，家破人亡。這是知識庫裡改革者宿命的最完整版本。
 - [張良](https://ourword.ai/tw/i/zhang-liang/): 張良（漢·前250-前186）——退。漢初三傑裡最聰明的那個，也是唯一善終的那個。他的一生是三幕戲：第一幕學忍（圯上老人），第二幕用謀（鴻門宴），第三幕退場（留侯請退）。他的比較對象是韓信（不退被殺）和蕭何（半退苟活），張良選擇了最徹底也最優雅的路。

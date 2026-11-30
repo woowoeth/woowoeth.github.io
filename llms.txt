@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 227 people and books on how the world actually works, across 2,600 years
+> 228 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 227 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 228 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 227 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 228 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -18,7 +18,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [工业时代](https://ourword.ai/t/industrial-age/) — 71
+- [工业时代](https://ourword.ai/t/industrial-age/) — 72
 - [现代](https://ourword.ai/t/modern/) — 63
 - [先秦与古典时代](https://ourword.ai/t/classical-era/) — 38
 - [权力与组织](https://ourword.ai/t/power/) — 34
@@ -27,9 +27,9 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [财富与风险](https://ourword.ai/t/wealth/) — 23
 - [创业与产品](https://ourword.ai/t/startups/) — 22
 - [谋略与竞争](https://ourword.ai/t/strategy/) — 21
+- [家庭与关系](https://ourword.ai/t/family/) — 20
 - [识人与相处](https://ourword.ai/t/people/) — 20
 - [世界如何运转](https://ourword.ai/t/world/) — 20
-- [家庭与关系](https://ourword.ai/t/family/) — 19
 - [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 19
 - [中古](https://ourword.ai/t/medieval/) — 19
 - [身心与生活](https://ourword.ai/t/living/) — 18
@@ -525,6 +525,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [唐纳德·温尼科特 · 躲起来，是盼着被找](https://ourword.ai/i/winnicott/joy-to-be-hidden/): 唐纳德·温尼科特 · 躲起来，是盼着被找——门关上了，他不是不要你。孩子关上房门，一个字也不肯说。这一篇要回答的是：这时候该推门进去，还是该走开。
 - [唐纳德·温尼科特 · 太听话的那个我](https://ourword.ai/i/winnicott/the-compliant-self/): 唐纳德·温尼科特 · 太听话的那个我——最成功的假我，旁人几乎看不出来。你样样做得好，也从不让人为难，可心里空空的。这一篇要回答的是：这个好说话的你，是谁。
 - [唐纳德·温尼科特 · 有人在场的独处](https://ourword.ai/i/winnicott/alone-in-company/): 唐纳德·温尼科特 · 有人在场的独处——能自己待着，是被人好好陪过的结果。两个人在一间屋里，半天谁也没说话。这一篇要回答的是：这是凉了，还是熟了。
+- [弗吉尼亚·伍尔夫 · 十三个孩子的账](https://ourword.ai/i/woolf/thirteen-children/): 弗吉尼亚·伍尔夫 · 十三个孩子的账——家里的活不算数，先把它算成钟点。忙了一辈子没留下钱。这一篇要回答的是：家里的活为什么总像没干过，又该怎么把它算出来。
+- [弗吉尼亚·伍尔夫 · 带着气写](https://ourword.ai/i/woolf/write-in-a-rage/): 弗吉尼亚·伍尔夫 · 带着气写——委屈是真的，别让它替你动笔。憋着一肚子气。这一篇要回答的是：委屈明明是真的，带着它做出来的东西为什么会歪。
 - [武则天 · 不次除官](https://ourword.ai/i/wu-zetian/promote-and-drop/): 武则天 · 不次除官——破格进，也快速退。她提拔的人里有大量后来被贬被杀的。这一篇要回答的是：这套看似混乱的用人法为什么有效。
 - [武则天 · 宰相安得失此人](https://ourword.ai/i/wu-zetian/the-manifesto/): 武则天 · 宰相安得失此人——在骂你的檄文里找人。一篇把你骂得体无完肤的文章送到面前。这一篇要回答的是：她读到最狠的那句时说了什么。
 - [项羽 · 破釜沉舟](https://ourword.ai/i/xiang-yu/sinking-the-boats/): 项羽 · 破釜沉舟——一次性押上全部。巨鹿之战是他一生的顶点。这一篇要回答的是：让他赢得那么彻底的东西，为什么后来一直没变过。
@@ -594,7 +596,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (227 entrys)
+## Index (228 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -677,6 +679,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [帕斯卡](https://ourword.ai/i/pascal/): 帕斯卡（法国·1623-1662）——消遣。帕斯卡，法国数学家、物理学家、思想家。十九岁造出能做加减的计算器；液体压强的帕斯卡定律是他的；1654 年和费马通信讨论赌局怎么分钱，开了概率论的头。三十九岁去世，朋友把他留下的札记编成《思想录》，1670 年出版。收他，取《思想录》里讲人为什么停不下来的那几段，只取对人的观察，
 - [庄子](https://ourword.ai/i/zhuangzi/): 庄子（战国·约前369-前286年）——逍遥齐物。名周，宋国蒙人，道家第二座高峰。老子讲柔弱胜刚强，是给用世者的兵法；庄子讲逍遥齐物，是给个体的精神出路。他做过漆园小吏，此后终身不仕，穷到向人借米，却拒绝了楚国相位。《庄子》三十三篇，用寓言把一件事说透：人被功名、是非、得失捆住时，如何赢回内心的自由。两千年来，中国读书人得意时读
 - [弗兰克尔](https://ourword.ai/i/frankl/): 弗兰克尔（奥地利·1905-1997）——意义。心理学家，纳粹集中营幸存者，意义疗法（Logotherapy）创始人。他在奥斯维辛集中营里观察到一个现象：同样的极端条件下，有人崩溃，有人存活，差别不在于体力，而在于「有没有活下去的理由」。他的核心命题：人类最后的自由，是在任何境遇中选择自己态度的自由。
+- [弗吉尼亚·伍尔夫](https://ourword.ai/i/woolf/): 弗吉尼亚·伍尔夫（英国·1882-1941）——自己的房间。弗吉尼亚·伍尔夫，英国小说家、评论家，《达洛维夫人》《到灯塔去》的作者，二十世纪现代主义小说的代表人物之一。1928 年 10 月她在剑桥的两所女子学院讲「女性与小说」，次年扩写成《一间自己的房间》出版，结论只有一句：女人要写小说，得有钱，还得有一间自己的房间。书里的「我」是她设
 - [张一鸣](https://ourword.ai/i/zhang-yiming/): 张一鸣（当代·1983-）——延迟满足。字节跳动创始人，抖音和今日头条的缔造者。他的特点：极度理性，反对模糊，用算法驱动一切。他相信人的认知偏差是最大的效率损耗，因此把「延迟满足」和「反模糊」当成了个人和团队的核心操作系统。
 - [张居正](https://ourword.ai/i/zhang-juzheng/): 张居正（明·1525-1582）——改。明朝两百七十余年，唯一一个真正做到「改变国家」的宰相。万历新政期间，他推行一条鞭法（税制改革）、考成法（官员考核）、清丈田亩——国库从亏空变为储银400万两。他活着时权倾天下，死后不到一年被清算，家破人亡。这是知识库里改革者宿命的最完整版本。
 - [张良](https://ourword.ai/i/zhang-liang/): 张良（汉·前250-前186）——退。汉初三杰里最聪明的那个，也是唯一善终的那个。他的一生是三幕戏：第一幕学忍（圯上老人），第二幕用谋（鸿门宴），第三幕退场（留侯请退）。他的比较对象是韩信（不退被杀）和萧何（半退苟活），张良选择了最彻底也最优雅的路。

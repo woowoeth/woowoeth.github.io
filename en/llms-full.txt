@@ -1,7 +1,7 @@
-# OurWord — 227 people and books on how the world actually works, across 2,600 years
+# OurWord — 228 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 227 entrys.
+# Full corpus, plain text. 228 entrys.
 
 ========================================================================
 ## Albert Einstein
@@ -1966,7 +1966,7 @@ A hospital's very first requirement: that it should do the sick no harm. Every w
 Marie Curie — Two women who went to war with their skills: Nightingale took nurses to Scutari, Curie drove X-ray vans to the front in 1914. Both then spent years turning what they had learned into institutions.
 
 ### Further
-Marie Curie Lin Huiyin Nelson Mandela
+Marie Curie Lin Huiyin Nelson Mandela Virginia Woolf
 
 ========================================================================
 ## Franz Kafka
@@ -5652,7 +5652,7 @@ Drudgery had disappeared, but the laundry hadn't. The machine did not remove the
 Arlie Hochschild — Both keep the books on the unseen work at home: Hochschild counts who works the extra shift between two partners, while Cowan goes one step back and shows the ledger was already wrong between people and machines, when the helpers, the delivery man and the men's share left the house as the appliances came in. Ivan Illich — Both say a labour-saving tool can end up occupying the person it served: Illich argues it from thresholds and the effective speed of the car, while Cowan follows the same car as it moves the shop's and the doctor's delivery work onto the housewife, and names who was occupied and for how many hours.
 
 ### Further
-Arlie Hochschild Ivan Illich Neil Postman C. Northcote Parkinson
+Arlie Hochschild Ivan Illich Neil Postman C. Northcote Parkinson Virginia Woolf
 
 ========================================================================
 ## Sapiens
@@ -6010,10 +6010,10 @@ Pick one small thing you have always put down to 'that is just how I am' and wri
 One is not born, but rather becomes, a woman. What looks most natural has often been taught longest. Ask who decided it before asking whether it is right.
 
 ### Q: What should I read alongside?
-Arlie Hochschild — Both look at the work at home. Hochschild counts hours and who does them; Beauvoir asks why this kind of work leaves nothing behind, which is a claim about its nature, not its split. Donald Winnicott — Both study a compliant self. Winnicott looks for its origin in the earliest relationships; Beauvoir looks for it in how society teaches a girl, again and again, to please.
+Arlie Hochschild — Both look at the work at home. Hochschild counts hours and who does them; Beauvoir asks why this kind of work leaves nothing behind, which is a claim about its nature, not its split. Donald Winnicott — Both study a compliant self. Winnicott looks for its origin in the earliest relationships; Beauvoir looks for it in how society teaches a girl, again and again, to please. Virginia Woolf — Both wrote about women held in place by housework and dependence. In The Second Sex, Beauvoir compares housework to the torture of Sisyphus, clean made dirty and dirty made clean, and looks for a way out in work that leaves something behind. Twenty years earlier Woolf left housework itself aside and asked for two things first: money of one's own and a door that locks. One wants out of the house; the other wants a room inside it that is hers.
 
 ### Further
-Arlie Hochschild Donald Winnicott Simone Weil
+Arlie Hochschild Donald Winnicott Simone Weil Virginia Woolf
 
 ========================================================================
 ## Socrates
@@ -7346,6 +7346,40 @@ Murray Bowen — Two readings of one family: Bowen tracks differentiation down t
 
 ### Further
 Murray Bowen Carl Rogers Attachment Theory Nonviolent Communication Family Instructions for the Yan Clan Donald Winnicott
+
+========================================================================
+## Virginia Woolf
+URL: https://ourword.ai/en/i/woolf/
+Tags: Family and relationships, The industrial age, A room of one's own
+
+Virginia Woolf (England · 1882–1941) — A room of one's own. English novelist and critic, author of Mrs Dalloway and To the Lighthouse, and one of the central figures of modernist fiction.
+
+### Q: What did this one leave behind?
+English novelist and critic, author of Mrs Dalloway and To the Lighthouse, and one of the central figures of modernist fiction. In October 1928 she spoke on women and fiction at two women's colleges in Cambridge, and expanded the talks into A Room of One's Own the next year. Its conclusion is a single opinion: "a woman must have money and a room of her own if she is to write fiction." The narrator is an invented speaker; the stories are made up, the accounts are not.
+
+### Q: What actually happened?
+The narrator says her aunt, Mary Beton, died by a fall from her horse while riding out to take the air in Bombay, and left her five hundred pounds a year for ever. The news came at about the time women in Britain won the vote. "Of the two—the vote and the money—the money, I own, seemed infinitely the more important." Before it she lived on odd jobs: reporting a donkey show or a wedding, addressing envelopes, reading to old ladies, making artificial flowers, teaching small children the alphabet.
+
+### The parts · Shakespeare's sister
+She imagines Shakespeare with an equally gifted sister, Judith. He goes to grammar school, then London, then the theatre. She is not sent to school; when she picks up a book, her parents tell her to mend the stockings or mind the stew. Same gift, no chance to try. e.g. Two children, one in an after-school class and one not. Before saying she isn't interested, ask whether she was ever offered the chance.
+
+### The parts · Not half an hour of her own
+She quotes Florence Nightingale's complaint that "women never have an half hour...that they can call their own". With one shared sitting-room, a woman wrote there or nowhere, always interrupted. So women wrote novels rather than poems or plays, which need more concentration. e.g. Studying while minding small children? Pick something you can pick up again after ten interruptions, not something that needs whole afternoons.
+
+### The parts · What the lock protects
+Some will say she makes too much of material things. Read them as symbols if you like, she answers: five hundred a year "stands for the power to contemplate", and "a lock on the door means the power to think for oneself". e.g. Give everyone at home a stretch of time nobody may interrupt, even two evenings a week. When the door is shut, it counts.
+
+### Q: How do I use it today?
+This week, count two things for yourself or for the busiest person in your home: how many uninterrupted half-hours they get, and how much money they can spend without accounting to anyone. If both are zero, fight for one first: two evenings a week behind a shut door, or a monthly sum that is theirs alone.
+
+### Lines to keep
+Money of your own comes before opinions of your own. A day in shreds will not hold a long piece of work. The lock is on the door; what it guards is your thinking.
+
+### Q: What should I read alongside?
+Simone de Beauvoir — Both wrote about women held in place by housework and dependence. In The Second Sex, Beauvoir compares housework to the torture of Sisyphus, clean made dirty and dirty made clean, and looks for a way out in work that leaves something behind. Twenty years earlier Woolf left housework itself aside and asked for two things first: money of one's own and a door that locks. One wants out of the house; the other wants a room inside it that is hers.
+
+### Further
+Florence Nightingale Simone de Beauvoir Ruth Schwartz Cowan
 
 ========================================================================
 ## Wang Anshi
@@ -24297,6 +24331,72 @@ Where it goes wrong: using this page to excuse coldness. Being there does not me
 Alone, yet knowing someone is there, is a skill that was taught.
 Doing your own things is fine. Being unable to turn round is not.
 Dread of being alone often means company was never steady.
+
+========================================================================
+## Virginia Woolf · The sum for thirteen children
+URL: https://ourword.ai/en/i/woolf/thirteen-children/
+Source: Virginia Woolf, A Room of One's Own (1929), chapter 2
+Tags: Deep read, Virginia Woolf, When the work at home counts for nothing, count it in hours
+
+A lifetime of work and nothing saved. Why does the work at home look as if it never happened, and how do you count it?
+
+### Q: What actually happened?
+The narrator eats a thin dinner at a women's college, ending in prunes and custard. Afterwards she and her friend Mary Seton wonder why the college is so poor, and scoff: what were our mothers doing, that they left us nothing? Powdering their noses? On the mantelpiece is a photograph of Mary's mother, who had thirteen children. So they do the sums: nine months before each birth, three or four months of feeding, five years of play. "Making a fortune and bearing thirteen children—no human being could stand it."
+
+### The parts · Blame first, then count
+Their first reflex is to blame: the mothers must have frittered their days away. The photograph shows an old lady in a plaid shawl, coaxing a spaniel to face the camera. Once the months and years are added up, the accusation falls over by itself.
+e.g. Before you decide the person at home does nothing all day, list yesterday hour by hour. Then decide.
+
+### The parts · The work became children, not money
+Had Mrs Seton gone into business at fifteen, Woolf says, the college would be rich, and there would be no Mary. The years went into a childhood in Scotland, games, quarrels, fine air. They did not go into anything that could be left behind.
+e.g. If the effort at home leaves no trace, keep a tally: school runs, homework evenings, sick days. Read it out at month end.
+
+### The parts · Even if she earned it, it wasn't hers
+And had those mothers earned money, it would not have been theirs. Mrs Seton, Woolf notes, has had a penny of her own only for the last forty-eight years; before that it was her husband's. Nobody works hard for money they must hand over.
+e.g. If someone in the household earns no wage, give them a monthly sum that is theirs to spend with no questions asked.
+
+### Q: How do I use it today?
+Where you are: years of work at home, no money of your own, and a family that thinks you haven't done much. Or you quietly blame someone for saving nothing.
+Ask first: counted in hours, what do those years come to? What did the hours turn into, and why not into money?
+Where it goes wrong: reading it as housework being nobler than paid work, or women belonging at home. Woolf concludes the opposite: women need money and rooms of their own. She does the sums to stop blaming the people who did the work, not to gild it.
+
+### Lines to keep
+Before you blame, count the hours.
+Work that leaves no trace needs a ledger.
+Nobody earns hard for money they must hand over.
+
+========================================================================
+## Virginia Woolf · Writing in a rage
+URL: https://ourword.ai/en/i/woolf/write-in-a-rage/
+Source: Virginia Woolf, A Room of One's Own (1929), chapter 4
+Tags: Deep read, Virginia Woolf, The grievance is real; don't let it hold the pen
+
+You are carrying a grievance. It is a real one. Why does the work you make while carrying it come out bent?
+
+### Q: What actually happened?
+Jane Austen had no study. Her nephew recalled that she wrote in the family sitting-room, open to every interruption, and kept her work hidden from servants and visitors. She was glad a hinge creaked, Woolf writes, so she could hide the manuscript before anyone came in, or slip blotting-paper over it. Woolf reads a page or two of Pride and Prejudice and finds no damage at all: a woman about 1800 "writing without hate, without bitterness, without fear, without protest, without preaching."
+
+### The parts · One sitting-room, two ways of writing
+The Brontës also wrote in a parsonage sitting-room, too poor to buy more than a few quires of paper at a time. Reading Jane Eyre on the roof, longing for the busy world, Woolf grants its author perhaps more genius than Austen. Then the seam jerks with indignation.
+e.g. Two colleagues get the same snub. One hands in a plain proposal, the other one bristling. The boss remembers the bristle.
+
+### The parts · The anger picks the subject
+With that anger, Woolf says, Brontë will never get her genius down whole. "She will write in a rage where she should write calmly." She will write of herself where she should write of her characters. "She is at war with her lot."
+e.g. The post-mortem written the night your plan was rejected: four pages on how you were treated, two paragraphs on the project.
+
+### The parts · Blame the circumstances, not her
+Woolf never says Brontë should not be angry. Brontë herself wished she had known more of the busy world and more kinds of people; experience, company and travel were withheld from her. The question is where the anger goes, not whether it belongs.
+e.g. Save what you wrote in anger as a draft. Tomorrow, cut every sentence defending yourself, then see what is left.
+
+### Q: How do I use it today?
+Where you are: you have been wronged, and everything you made this week, an email, a proposal, a draft, is arguing back.
+Ask first: is this paragraph about the thing, or about what was done to me? With every self-defence cut, what is left?
+Where it goes wrong: reading it as swallow your anger and write calmly. Woolf does not ask Brontë to pretend; she credits her with perhaps more genius than Austen and blames what hemmed her in. The point is that anger should not decide the work.
+
+### Lines to keep
+Be angry. Just don't let anger hold the pen.
+What you make in a temper looks crooked by morning.
+Keep the grievance for yourself; give the work to the work.
 
 ========================================================================
 ## Wu Zetian · Promote out of turn, drop just as fast

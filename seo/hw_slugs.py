@@ -36,6 +36,7 @@ SLUGS = {
     "王安石": "wang-anshi",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",
+    "弗吉尼亚·伍尔夫": "woolf",
     "大癫狂": "popular-delusions",
     "托尔斯坦·凡勃伦": "veblen",
     "西蒙娜·德·波伏瓦": "beauvoir",

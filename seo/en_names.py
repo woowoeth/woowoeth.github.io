@@ -117,6 +117,7 @@ NAMES = {
     "mendel": ("Gregor Mendel", "Learning and growth"),
     "pascal": ("Blaise Pascal", "Mind and feeling"),
     "kafka": ("Franz Kafka", "Family and relationships"),
+    "woolf": ("Virginia Woolf", "Family and relationships"),
     "gou-jian": ("Goujian of Yue", "Strategy and competition"),
     "wang-anshi": ("Wang Anshi", "Learning and growth"),
     "liu-bei": ("Liu Bei", "Power and organisation"),

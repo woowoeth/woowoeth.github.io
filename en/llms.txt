@@ -1,9 +1,9 @@
 # OurWord (OurWord)
 
-> 227 people and books on how the world actually works, across 2,600 years
+> 228 people and books on how the world actually works, across 2,600 years
 > See how people before you handled it.
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 227 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 228 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
 ## Read it
 
@@ -16,8 +16,8 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
+- [The industrial age](https://ourword.ai/en/t/the-industrial-age/) — 68
 - [Modern](https://ourword.ai/en/t/modern/) — 67
-- [The industrial age](https://ourword.ai/en/t/the-industrial-age/) — 67
 - [Pre-Qin and classical](https://ourword.ai/en/t/pre-qin-and-classical/) — 36
 - [Power and organisation](https://ourword.ai/en/t/power-and-organisation/) — 34
 - [Learning and growth](https://ourword.ai/en/t/learning-and-growth/) — 25
@@ -27,8 +27,8 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [Starting and building](https://ourword.ai/en/t/starting-and-building/) — 22
 - [How the world works](https://ourword.ai/en/t/how-the-world-works/) — 21
 - [Strategy and competition](https://ourword.ai/en/t/strategy-and-competition/) — 21
+- [Family and relationships](https://ourword.ai/en/t/family-and-relationships/) — 20
 - [Reading people](https://ourword.ai/en/t/reading-people/) — 20
-- [Family and relationships](https://ourword.ai/en/t/family-and-relationships/) — 19
 - [Body and daily life](https://ourword.ai/en/t/body-and-daily-life/) — 18
 - [Early modern](https://ourword.ai/en/t/early-modern/) — 17
 - [Medieval](https://ourword.ai/en/t/medieval/) — 16
@@ -519,6 +519,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [Donald Winnicott · A Joy to Be Hidden](https://ourword.ai/en/i/winnicott/joy-to-be-hidden/): Donald Winnicott · A Joy to Be Hidden — The closed door is not a refusal of you. Your child shuts the bedroom door and will not say a word. Do you go in, or leave him alone? Winnicott's answer is that the question has two halves.
 - [Donald Winnicott · The Self That Says Yes](https://ourword.ai/en/i/winnicott/the-compliant-self/): Donald Winnicott · The Self That Says Yes — The most successful false self is the one nobody can see. You are good at everything and never any trouble, yet something feels empty. Winnicott asks who it is that is so easy to get along with.
 - [Donald Winnicott · Alone in the Room](https://ourword.ai/en/i/winnicott/alone-in-company/): Donald Winnicott · Alone in the Room — Being able to be alone is what being well accompanied leaves behind. Two people sit in one room all afternoon and neither speaks. Has it gone cold, or has it grown comfortable? Winnicott gives you a way to tell.
+- [Virginia Woolf · The sum for thirteen children](https://ourword.ai/en/i/woolf/thirteen-children/): Virginia Woolf · The sum for thirteen children — When the work at home counts for nothing, count it in hours. A lifetime of work and nothing saved. Why does the work at home look as if it never happened, and how do you count it?
+- [Virginia Woolf · Writing in a rage](https://ourword.ai/en/i/woolf/write-in-a-rage/): Virginia Woolf · Writing in a rage — The grievance is real; don't let it hold the pen. You are carrying a grievance. It is a real one. Why does the work you make while carrying it come out bent?
 - [Wu Zetian · Promote out of turn, drop just as fast](https://ourword.ai/en/i/wu-zetian/promote-and-drop/): Wu Zetian · Promote out of turn, drop just as fast — Fast in, and fast out. Many of the people she raised were later demoted or killed. This is about why a method that looks chaotic actually worked.
 - [Wu Zetian · How did the chancellor lose this man](https://ourword.ai/en/i/wu-zetian/the-manifesto/): Wu Zetian · How did the chancellor lose this man — Recruiting from the pamphlet attacking you. A document tearing you to pieces is put in front of you. This is about what she said at the cruellest line in it.
 - [Xiang Yu · Break the pots, sink the boats](https://ourword.ai/en/i/xiang-yu/sinking-the-boats/): Xiang Yu · Break the pots, sink the boats — Everything on one throw. Julu was the high point of his life. This is about why the thing that won it so completely never changed afterwards.
@@ -588,7 +590,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [AI Bubble Monitor](https://ourword.ai/ai/)
 - [Zouni](https://ourword.ai/zouni/)
 
-## Index (227 entrys)
+## Index (228 entrys)
 
 - [Albert Einstein](https://ourword.ai/en/i/einstein/): Albert Einstein (Germany · 1879–1955) — Imagination. The physicist, and the father of relativity — but the legacy that travels furthest is not a formula, it is a way of working.
 - [Albert O. Hirschman](https://ourword.ai/en/i/hirschman/): Albert O. Hirschman (United States · 1915-2012) — Voice. A German-born American economist. He left Berlin in 1933, fought in Spain in 1936, spent 1940 in Marseille forging papers and finding mountain…
@@ -791,6 +793,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [Thucydides](https://ourword.ai/en/i/thucydides/): Thucydides (Ancient Greece · c. 460–400 BC) — History. An Athenian general who lived through the Peloponnesian War and wrote its history, regarded as the founder of critical history and a source of…
 - [Viktor Frankl](https://ourword.ai/en/i/frankl/): Viktor Frankl (1905–1997 · Vienna) — Meaning. Psychiatrist, camp survivor, and the founder of logotherapy. In Auschwitz he watched something he could not explain with physiology: under identical…
 - [Virginia Satir](https://ourword.ai/en/i/satir/): Virginia Satir (1964 · A founder of family therapy) — Under the iceberg. One of the people who invented family therapy. Her turning claim is that when one member of a family develops a problem, the…
+- [Virginia Woolf](https://ourword.ai/en/i/woolf/): Virginia Woolf (England · 1882–1941) — A room of one's own. English novelist and critic, author of Mrs Dalloway and To the Lighthouse, and one of the central figures of modernist fiction.
 - [Wang Anshi](https://ourword.ai/en/i/wang-anshi/): Wang Anshi (Northern Song · 1021–1086) — Learning. Chief minister of the Northern Song and one of the great prose writers of Tang and Song. The History of Song says he loved books as a boy and never…
 - [Wang Jian](https://ourword.ai/en/i/wang-jian/): Wang Jian (Qin · c. 280–220 BC) — Self-preservation. The leading general of Qin, who took Zhao, took Yan, took Chu and had a hand in the fall of five states: the man who actually executed the…
 - [Wang Xing](https://ourword.ai/en/i/wang-xing/): Wang Xing (Contemporary · 1979–) — Nine losses, one win. Founder of Meituan. Before it he had failed eight times: a Chinese Facebook, sold; a Chinese Twitter, shut down.

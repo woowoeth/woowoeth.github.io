@@ -12,6 +12,8 @@ SCENES = [
 
 # ── 决策 ──
 ("情绪上头", "要做决定", [
+    ("我带着火气做的东西，回头看全歪了。",
+     [("woolf", "write-in-a-rage")]),
     ("我在气头上，谁劝都听不进去。",
      [("liu-bei", "if-fa-zheng-were-here")]),
     ("这件事为什么让我这么难受？",
@@ -1292,6 +1294,10 @@ SCENES = [
      [("yan-ying", "the-man-he-ransomed")]),
 ]),
 ("家里的活没人算", "家里的事", [
+    ("我忙了这么多年，手里没有自己的钱。",
+     [("woolf", "thirteen-children")]),
+    ("我妈辛苦一辈子，怎么什么都没攒下？",
+     [("woolf", "thirteen-children")]),
     ("我做的这些，好像不算数。",
      [("hochschild", "second-shift"), ("hochschild", "emotional-labor")]),
     ("我在家全天连轴转，还被说没上班。",
