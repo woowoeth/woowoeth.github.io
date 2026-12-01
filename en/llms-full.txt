@@ -1,7 +1,7 @@
-# OurWord — 228 people and books on how the world actually works, across 2,600 years
+# OurWord — 229 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 228 entrys.
+# Full corpus, plain text. 229 entrys.
 
 ========================================================================
 ## Albert Einstein
@@ -849,7 +849,7 @@ Put forward ability alone, and I will use it. If only blameless men could serve,
 Liu Bang — Two ways of holding people: Liu Bang gave away money and trust, Cao Cao built rules and screened for ability. Han Feizi — The theory and its practitioner. Han Feizi wrote the system down; cutting his hair in place of his head is that system demonstrated on the man at the top. Duke Wen of Jin — Both faced people who had wavered. After Guandu, Cao Cao found letters his own officers had sent the enemy and burned them unread, clearing a whole group at once. Duke Wen faced them one at a time at his door, the man who had hunted him and the servant who ran off with his stores. He shut the door first, and opened it once they had made their case.
 
 ### Further
-Liu Bang Sun Tzu Han Feizi Sima Yi Guan Zhong Zhuge Liang Shang Yang Zhu Yuanzhang The Comprehensive Mirror Guo Jia Machiavelli Duke Wen of Jin Liu Bei
+Liu Bang Sun Tzu Han Feizi Sima Yi Guan Zhong Zhuge Liang Shang Yang Zhu Yuanzhang The Comprehensive Mirror Guo Jia Machiavelli Duke Wen of Jin Liu Bei Sun Quan
 
 ========================================================================
 ## Carl Jung
@@ -4110,10 +4110,10 @@ This week think of one person you brought in, promoted, or recently handed work 
 Having him is like a fish having water. They came to me. How can I abandon them? Do no wrong because it is small.
 
 ### Q: What should I read alongside?
-Liu Bang — Liu Bei claimed descent from the Han imperial house and fought under its banner four centuries after Liu Bang founded it. Both rose from ordinary families on the strength of able men around them. When Liu Bang lost his temper, a kick under the table from Zhang Liang and Chen Ping could turn him round mid-sentence. Liu Bei rarely showed anger at all, yet when he finally did, before the eastern war, no one could turn him. One could be pulled back in a rage; the other was calm until he wasn't, and then nobody could reach him.
+Liu Bang — Liu Bei claimed descent from the Han imperial house and fought under its banner four centuries after Liu Bang founded it. Both rose from ordinary families on the strength of able men around them. When Liu Bang lost his temper, a kick under the table from Zhang Liang and Chen Ping could turn him round mid-sentence. Liu Bei rarely showed anger at all, yet when he finally did, before the eastern war, no one could turn him. One could be pulled back in a rage; the other was calm until he wasn't, and then nobody could reach him. Sun Quan — Allies at Red Cliffs, enemies afterwards, each became an emperor. Late in life Liu Bei marched on Wu in a fury and ignored every minister who objected. Facing Cao Cao's fleet with a room urging surrender, Sun Quan listened to the one man who followed him outside. One shut the door in anger; the other left a gap in a room full of one voice.
 
 ### Further
-Zhuge Liang Cao Cao Liu Bang
+Zhuge Liang Cao Cao Liu Bang Sun Quan
 
 ========================================================================
 ## Liu Xiu
@@ -6232,6 +6232,40 @@ Han Xin — Two commanders who made a habit of winning outnumbered: Han Xin by p
 Sun Tzu Han Xin On War John Boyd Fan Zhongyan
 
 ========================================================================
+## Sun Quan
+URL: https://ourword.ai/en/i/sun-quan/
+Tags: Power and organisation, Qin, Han and the Six Dynasties, Back in the saddle
+
+Sun Quan (Late Han · Eastern Wu · 182–252) — Back in the saddle. Founding emperor of Eastern Wu, one of the Three Kingdoms. His father and elder brother won the lands south of the Yangtze; when his brother died in 200 the whole…
+
+### Q: What did this one leave behind?
+Founding emperor of Eastern Wu, one of the Three Kingdoms. His father and elder brother won the lands south of the Yangtze; when his brother died in 200 the whole enterprise passed to him before he was twenty. In 208 he allied with Liu Bei and turned back Cao Cao at Red Cliffs; later he took Jingzhou, held off Liu Bei's invasion, proclaimed himself emperor in 229 and died in 252 aged seventy-one. The historian Chen Shou praised his talent for using able men, and noted that he grew more suspicious with age.
+
+### Q: What actually happened?
+In 200 his brother Sun Ce died and left everything to him. Sun Quan could not stop weeping. His brother's chief of staff, Zhang Zhao, asked him whether this was a time for tears. Rivals were everywhere; to sit mourning by the rules of ritual was to open the gate and bow the robbers in. Zhang Zhao changed him out of his mourning clothes, helped him onto a horse and sent him out to review the troops. The family held five commanderies, and many of the men who served it were still waiting to see which way things went.
+
+### The parts · Seat the old guard first
+Taking over, he treated Zhang Zhao with the respect due a teacher, made Zhou Yu, Cheng Pu and Lü Fan his commanders, and brought in Lu Su and Zhuge Jin. He kept his brother's people and put each in the right place before thinking about changes. e.g. Inheriting a team, don't bring your own people in during week one. Find the veteran most willing to argue with you and seat them beside you.
+
+### The parts · Tell a strong enemy the truth
+In 213 Cao Cao attacked at Ruxu and the armies faced each other for over a month. Sun Quan sailed a light boat into view of Cao's camp. Then he wrote that the spring floods were rising and Cao should leave soon, and added that while Cao lived he could not rest. Sun Quan does not lie to me, Cao said, and withdrew. e.g. In a negotiation, naming plainly the thing the other side fears most can end it faster than ten arguments.
+
+### The parts · Late in life, he stopped hearing the truth
+In old age he trusted an inspector, Lü Yi, who applied the law harshly. His heir objected again and again; he did not listen, and his ministers fell silent. When Lü Yi's crimes came out and he was executed, Sun Quan blamed himself and sent an envoy to apologise to his generals and ask what should change. e.g. Find out you were misled by one report-writer for years? Apologise first to the people who stopped speaking up, then ask what you missed.
+
+### Q: How do I use it today?
+If you have just inherited something, list three people your predecessor left behind and ask which of them would tell you to your face that this is not what you should be doing now. Seat that one closest to you. If you have been in charge a long time, ask when someone last openly disagreed with you.
+
+### Lines to keep
+The day you take over, grief has to wait its turn. Seat the people you inherit before deciding whether to replace them. The longer you sit, the more you should count who still speaks.
+
+### Q: What should I read alongside?
+Liu Bei — Allies at Red Cliffs, enemies afterwards, each became an emperor. Late in life Liu Bei marched on Wu in a fury and ignored every minister who objected. Facing Cao Cao's fleet with a room urging surrender, Sun Quan listened to the one man who followed him outside. One shut the door in anger; the other left a gap in a room full of one voice.
+
+### Further
+Liu Bei Cao Cao Zhuge Liang
+
+========================================================================
 ## Sun Tzu
 URL: https://ourword.ai/en/i/sun-tzu/
 Tags: Strategy and competition, Pre-Qin and classical, Win first, then fight
@@ -8240,7 +8274,7 @@ I shall bend to the task until my strength is spent, and only then stop. Without
 Sima Yi — Talent against longevity: Zhuge Liang burned out at fifty-four, Sima Yi waited until seventy-three and collected everything. Fan Li — Two answers to having succeeded: Fan Li walked away at the summit, Zhuge Liang never put it down at all. Guan Zhong — Two first ministers serving an ambitious lord. Guan Zhong's man became hegemon; Zhuge Liang's cause never arrived. Zhang Juzheng — Two tragedies of being irreplaceable: after Zhuge Liang there was nobody to take over, after Zhang Juzheng the whole programme collapsed at once. Guo Jia — The two great advisers of the age divide on risk: Guo Jia looks for the move nobody expects and takes the narrow window, Zhuge Liang builds the position that cannot be knocked over. Liu Xiu — Both acted against someone close: Zhuge Liang executed Ma Su, whom he valued, to keep military law; Liu Xiu, in the same survey, struck hard at governors without merit and left the veteran Liu Long a way out. One is about no favourites; the other about how closeness makes holes in a rule.
 
 ### Further
-Cao Cao Sun Tzu Zeng Guofan Fan Li Sima Yi Li Shimin The Comprehensive Mirror Liu Xiu Liu Bei
+Cao Cao Sun Tzu Zeng Guofan Fan Li Sima Yi Li Shimin The Comprehensive Mirror Liu Xiu Liu Bei Sun Quan
 
 ========================================================================
 ## Zichan
@@ -22252,6 +22286,72 @@ Where it goes wrong: treating every good stretch as a reason to enlarge until th
 Recommending that the Huaihai campaign be undertaken.
 Hold the main force around Xuzhou and destroy it in stages.
 Name the new fact that widened the window, or do not enlarge.
+
+========================================================================
+## Sun Quan · Busier than I am?
+URL: https://ourword.ai/en/i/sun-quan/busier-than-me/
+Source: Records of the Three Kingdoms (Chen Shou), biography of Lü Meng, with Pei Songzhi's commentary quoting the Jiangbiao Zhuan
+Tags: Deep read, Sun Quan, Nobody is asking you to become a scholar, only to see how things went before
+
+He did not want a scholar. What is reading actually for, once you are already working and every hour is spoken for?
+
+### Q: What actually happened?
+Sun Quan told two of his generals, Lü Meng and Jiang Qin, that now they held real commands they should study and open their minds. Lü Meng said army life left him no time. Sun Quan asked whether he thought he was being told to master the classics and become an academic. Skim, he said, and see how things went before. You say you are busy: busier than I am? Then he gave them a short list: Sunzi, the Six Secret Teachings, the Zuo Zhuan, the Guoyu and the three histories.
+
+### The parts · Take the mountain away first
+Lü Meng was not afraid of a book. He was afraid of what stood behind it: the classics, scholarship, a lifetime of study. Sun Quan removed that first. Not a scholar, he said, just someone who has seen more of what happened before. A working general could manage that.
+e.g. Skip the two-year degree for now. Find the post-mortems of three companies in your field that failed, and read one a week.
+
+### The parts · A list cut to the job
+For two field commanders he chose military texts and histories: Sunzi and the Six Teachings on fighting, the chronicles on how earlier men won and lost. None of the classics he had read as a boy made the list. What you read depends on what you must decide tomorrow.
+e.g. Newly made team lead? Read your predecessor's handover notes and two books on managing people before any management textbook.
+
+### The parts · What happened next
+Lü Meng read so hard that old scholars could not keep up. Years later Lu Su, passing his camp, kept losing arguments to him and said he was no longer the Lü Meng he once knew. Sun Quan said few could match men who kept growing after they were grown.
+e.g. A sales lead of ten years reads one rival's lost-deal story each week. A year on, he is the one who can explain why deals die.
+
+### Q: How do I use it today?
+Where you are: a few years into working, always busy, feeling you ought to read more without knowing what for, or wondering whether to go back to school.
+Ask first: am I reading this for a title, or to see more cases like the one on my desk, and which decision tomorrow will I test it on?
+Where it goes wrong: reading it as skimming is enough and nobody needs to study properly. Sun Quan said skim to two men already commanding troops, whose work gave every old story somewhere to land. Someone with nothing in hand who only skims keeps nothing. He had read the classics properly himself as a boy. Nor does it mean all reading pays: his list was narrow and chosen for the job.
+
+### Lines to keep
+Too busy to read? Compare diaries first.
+Write the reading list from tomorrow's problems.
+Old stories stick to people who have work to hang them on.
+
+========================================================================
+## Sun Quan · Where would you go?
+URL: https://ourword.ai/en/i/sun-quan/where-would-you-go/
+Source: Records of the Three Kingdoms (Chen Shou), biography of Lu Su, with Pei Songzhi's commentary on Sun Quan and Zhou Yu quoting the Jiangbiao Zhuan
+Tags: Deep read, Sun Quan, When the whole room agrees, ask what each of them stands to lose
+
+The whole room urged him to surrender. When everyone pushes you down the same road, how should you hear them?
+
+### Q: What actually happened?
+In 208 Cao Cao took Jingzhou and wrote to Sun Quan that he had a navy of eight hundred thousand and would meet him for a hunt in Wu. Every face in the council went pale, and every voice said submit. Only Lu Su said nothing. When Sun Quan stepped out to change his clothes, Lu Su followed him under the eaves. I could surrender, he said; Cao Cao would send me home with a minor post and I would rise again in time. If you surrender, where would you go?
+
+### The parts · One word, two prices
+Lu Su did not argue whether surrender was right. He did a sum. For the advisers, surrender meant a new master and the same career. For Sun Quan it meant nowhere to stand. The more united the advice, the more you need to ask what each adviser gains or loses.
+e.g. The whole team wants to sell the company. Their options vest and they get new jobs. You are the founder. Who are you afterwards?
+
+### The parts · Dissent happens outside the room
+Lu Su said nothing in the meeting. When a room speaks with one voice, a different view said aloud gets pushed back down. He waited until Sun Quan stepped out. Sun Quan understood at once, took his hand and asked what he wanted to say.
+e.g. The review passes unanimously. Afterwards, find the one person who never spoke and ask what they were going to say.
+
+### The parts · Do the sums, then cut the road back
+Zhou Yu returned and argued to fight. Sun Quan drew his sword and cut the desk before him: whoever speaks of surrender again goes the same way. That night Zhou Yu did the numbers: Cao's northern troops were tired and far fewer than claimed, and the newly surrendered men still wavering.
+e.g. Once the argument is done and the numbers are in, say so: this is decided, and new data comes to me privately.
+
+### Q: How do I use it today?
+Where you are: a big decision is yours, and nearly everyone around you is urging the same safe, respectable path. You cannot say what is wrong with it, but you are not convinced.
+Ask first: if this path works or fails, what does each adviser gain or lose, and is it the same as what I gain or lose? Is there someone who has not spoken?
+Where it goes wrong: reading it as whatever everyone advises must be wrong, or everyone advising me is self-serving. Lu Su did not accuse anyone; he pointed out that their position differed from Sun Quan's. Nor did Sun Quan decide on that sum alone; Zhou Yu's count of the troops came that same night. A different price is a reason to redo the sums yourself, not to do the opposite.
+
+### Lines to keep
+The more united the advice, the more you should ask its price.
+Some people can step down and still have ground to stand on.
+The sentence that matters is often said after the meeting.
 
 ========================================================================
 ## Sun Tzu · Win first, then fight

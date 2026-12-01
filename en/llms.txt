@@ -1,9 +1,9 @@
 # OurWord (OurWord)
 
-> 228 people and books on how the world actually works, across 2,600 years
+> 229 people and books on how the world actually works, across 2,600 years
 > See how people before you handled it.
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 228 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 229 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
 ## Read it
 
@@ -19,10 +19,10 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [The industrial age](https://ourword.ai/en/t/the-industrial-age/) — 68
 - [Modern](https://ourword.ai/en/t/modern/) — 67
 - [Pre-Qin and classical](https://ourword.ai/en/t/pre-qin-and-classical/) — 36
-- [Power and organisation](https://ourword.ai/en/t/power-and-organisation/) — 34
+- [Power and organisation](https://ourword.ai/en/t/power-and-organisation/) — 35
 - [Learning and growth](https://ourword.ai/en/t/learning-and-growth/) — 25
 - [Mind and feeling](https://ourword.ai/en/t/mind-and-feeling/) — 25
-- [Qin, Han and the Six Dynasties](https://ourword.ai/en/t/qin-han-and-the-six-dynasties/) — 24
+- [Qin, Han and the Six Dynasties](https://ourword.ai/en/t/qin-han-and-the-six-dynasties/) — 25
 - [Money and risk](https://ourword.ai/en/t/money-and-risk/) — 22
 - [Starting and building](https://ourword.ai/en/t/starting-and-building/) — 22
 - [How the world works](https://ourword.ai/en/t/how-the-world-works/) — 21
@@ -456,6 +456,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [Su Shi · I dare not write](https://ourword.ai/en/i/su-shi/no-more-writing/): Su Shi · I dare not write — Stopping the defence is a decision. After his own words were used to build a case against him, did he keep writing? The question is which kind he stopped.
 - [Su Yu · Daring to say it plainly](https://ourword.ai/en/i/su-yu/daring-to-state/): Su Yu · Daring to say it plainly — How to overturn an order from above. The strategy settled above him sent his force south across the river. This is how a subordinate turned a standing order around.
 - [Su Yu · Turning a small plan into a large one](https://ourword.ai/en/i/su-yu/enlarging-huaihai/): Su Yu · Turning a small plan into a large one — Enlarging when the opening appears. The name of the campaign came from his telegram. This is about how an operation got enlarged into a decisive battle while it was running.
+- [Sun Quan · Busier than I am?](https://ourword.ai/en/i/sun-quan/busier-than-me/): Sun Quan · Busier than I am? — Nobody is asking you to become a scholar, only to see how things went before. He did not want a scholar. What is reading actually for, once you are already working and every hour is spoken for?
+- [Sun Quan · Where would you go?](https://ourword.ai/en/i/sun-quan/where-would-you-go/): Sun Quan · Where would you go? — When the whole room agrees, ask what each of them stands to lose. The whole room urged him to surrender. When everyone pushes you down the same road, how should you hear them?
 - [Sun Tzu · Win first, then fight](https://ourword.ai/en/i/sun-tzu/win-before-fighting/): Sun Tzu · Win first, then fight — The work happens before the clash. Everyone quotes it as bravado. Read slowly it says the opposite: by the time you are fighting, it is mostly decided.
 - [Sun Tzu · Know both, and know which is harder](https://ourword.ai/en/i/sun-tzu/know-both/): Sun Tzu · Know both, and know which is harder — Your own numbers are the flattered ones. Quoted for two thousand years, usually as a case for research. The half everybody skips is the one about yourself.
 - [Sun Tzu · The best fight is the one nobody has](https://ourword.ai/en/i/sun-tzu/win-without-fighting/): Sun Tzu · The best fight is the one nobody has — Winning a hundred times is not the top of the list. A hundred victories sounds like the ceiling. He says it isn't, and the reason is arithmetic rather than modesty.
@@ -590,7 +592,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [AI Bubble Monitor](https://ourword.ai/ai/)
 - [Zouni](https://ourword.ai/zouni/)
 
-## Index (228 entrys)
+## Index (229 entrys)
 
 - [Albert Einstein](https://ourword.ai/en/i/einstein/): Albert Einstein (Germany · 1879–1955) — Imagination. The physicist, and the father of relativity — but the legacy that travels furthest is not a formula, it is a way of working.
 - [Albert O. Hirschman](https://ourword.ai/en/i/hirschman/): Albert O. Hirschman (United States · 1915-2012) — Voice. A German-born American economist. He left Berlin in 1933, fought in Spain in 1936, spent 1940 in Marseille forging papers and finding mountain…
@@ -763,6 +765,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [Su Qin](https://ourword.ai/en/i/su-qin/): Su Qin (Warring States · dates unknown) — Fix one thing first. A Warring States strategist with a biography in the Records of the Grand Historian, which says he studied under Master Guigu, argued for…
 - [Su Shi](https://ourword.ai/en/i/su-shi/): Su Shi (Northern Song · 1037–1101) — Unbowed. One of the great Chinese poets, and also a calligrapher, a painter, a hydraulic engineer, a cook and a provincial governor.
 - [Su Yu](https://ourword.ai/en/i/su-yu/): Su Yu (China · 1907–1984) — Outnumbered. A field commander who was almost always the smaller force and who is worth reading for exactly that reason.
+- [Sun Quan](https://ourword.ai/en/i/sun-quan/): Sun Quan (Late Han · Eastern Wu · 182–252) — Back in the saddle. Founding emperor of Eastern Wu, one of the Three Kingdoms. His father and elder brother won the lands south of the Yangtze; when his…
 - [Sun Tzu](https://ourword.ai/en/i/sun-tzu/): Sun Tzu (Spring and Autumn · c. 500 BC) — Win first, then fight. Thirteen short chapters, and the most quoted strategy book in the world. The argument underneath it is not about cunning: the winner…
 - [Søren Kierkegaard](https://ourword.ai/en/i/kierkegaard/): Søren Kierkegaard (Denmark · 1813–1855) — Choosing. A Danish philosopher, born in Copenhagen in 1813 and dead in the same city in 1855. In 1843 he published Either/Or under a pseudonym, and that year…
 - [Taiichi Ohno](https://ourword.ai/en/i/ohno/): Taiichi Ohno (1912–1990 · Toyota, Japan) — Ask why five times. The principal architect of the Toyota Production System. Three things he worked out on the shop floor became common sense across…

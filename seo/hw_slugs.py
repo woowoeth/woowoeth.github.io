@@ -34,6 +34,7 @@ SLUGS = {
     "孟德尔": "mendel",
     "帕斯卡": "pascal",
     "王安石": "wang-anshi",
+    "孙权": "sun-quan",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",
     "弗吉尼亚·伍尔夫": "woolf",

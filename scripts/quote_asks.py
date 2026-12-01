@@ -722,6 +722,12 @@ QUOTE_ASKS = {
     "woolf/write-in-a-rage":
         "我带着火气做的东西，回头看全歪了。",
 
+    # 孙权
+    "sun-quan/busier-than-me":
+        "我都工作了，还读书干什么？",
+    "sun-quan/where-would-you-go":
+        "满屋子都劝我认了，就我心里不服。",
+
     # 刘备
     "liu-bei/if-fa-zheng-were-here":
         "我在气头上，谁劝都听不进去。",

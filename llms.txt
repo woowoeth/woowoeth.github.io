@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 228 people and books on how the world actually works, across 2,600 years
+> 229 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 228 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 229 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 228 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 229 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -21,16 +21,16 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [工业时代](https://ourword.ai/t/industrial-age/) — 72
 - [现代](https://ourword.ai/t/modern/) — 63
 - [先秦与古典时代](https://ourword.ai/t/classical-era/) — 38
-- [权力与组织](https://ourword.ai/t/power/) — 34
+- [权力与组织](https://ourword.ai/t/power/) — 35
 - [心智与情绪](https://ourword.ai/t/mind/) — 26
 - [学习与成长](https://ourword.ai/t/learning/) — 24
 - [财富与风险](https://ourword.ai/t/wealth/) — 23
 - [创业与产品](https://ourword.ai/t/startups/) — 22
 - [谋略与竞争](https://ourword.ai/t/strategy/) — 21
 - [家庭与关系](https://ourword.ai/t/family/) — 20
+- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 20
 - [识人与相处](https://ourword.ai/t/people/) — 20
 - [世界如何运转](https://ourword.ai/t/world/) — 20
-- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 19
 - [中古](https://ourword.ai/t/medieval/) — 19
 - [身心与生活](https://ourword.ai/t/living/) — 18
 - [近世](https://ourword.ai/t/early-modern/) — 17
@@ -462,6 +462,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [苏轼 · 不敢作文字](https://ourword.ai/i/su-shi/no-more-writing/): 苏轼 · 不敢作文字——停止辩解是个决定。被人拿文字构陷之后还写不写。这一篇要回答的是：他停掉的到底是哪一类。
 - [粟裕 · 斗胆直陈](https://ourword.ai/i/su-yu/daring-to-state/): 粟裕 · 斗胆直陈——推翻上级部署的姿态。中央已定的战略是他率三个纵队渡江南进。这一篇要回答的是：一个下级怎么把既定部署翻了过来。
 - [粟裕 · 把小淮海打成大淮海](https://ourword.ai/i/su-yu/enlarging-huaihai/): 粟裕 · 把小淮海打成大淮海——战机出现时敢于扩大方案。淮海战役这个名字出自他的电报。这一篇要回答的是：一场战役怎么在进行中被扩成决战。
+- [孙权 · 卿言多务，孰若孤](https://ourword.ai/i/sun-quan/busier-than-me/): 孙权 · 卿言多务，孰若孤——不要你当博士，要你多见几件往事。他不要你当博士。这一篇要回答的是：已经在做事、手上全是事的人，读书到底图什么。
+- [孙权 · 欲安所归](https://ourword.ai/i/sun-quan/where-would-you-go/): 孙权 · 欲安所归——满屋子都劝你的时候，先算劝的人各自赔什么。满屋子都劝他投降。这一篇要回答的是：所有人都劝你走同一条路时，你该怎么听。
 - [孙子兵法 · 先胜而后求战](https://ourword.ai/i/sun-tzu/win-before-fighting/): 孙子兵法 · 先胜而后求战——赢在开打之前。输了的人常说运气不好，赢了的人常说打得漂亮。这一篇要回答的是：胜负在哪一刻其实已经定了。
 - [孙子兵法 · 知彼知己](https://ourword.ai/i/sun-tzu/know-both/): 孙子兵法 · 知彼知己——先算清楚再动。「知己知彼」被引用了两千年，多数人只记住了上半句的意思。这一篇要回答的是：知到什么程度才算知。
 - [孙子兵法 · 不战而屈人之兵](https://ourword.ai/i/sun-tzu/win-without-fighting/): 孙子兵法 · 不战而屈人之兵——最好的仗不用打。百战百胜听起来是最高成就。孙子说不是。这一篇要回答的是：为什么打赢一百次仍然是次优解。
@@ -596,7 +598,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (228 entrys)
+## Index (229 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -667,6 +669,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [子产](https://ourword.ai/i/zichan/): 子产（春秋·郑·前522年卒）——据理。春秋后期郑国的执政，名公孙侨，字子产。郑国夹在晋、楚两个大国之间，他执政二十多年，对外不卑不亢，对内定章程。《左传》记他的事最多，《史记·循吏列传》有传。这一页只取他怎么和比自己大得多的一方谈条件：先拿出对方自己也认的旧规矩，再说难处；对方开口要东西，先想第一次让了，往后拿什么理
 - [子贡](https://ourword.ai/i/zigong/): 子贡（春秋·卫·前520年生）——义利。端木赐，字子贡，卫国人，比孔子小三十一岁，《史记·仲尼弟子列传》有本传，孔门十哲里以言语著称。他口才好，做过鲁、卫两国的相；又会做生意，贱买贵卖、随行情转手，家累千金，《货殖列传》说孔子七十多个弟子里数他最富。孔子死后，弟子们守丧三年各自散去，只有他在墓旁又住了三年。收他是因为「
 - [孙子兵法](https://ourword.ai/i/sun-tzu/): 孙子兵法（春秋·前500年前后）——先胜后战。十三篇，中国最重要的战略体系，2500年来被兵家、商家、政治家反复研读。孙子的核心逻辑是：赢家在开战前就确保了胜利，失败者是先打再想怎么赢。这不是在说运气，是在说准备的深度决定结果的高度。孙子本人凭此书被吴王重用，以三万兵破楚国二十万，攻入楚国都城郢。
+- [孙权](https://ourword.ai/i/sun-quan/): 孙权（东汉末·孙吴·182-252）——扶上马。孙权，字仲谋，三国孙吴的开国皇帝，《三国志》有《吴主传》。父亲孙坚、哥哥孙策打下江东，建安五年孙策死，把事业交给不到二十岁的他。建安十三年他和刘备联手，在赤壁击退曹操；后来袭取荆州，又在夷陵挡住刘备的东征；黄龙元年称帝，神凤元年死，年七十一。陈寿评他屈身忍辱、任才尚计，也说他多猜
 - [孟子](https://ourword.ai/i/mencius/): 孟子（战国·前372—前289）——得民。孔子之后最能把儒家写成统治操作系统的人。他不把「仁」当成德行标语，而是当成权力能不能续上的约束条件：税、兵、杀人权一旦失据，政权先空再垮。周游列国而不遇合，这份清醒没换来官位，却把「民为贵」写成了后世治国者躲不掉的警句。
 - [孟德尔](https://ourword.ai/i/mendel/): 孟德尔（奥地利帝国·1822-1884）——遗传。孟德尔，奥地利帝国布尔诺一座奥古斯丁会修道院的修士，遗传学的奠基人。1856 年到 1863 年，他在修道院的园子里做豌豆杂交，1866 年发表《植物杂交实验》，头一次拿数出来的比例说明性状怎样一代代往下传。论文当时几乎没人注意，1900 年被三位植物学家各自重新找到，遗传学从这
 - [安迪·格鲁夫](https://ourword.ai/i/grove/): 安迪·格鲁夫（美国·1936-2016）——战略转折点。英特尔第三号员工、第四任 CEO。接手时英特尔是一家被日本人打到墙角的内存公司，卸任时是全球最大的芯片公司，市值增长约 30 倍。他真正的贡献不是造芯片，是把「一家已经赢了的公司如何不死」写成了方法论——《只有偏执狂才能生存》讲战略转折点，《高产出管理》是今天所有 OKR 与一对

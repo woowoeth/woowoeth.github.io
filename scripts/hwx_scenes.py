@@ -78,6 +78,8 @@ SCENES = [
      [("caesar", "the-rubicon"), ("caesar", "clementia")]),
 ]),
 ("不可逆的决定", "要做决定", [
+    ("人人劝我退，可他们退了还有地方去。",
+     [("sun-quan", "where-would-you-go")]),
     ("这一步迈出去就收不回来了。",
      [("caesar", "the-rubicon"), ("xiang-yu", "sinking-the-boats")]),
     ("把退路堵死，是勇还是蠢？",
@@ -128,6 +130,8 @@ SCENES = [
      [("fan-zhongyan", "the-famine-ledger")]),
 ]),
 ("全票通过", "要做决定", [
+    ("满屋子都劝我认了，就我心里不服。",
+     [("sun-quan", "where-would-you-go")]),
     ("大家都这么做，这就算理由了吗。",
      [("arendt", "thinking-as-a-duty"), ("crowd", "descent-in-crowds")]),
     ("所有人都同意，我反而心虚。",
@@ -1470,6 +1474,8 @@ SCENES = [
      [("maslach", "six-mismatches"), ("sapolsky", "predictability")]),
 ]),
 ("时间不够用", "身体与精力", [
+    ("我忙成这样，哪有工夫读书。",
+     [("sun-quan", "busier-than-me")]),
     ("一天下来，没一件是我自己的事。",
      [("seneca", "on-shortness-of-life"), ("cal-newport", "schedule-the-depth")]),
     ("我到底该砍掉哪一块？",
@@ -1541,6 +1547,8 @@ SCENES = [
      [("thinking-fast-and-slow", "wysiati"), ("socrates", "knowing-not-knowing")]),
 ]),
 ("要不要接着读书", "刚起步", [
+    ("我都工作了，还读书干什么？",
+     [("sun-quan", "busier-than-me")]),
     ("读完这个，我手上多了哪样能用的。",
      [("fukuzawa", "practical-learning"), ("excellent-sheep", "hurdles")]),
     ("读还是工作，我怕选错了。",
