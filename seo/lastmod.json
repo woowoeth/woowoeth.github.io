@@ -540,8 +540,8 @@
   "h": "3b8a6fadc6c3e86d"
  },
  "i/darwin/": {
-  "d": "2026-11-24",
-  "h": "a5c3388d795d3df7"
+  "d": "2026-12-02",
+  "h": "91972256c9d0084c"
  },
  "i/darwin/a-good-days-work/": {
   "d": "2026-11-19",
@@ -752,8 +752,8 @@
   "h": "603966977a10fe14"
  },
  "i/franklin/": {
-  "d": "2026-11-21",
-  "h": "043338f4f65406f1"
+  "d": "2026-12-02",
+  "h": "920f97fa4a47c333"
  },
  "i/franklin/never-say-certainly/": {
   "d": "2026-08-29",
@@ -1212,8 +1212,8 @@
   "h": "268b2785da8dc99a"
  },
  "i/john-ratey/": {
-  "d": "2026-10-11",
-  "h": "b49004a61f4ac129"
+  "d": "2026-12-02",
+  "h": "b4876468eb5e0bca"
  },
  "i/john-ratey/exercise-for-the-brain/": {
   "d": "2026-08-30",
@@ -1334,6 +1334,18 @@
  "i/kleinman/eight-questions/": {
   "d": "2026-09-01",
   "h": "aeb40db894bb8451"
+ },
+ "i/kleitman/": {
+  "d": "2026-12-02",
+  "h": "2f277ef909e11371"
+ },
+ "i/kleitman/low-tide-hours/": {
+  "d": "2026-12-02",
+  "h": "73d85f5d877e4821"
+ },
+ "i/kleitman/twenty-eight-hours/": {
+  "d": "2026-12-02",
+  "h": "1eca6abe545e30ec"
  },
  "i/konnikova/": {
   "d": "2026-10-18",
@@ -2156,8 +2168,8 @@
   "h": "b6ba2b089e742cd2"
  },
  "i/sapolsky/": {
-  "d": "2026-10-11",
-  "h": "bdefa7481c6f273a"
+  "d": "2026-12-02",
+  "h": "571d22e740ede164"
  },
  "i/sapolsky/predictability/": {
   "d": "2026-08-31",

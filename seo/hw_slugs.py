@@ -35,6 +35,7 @@ SLUGS = {
     "帕斯卡": "pascal",
     "王安石": "wang-anshi",
     "孙权": "sun-quan",
+    "纳撒尼尔·克莱特曼": "kleitman",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",
     "弗吉尼亚·伍尔夫": "woolf",

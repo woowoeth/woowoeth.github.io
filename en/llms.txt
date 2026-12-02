@@ -1,9 +1,9 @@
 # OurWord (OurWord)
 
-> 229 people and books on how the world actually works, across 2,600 years
+> 230 people and books on how the world actually works, across 2,600 years
 > See how people before you handled it.
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 229 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 230 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
 ## Read it
 
@@ -16,7 +16,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [The industrial age](https://ourword.ai/en/t/the-industrial-age/) — 68
+- [The industrial age](https://ourword.ai/en/t/the-industrial-age/) — 69
 - [Modern](https://ourword.ai/en/t/modern/) — 67
 - [Pre-Qin and classical](https://ourword.ai/en/t/pre-qin-and-classical/) — 36
 - [Power and organisation](https://ourword.ai/en/t/power-and-organisation/) — 35
@@ -29,7 +29,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [Strategy and competition](https://ourword.ai/en/t/strategy-and-competition/) — 21
 - [Family and relationships](https://ourword.ai/en/t/family-and-relationships/) — 20
 - [Reading people](https://ourword.ai/en/t/reading-people/) — 20
-- [Body and daily life](https://ourword.ai/en/t/body-and-daily-life/) — 18
+- [Body and daily life](https://ourword.ai/en/t/body-and-daily-life/) — 19
 - [Early modern](https://ourword.ai/en/t/early-modern/) — 17
 - [Medieval](https://ourword.ai/en/t/medieval/) — 16
 
@@ -270,6 +270,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [Arthur Kleinman · The Disease and the Illness](https://ourword.ai/en/i/kleinman/disease-and-illness/): Arthur Kleinman · The Disease and the Illness — Two different things. The doctor says it is manageable and your life has caved in. Why Kleinman insists these are two separate things.
 - [Arthur Kleinman · The Eight Questions](https://ourword.ai/en/i/kleinman/eight-questions/): Arthur Kleinman · The Eight Questions — The last one asks what you are afraid of. What to ask, and what to be asked, in a consultation. Why Kleinman's list has these eight questions on it.
 - [Arthur Kleinman · When Curing Fails, Care Does Not](https://ourword.ai/en/i/kleinman/caring-when-curing-fails/): Arthur Kleinman · When Curing Fails, Care Does Not — Ten years looking after his wife taught him this. Some illnesses cannot be cured. What is left to do. The answer Kleinman reached after ten years of caring for his wife.
+- [Nathaniel Kleitman · A twenty-eight-hour day](https://ourword.ai/en/i/kleitman/twenty-eight-hours/): Nathaniel Kleitman · A twenty-eight-hour day — Can't sleep? Check whether your clock has got there yet. Bedtime comes and you are wide awake. Can a broken sleep schedule be forced back into shape by one night of resolve?
+- [Nathaniel Kleitman · The low-tide hours](https://ourword.ai/en/i/kleitman/low-tide-hours/): Nathaniel Kleitman · The low-tide hours — What you decide at 3 a.m. can wait for daylight. Awake in the night, and every thought gets darker. How far should you trust a conclusion reached at that hour?
 - [Maria Konnikova · The con artist does not build trust](https://ourword.ai/en/i/konnikova/not-manufacturing-trust/): Maria Konnikova · The con artist does not build trust — He uses the need you already have. The first question after being taken in is how could I be so stupid. That question is itself the wrong one.
 - [Maria Konnikova · A transition is the dangerous window](https://ourword.ai/en/i/konnikova/transition-is-the-window/): Maria Konnikova · A transition is the dangerous window — When the old method stops fitting. One person's judgement is roughly constant across a life, yet the losses cluster in a few stretches. This is about which ones.
 - [Kristin Neff · Self-compassion is not self-esteem](https://ourword.ai/en/i/kristin-neff/not-self-esteem/): Kristin Neff · Self-compassion is not self-esteem — One of them needs a comparison and the other does not. Self-esteem is the word this generation grew up inside. The question is why it goes missing exactly when it is needed.
@@ -592,7 +594,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [AI Bubble Monitor](https://ourword.ai/ai/)
 - [Zouni](https://ourword.ai/zouni/)
 
-## Index (229 entrys)
+## Index (230 entrys)
 
 - [Albert Einstein](https://ourword.ai/en/i/einstein/): Albert Einstein (Germany · 1879–1955) — Imagination. The physicist, and the father of relativity — but the legacy that travels furthest is not a formula, it is a way of working.
 - [Albert O. Hirschman](https://ourword.ai/en/i/hirschman/): Albert O. Hirschman (United States · 1915-2012) — Voice. A German-born American economist. He left Berlin in 1933, fought in Spain in 1936, spent 1940 in Marseille forging papers and finding mountain…
@@ -726,6 +728,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [Murray Bowen](https://ourword.ai/en/i/bowen/): Murray Bowen (1978 · Family systems theory) — Differentiation. The psychiatrist who assembled family systems theory. His central concern is differentiation of self: whether a person can stay in…
 - [Napoleon](https://ourword.ai/en/i/napoleon/): Napoleon (France · 1769–1821) — Concentration. A poor Corsican who at twenty was not even a Frenchman by birth, emperor ten years later, and dead alone on Saint Helena ten years after that at…
 - [Nassim Taleb](https://ourword.ai/en/i/taleb/): Nassim Taleb (1960– · Lebanon and New York) — Antifragile. Lebanese, an options trader before he was a theorist of risk. He watched the Lebanese civil war, the 1987 crash and the 2008 crisis at close…
+- [Nathaniel Kleitman](https://ourword.ai/en/i/kleitman/): Nathaniel Kleitman (United States · 1895–1999) — Sleep. American physiologist and the founder of modern sleep research. Born in Kishinev in the Russian Empire, he reached the United States in 1915…
 - [Naval Ravikant](https://ourword.ai/en/i/naval/): Naval Ravikant (Contemporary · 1974–) — Leverage. Co-founder of AngelList and an early investor in Twitter, Uber and Notion. In 2018 he posted a numbered thread called how to get rich without getting…
 - [Neil Postman](https://ourword.ai/en/i/postman/): Neil Postman (United States · 1931-2003) — Cost. An American media critic who taught at New York University; Amusing Ourselves to Death (1985) and Technopoly (1992) are the two hard ones.
 - [Nelson Mandela](https://ourword.ai/en/i/mandela/): Nelson Mandela (South Africa · 1918–2013) — Reconciliation. Twenty-seven years in prison, and no revenge on the way out. He chose reconciliation and built the rainbow nation instead, which is the…

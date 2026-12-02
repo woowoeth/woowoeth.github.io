@@ -722,6 +722,12 @@ QUOTE_ASKS = {
     "woolf/write-in-a-rage":
         "我带着火气做的东西，回头看全歪了。",
 
+    # 纳撒尼尔·克莱特曼
+    "kleitman/twenty-eight-hours":
+        "我想早点睡，可一到点就是不困。",
+    "kleitman/low-tide-hours":
+        "我半夜醒着，越想越觉得完了。",
+
     # 孙权
     "sun-quan/busier-than-me":
         "我都工作了，还读书干什么？",

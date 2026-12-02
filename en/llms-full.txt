@@ -1,7 +1,7 @@
-# OurWord — 229 people and books on how the world actually works, across 2,600 years
+# OurWord — 230 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 229 entrys.
+# Full corpus, plain text. 230 entrys.
 
 ========================================================================
 ## Albert Einstein
@@ -553,7 +553,7 @@ Turn self-improvement from resolve into a system. Pick one behaviour for this we
 Never leave that till tomorrow which you can do today. It is hard for an empty bag to stand upright. Well done is better than well said. He that has once done you a kindness will be more ready to do you another.
 
 ### Q: What should I read alongside?
-Zeng Guofan — The matched pair of the two hemispheres: both of ordinary natural ability, both forging themselves with a daily ledger — between them the evidence that character is an engineering problem rather than a gift. Naval Ravikant — The same algorithm two hundred and fifty years apart: compounding, leverage, reputation, and the pursuit of knowledge once money stops being the question. La Rochefoucauld — Franklin believed virtue could be drilled in with a chart. La Rochefoucauld thought what gets drilled in is the appearance of virtue. Read the two together for a year. Atomic Habits — Two schemes of self-improvement: Franklin worked one virtue a week by attention, Clear takes the four stages of a behaviour apart and edits the surroundings instead. BJ Fogg — Franklin practised one virtue a week and ran on self-discipline. Fogg lowers the difficulty until no discipline is required. William James — Both taught people to change their habits. Franklin listed thirteen virtues, watched one a week, marked each fault with a black spot in a little book, and admitted he never reached the perfection he wanted, only became better and happier. James said to allow no exception until a new habit has rooted, because every lapse is counted. One tolerates daily marks and lets them shrink; the other refuses the first gap.
+Zeng Guofan — The matched pair of the two hemispheres: both of ordinary natural ability, both forging themselves with a daily ledger — between them the evidence that character is an engineering problem rather than a gift. Naval Ravikant — The same algorithm two hundred and fifty years apart: compounding, leverage, reputation, and the pursuit of knowledge once money stops being the question. La Rochefoucauld — Franklin believed virtue could be drilled in with a chart. La Rochefoucauld thought what gets drilled in is the appearance of virtue. Read the two together for a year. Atomic Habits — Two schemes of self-improvement: Franklin worked one virtue a week by attention, Clear takes the four stages of a behaviour apart and edits the surroundings instead. BJ Fogg — Franklin practised one virtue a week and ran on self-discipline. Fogg lowers the difficulty until no discipline is required. William James — Both taught people to change their habits. Franklin listed thirteen virtues, watched one a week, marked each fault with a black spot in a little book, and admitted he never reached the perfection he wanted, only became better and happier. James said to allow no exception until a new habit has rooted, because every lapse is counted. One tolerates daily marks and lets them shrink; the other refuses the first gap. Nathaniel Kleitman — Franklin's Poor Richard told readers that early to bed and early to rise made a man healthy, wealthy and wise, treating the schedule as a virtue of self-discipline. In the cave Kleitman watched two men keep the same timetable, one adapting and one never managing it. One saw sleep hours as a matter of will; the other went to measure where the body's clock actually stood.
 
 ### Further
 Zeng Guofan Charlie Munger Warren Buffett Naval Ravikant Xunzi Atomic Habits BJ Fogg Cal Newport William James
@@ -988,7 +988,7 @@ The fact against you is the first one you forget. Not the quickest? Think about 
 Isaac Newton — Both faced the question of who thought of it first. Newton fought Leibniz over the calculus for years, and the Royal Society report that found for him came from a committee appointed while he was its president. Darwin handed his old draft to two friends, published jointly with Wallace, and Wallace later called his own book on evolution Darwinism. Gregor Mendel — They lived at the same time and both asked how living things pass on what they are. Darwin gathered material for twenty years and wrote a book that covered everything and was argued over at once. Mendel worked on one plant, wrote one paper, and was not cited for thirty-four years. One went as wide as possible, the other as narrow; later genetics needed both.
 
 ### Further
-Isaac Newton Richard Feynman Karl Popper Gregor Mendel
+Isaac Newton Richard Feynman Karl Popper Gregor Mendel Nathaniel Kleitman
 
 ========================================================================
 ## Charles P. Kindleberger
@@ -3391,7 +3391,7 @@ Exercise doesn't only shape the body. It shapes the brain. Anxiety is heavily ph
 Robert Sapolsky — Same system, two handles: Sapolsky on what keeps it switched on, Ratey on how to switch it off today.
 
 ### Further
-Robert Sapolsky Rat Park Cal Newport The Yellow Emperor's Inner Classic
+Robert Sapolsky Rat Park Cal Newport The Yellow Emperor's Inner Classic Nathaniel Kleitman
 
 ========================================================================
 ## Julius Caesar
@@ -4810,6 +4810,40 @@ George Soros — Two strategies for uncertainty: Soros hunts the market's error 
 Tao Te Ching Naval Ravikant Fan Li Sun Tzu Ray Dalio Thomas Schelling Konosuke Matsushita Epictetus Benjamin Graham Hu Xueyan Jesse Livermore Friedrich Hayek Howard Marks Scarcity Jim Simons George Soros Technological Revolutions Thinking, Fast and Slow Sapiens The Sovereign Individual John Maynard Keynes
 
 ========================================================================
+## Nathaniel Kleitman
+URL: https://ourword.ai/en/i/kleitman/
+Tags: Body and daily life, The industrial age, Sleep
+
+Nathaniel Kleitman (United States · 1895–1999) — Sleep. American physiologist and the founder of modern sleep research. Born in Kishinev in the Russian Empire, he reached the United States in 1915 and joined the physiology…
+
+### Q: What did this one leave behind?
+American physiologist and the founder of modern sleep research. Born in Kishinev in the Russian Empire, he reached the United States in 1915 and joined the physiology department of the University of Chicago in 1925, where he ran the first laboratory devoted to sleep. His Sleep and Wakefulness (1939) gathered the field into one book; in 1953 he and his student Eugene Aserinsky reported rapid eye movement sleep. He died in 1999 aged 104.
+
+### Q: What actually happened?
+In the early 1950s Kleitman set his graduate student Eugene Aserinsky to watch the eyes of people asleep, babies first and then adults. Aserinsky found that at certain points in the night the eyes darted about under the lids, stopped, and some time later started again. Woken during those spells, sleepers often said they had been dreaming, and vividly. In September 1953 the two published the finding in Science. Until then many assumed that a sleeping brain was simply idle.
+
+### The parts · A night is not one solid block
+The spells of rapid eye movement come back again and again through the night. Sleep is not one flat stretch from lights out to morning; it runs in stages, and the brain is busy inside them. e.g. You woke once in the night. Don't conclude straight away that the whole night was wasted.
+
+### The parts · An unfashionable subject, for decades
+In the early twentieth century many researchers thought sleep was not a serious subject. He worked on it from 1925 onwards, wrote Sleep and Wakefulness in 1939 and brought out a revised edition in 1963. e.g. If others think your subject is beneath notice, make it into something the next person can build on.
+
+### The parts · His own first subject
+He did not only watch other people sleep. Besides a month in a cave, he studied sleep and waking in submarines and above the Arctic Circle, and the first subject was often himself. e.g. Wondering whether a new routine suits you? Try it yourself for two weeks, note how you feel each day, then advise others.
+
+### Q: How do I use it today?
+For seven days running, get up at the same time every morning, whatever time you fell asleep. Three times a day, morning, afternoon and evening, note how sleepy you are. After the week, check whether your sleepiest moments fall at roughly the same hours each day.
+
+### Lines to keep
+Asleep is not the same as switched off. An unfashionable subject can still be worth a lifetime. Test it on yourself before you advise anyone else.
+
+### Q: What should I read alongside?
+Benjamin Franklin — Franklin's Poor Richard told readers that early to bed and early to rise made a man healthy, wealthy and wise, treating the schedule as a virtue of self-discipline. In the cave Kleitman watched two men keep the same timetable, one adapting and one never managing it. One saw sleep hours as a matter of will; the other went to measure where the body's clock actually stood.
+
+### Further
+Robert Sapolsky John Ratey Charles Darwin
+
+========================================================================
 ## Naval Ravikant
 URL: https://ourword.ai/en/i/naval/
 Tags: Starting and building, Modern, Leverage
@@ -5581,7 +5615,7 @@ Zebras don't get ulcers because the response runs for minutes. What makes people
 John Ratey — Same system, two handles: Sapolsky on what keeps it switched on, Ratey on how to switch it off today. Christina Maslach — Same conclusion from two directions: she measures the job, he measures the hormone, and both land on control. The Book of Rites — Both explain why staying tense wears you down. Sapolsky is talking about the body: the zebra's stress ends when the lion leaves, while ours stays switched on for things that haven't happened. The Book of Rites is talking about the calendar: release is not something you patch in once the body gives out, but a day fixed in advance and shared, like the year-end festival. The Yellow Emperor's Inner Classic — Both ask why staying tense wears you down. Sapolsky is about the stress response: the zebra's ends when the lion leaves, ours stays switched on for things that have not happened. The Inner Classic is about timing: don't wait until thirst to dig the well, act while it can still be adjusted.
 
 ### Further
-John Ratey Christina Maslach John Cacioppo Rat Park Arthur Kleinman The Book of Rites The Yellow Emperor's Inner Classic
+John Ratey Christina Maslach John Cacioppo Rat Park Arthur Kleinman The Book of Rites The Yellow Emperor's Inner Classic Nathaniel Kleitman
 
 ========================================================================
 ## Ronald Coase
@@ -16084,6 +16118,72 @@ Where it goes wrong: letting care stand in for treatment that should happen; or 
 Treatment can be handed over. Being there cannot.
 When medicine hands it back, what you can do is not zero.
 Carry it alone and two people usually go down, not one.
+
+========================================================================
+## Nathaniel Kleitman · A twenty-eight-hour day
+URL: https://ourword.ai/en/i/kleitman/twenty-eight-hours/
+Source: Nathaniel Kleitman, Sleep and Wakefulness (1939); accounts of the 1938 Mammoth Cave study by the US National Park Service and The Scientist
+Tags: Deep read, Nathaniel Kleitman, Can't sleep? Check whether your clock has got there yet
+
+Bedtime comes and you are wide awake. Can a broken sleep schedule be forced back into shape by one night of resolve?
+
+### Q: What actually happened?
+On 4 June 1938 Kleitman and his student Bruce Richardson went down into Mammoth Cave in Kentucky. They came up on 6 July, thirty-two days later. No daylight reached them and the air stayed around twelve degrees. They set themselves a twenty-eight-hour day, with nine hours for sleep, and took their temperature at fixed times. The younger man fell into the new rhythm. Kleitman, forty-three, kept rising and falling on a twenty-four-hour cycle: his body ignored the timetable he had written.
+
+### The parts · The clock does not take orders
+Same cave, same meals, same schedule, and he was the one who drew up the schedule. Still his temperature kept its old twenty-four-hour path, and sleepiness and alertness followed the temperature, not the timetable.
+e.g. If two in the morning has become your normal, lying down at eleven tonight will probably not put you to sleep.
+
+### The parts · Clocks differ between people
+The student shifted and the professor did not. Kleitman later said this only confirmed something long known: some people change their sleeping habits easily, and others find it very hard.
+e.g. Your partner drops off instantly and shrugs off jet lag in a day. Their speed is not a standard for yours.
+
+### The parts · Read the thermometer, not the wall clock
+To tell where the body's clock had got to, they did not look at a watch. They took their temperature through the day. When it was low they were sleepy and slow; when it rose they woke up.
+e.g. For one week, note when you feel sleepiest and sharpest each day. It beats copying someone else's routine.
+
+### Q: How do I use it today?
+Where you are: your schedule has slipped, you go to bed early and lie there wide awake, getting more irritated by the minute.
+Ask first: Is something on my mind, or has my body's clock simply not reached sleep time yet?
+Where it goes wrong: Reading it as 'the clock can't change, so stop trying'. The cave showed that people shift at different speeds, not that schedules don't matter. The student got there by keeping the same timetable day after day.
+
+### Lines to keep
+One cave, one timetable, two different clocks.
+The body's clock does not answer to one night's resolve.
+Not sleepy at bedtime does not always mean a worried mind.
+
+========================================================================
+## Nathaniel Kleitman · The low-tide hours
+URL: https://ourword.ai/en/i/kleitman/low-tide-hours/
+Source: Nathaniel Kleitman, 'Studies on the physiology of sleep VIII: Diurnal variation in performance', American Journal of Physiology 104 (1933); Sleep and Wakefulness (1939)
+Tags: Deep read, Nathaniel Kleitman, What you decide at 3 a.m. can wait for daylight
+
+Awake in the night, and every thought gets darker. How far should you trust a conclusion reached at that hour?
+
+### Q: What actually happened?
+In 1933, in Chicago, Kleitman had six people repeat the same few simple tests at different hours of the day, scoring both speed and accuracy, and took their temperature each time. Everyone's scores rose and fell through the day: best in the afternoon, worst early in the morning and late at night. The line for performance lay almost on top of the line for body temperature. The same person, at a different hour, was close to a different person.
+
+### The parts · Late night is the trough
+In his tests, late night and early morning were when people did worst. Yet that is exactly when we lie awake turning things over: the meeting, the debt, the thing we said, and then pass judgement with that hour's mind.
+e.g. At 2 a.m. you decide you cannot go on in this job. Write the sentence down and reread it tomorrow afternoon.
+
+### The parts · Sleepiness comes in waves
+Body temperature climbs and falls across the day, and speed and accuracy move with it. So how sleepy or clear you feel depends not only on how long you have been awake but on where your clock stands.
+e.g. Foggy just after waking? It may not be too little sleep, only a temperature that has not yet risen.
+
+### The parts · Put the big calls on the high ground
+If the day has highs and lows, the judgements that matter and the work that needs thought belong in your best hours. Leave the low hours for tasks that ask no decisions of you.
+e.g. Resigning, breaking up, moving a large sum of money: decide none of the three in the middle of the night.
+
+### Q: How do I use it today?
+Where you are: awake in the small hours, one worry growing heavier until tomorrow feels like a disaster.
+Ask first: What time is it, and is this the clearest version of me the day has to offer?
+Where it goes wrong: Reading it as 'nothing you think at night counts'. What surfaces at 3 a.m. may be real. The point is to put it on paper and weigh it in daylight, not to pretend it never came up.
+
+### Lines to keep
+The midnight mind is the weakest one you have all day.
+Alertness rises and falls with body temperature.
+Write it down at night; judge it in the afternoon.
 
 ========================================================================
 ## Maria Konnikova · The con artist does not build trust
