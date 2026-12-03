@@ -42,6 +42,8 @@ SCENES = [
      [("mao", "on-contradiction"), ("influence", "social-proof")]),
     ("留出的时间越多，我反而拖得越久。",
      [("parkinson", "work-expands"), ("drucker", "right-things-first")]),
+    ("每一处我都想管，结果哪件都没做完。",
+     [("cao-can", "leave-the-markets-alone")]),
 ]),
 ("起了冲突", "要做决定", [
     ("窄路上两个人，我不想先让。",
@@ -516,7 +518,7 @@ SCENES = [
     ("布置下去的事，交上来总是走样。",
      [("zhang-juzheng", "kaocheng"), ("han-feizi", "form-and-name")]),
     ("我什么都自己上，越管越累。",
-     [("liu-bang", "three-i-cannot"), ("zhuge-liang", "close-the-worthy")]),
+     [("liu-bang", "three-i-cannot"), ("zhuge-liang", "close-the-worthy"), ("cao-can", "leave-the-markets-alone")]),
     ("人不差，可就是拧不成一股。",
      [("xunzi", "division-makes-groups"), ("zeng-guofan", "solid-camp-dull-fight")]),
 ]),
@@ -774,7 +776,7 @@ SCENES = [
 # ── 位置 ──
 ("该不该接", "进退取舍", [
     ("刚到这个位置，我该先动还是先看。",
-     [("i-ching", "hidden-dragon"), ("zhuge-liang", "longzhong-plan")]),
+     [("i-ching", "hidden-dragon"), ("zhuge-liang", "longzhong-plan"), ("cao-can", "keep-what-works")]),
     ("位置给我了，我看不清风险在哪。",
      [("li-bi", "no-office"), ("feng-dao", "only-you-can-save")]),
     ("机会挺好，就怕我接不住。",
@@ -783,6 +785,8 @@ SCENES = [
      [("zhuge-liang", "longzhong-plan"), ("hayek", "knowledge-is-dispersed")]),
     ("刚接手，我第一条规矩该立什么。",
      [("liu-bang", "three-articles"), ("xunzi", "origin-of-rites")]),
+    ("接了前任的摊子，我要不要全改？",
+     [("cao-can", "keep-what-works")]),
     ("接之前，我该先说清哪一块。",
      [("zhuge-liang", "longzhong-plan"), ("zhuge-liang", "close-the-worthy")]),
 ]),

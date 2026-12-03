@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 230 people and books on how the world actually works, across 2,600 years
+> 231 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 230 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 231 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 230 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 231 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -21,14 +21,14 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [工业时代](https://ourword.ai/t/industrial-age/) — 73
 - [现代](https://ourword.ai/t/modern/) — 63
 - [先秦与古典时代](https://ourword.ai/t/classical-era/) — 38
-- [权力与组织](https://ourword.ai/t/power/) — 35
+- [权力与组织](https://ourword.ai/t/power/) — 36
 - [心智与情绪](https://ourword.ai/t/mind/) — 26
 - [学习与成长](https://ourword.ai/t/learning/) — 24
 - [财富与风险](https://ourword.ai/t/wealth/) — 23
 - [创业与产品](https://ourword.ai/t/startups/) — 22
+- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 21
 - [谋略与竞争](https://ourword.ai/t/strategy/) — 21
 - [家庭与关系](https://ourword.ai/t/family/) — 20
-- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 20
 - [识人与相处](https://ourword.ai/t/people/) — 20
 - [世界如何运转](https://ourword.ai/t/world/) — 20
 - [身心与生活](https://ourword.ai/t/living/) — 19
@@ -105,6 +105,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [菜根谭 · 毋以己长而形人之短](https://ourword.ai/i/caigentan/dont-measure-by-yourself/): 菜根谭 · 毋以己长而形人之短——看不得别人好这件事。见不得身边人好，事后又觉得自己小气，这股劲从哪来。这一篇要回答的是：菜根谭把它的根找在了哪儿。
 - [卡尔·纽波特 · 注意力残留](https://ourword.ai/i/cal-newport/attention-residue/): 卡尔·纽波特 · 注意力残留——代价不在那几分钟。「就看一眼」到底花了多少。这一篇要回答的是：账该怎么算。
 - [卡尔·纽波特 · 整块时间要占住](https://ourword.ai/i/cal-newport/schedule-the-depth/): 卡尔·纽波特 · 整块时间要占住——空档不会自己出现。等有空再做，那件事永远不会开始。这一篇要回答的是：该怎么抢时间。
+- [曹参 · 守而勿失](https://ourword.ai/i/cao-can/keep-what-works/): 曹参 · 守而勿失——接手一摊好东西，先别急着证明自己。刚接手，人人等着看你改。这一篇要回答的是：曹参接了萧何的位子，为什么一条都不改，皇帝当面问起来，他怎么答。
+- [曹参 · 狱市为寄](https://ourword.ai/i/cao-can/leave-the-markets-alone/): 曹参 · 狱市为寄——有些地方，你一插手就乱。处处想管，件件没做完。这一篇要回答的是：曹参离开齐国时，为什么偏偏交代接任的人，牢狱和市场别去动。
 - [曹操 · 唯才是举](https://ourword.ai/i/cao-cao/talent-only/): 曹操 · 唯才是举——只考一门，不考品行。他公开宣布不看品行只看能力。这一篇要回答的是：这条极端的标准是在什么条件下才成立的。
 - [曹操 · 屯田](https://ourword.ai/i/cao-cao/military-farming/): 曹操 · 屯田——先解决自己的补给。同一个乱世，各方都在抢粮。这一篇要回答的是：他做了一件所有人都没耐心做的事。
 - [曹操 · 官渡烧信](https://ourword.ai/i/cao-cao/burning-the-letters/): 曹操 · 官渡烧信——有些账不能算。手里有一叠证据，能查清谁背叛过你。这一篇要回答的是：他为什么当众把它们烧了。
@@ -600,7 +602,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (230 entrys)
+## Index (231 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -711,6 +713,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [晋文公](https://ourword.ai/i/jin-wengong/): 晋文公（春秋·晋·前628年卒）——听劝。春秋时晋国国君，名重耳，晋献公之子。骊姬之乱中他被迫出奔，前655年逃到狄，此后辗转卫、齐、曹、宋、郑、楚、秦，在外流亡十九年；前636年由秦穆公派兵护送回国即位。前632年他在城濮大败楚军，同年在践土会盟诸侯，成了继齐桓公之后的霸主，前628年去世。他并不以谋略见长，《左传》里
 - [晏婴](https://ourword.ai/i/yan-ying/): 晏婴（春秋·齐·前500年卒）——进言。春秋后期齐国的相，历仕灵公、庄公、景公三朝，《史记》与管仲合传。这一页只取他怎么把话对上头说进去、怎么被下面的人当面说不对、怎么对待自己的位置这三件事，不论他的节俭与外交辞令。他留下的是三个办法：想让上头听进去，先递一个他自己能核对的数；被人当面指摘，先听完，再让人看见你变了；位
 - [智慧书](https://ourword.ai/i/art-of-worldly-wisdom/): 智慧书（西班牙·1647年）——藏锋。西班牙耶稣会士巴尔塔沙·格拉西安写的300则处世箴言，1647年出版，四百年畅销不衰。叔本华亲手把它译成德文，说它是「一本随时都能用上的书，简言之，是一位终身伴侣」，并称其「绝对独一无二」；尼采说，关于精神上的高贵，欧洲从未写出过比它更精微的东西。它与《君主论》《孙子兵法》并称三
+- [曹参](https://ourword.ai/i/cao-can/): 曹参（西汉·卒于前190年）——不扰。曹参，沛县人，秦时在县里做狱掾，和当主吏的萧何是同僚。刘邦起兵，他从头跟到尾，攻城野战，《史记》记他一共拿下两个诸侯国、一百二十二个县，封平阳侯。汉初他在齐国做相国九年，请来盖公，用黄老清静的办法治齐，齐国安定。惠帝二年萧何死，他接任汉相国，萧何定的规矩一条不改，三年后去世。收他
 - [曹操](https://ourword.ai/i/cao-cao/): 曹操（汉末·155-220）——唯才是举。被《三国演义》塑造成奸臣的曹操，历史上是中国最早的系统性能力主义者。他一生发布三道求贤令：不看出身，不看品行，只看能力。同时是军事家、政治家、诗人。
 - [曼德拉](https://ourword.ai/i/mandela/): 曼德拉（南非·1918-2013）——和解。坐了27年牢，出来后没有复仇，而是选择和解，建立了彩虹国家。他是人类历史上「放下仇恨」最有力的示范。他的独特性在于：他不是天生的圣人，他年轻时是武装斗争的支持者，亲手参与建立了武装组织。27年牢狱把他从「愤怒的革命者」变成了「有耐心的建设者」——逆境改变了他的策略，没有改变他的目
 - [曾国藩](https://ourword.ai/i/zeng-guofan/): 曾国藩（清·1811-1872）——慎。历史上最著名的「笨人逆袭」案例。他资质平平，通常的说法是考了七次才中秀才（次数不见于正史；中举倒是第一次就中）。但他用「结硬寨打呆仗」的方法，把自己从一个普通官员做成了晚清最重要的人物。他的秘诀不是聪明，而是「比任何人都慎」。

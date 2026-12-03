@@ -722,6 +722,12 @@ QUOTE_ASKS = {
     "woolf/write-in-a-rage":
         "我带着火气做的东西，回头看全歪了。",
 
+    # 曹参
+    "cao-can/keep-what-works":
+        "接了前任的摊子，我要不要全改？",
+    "cao-can/leave-the-markets-alone":
+        "每一处我都想管，结果哪件都没做完。",
+
     # 纳撒尼尔·克莱特曼
     "kleitman/twenty-eight-hours":
         "我想早点睡，可一到点就是不困。",

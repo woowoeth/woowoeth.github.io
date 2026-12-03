@@ -50,6 +50,7 @@ NAMES = {
     "fan-zhongyan": ("Fan Zhongyan", "Power and organisation"),
     "zichan": ("Zichan", "Power and organisation"),
     "xiao-he": ("Xiao He", "Power and organisation"),
+    "cao-can": ("Cao Can", "Power and organisation"),
     "zhao-wuling-wang": ("King Wuling of Zhao", "Power and organisation"),
     "zhou-gong": ("The Duke of Zhou", "Power and organisation"),
     "yan-ying": ("Yan Ying", "Power and organisation"),
