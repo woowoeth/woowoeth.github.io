@@ -1,7 +1,7 @@
-# OurWord — 231 people and books on how the world actually works, across 2,600 years
+# OurWord — 232 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 231 entrys.
+# Full corpus, plain text. 232 entrys.
 
 ========================================================================
 ## Albert Einstein
@@ -2074,7 +2074,7 @@ The curious task of economics is to demonstrate how little men really know. The 
 The Wealth of Nations — Smith explains how the division of labour makes brute effort rich; Hayek explains how the information gets back afterwards. Nassim Taleb — Taleb is about not being able to foresee the shock, Hayek about not being able to centralise the knowledge — one handles randomness, the other handles the pretence of knowing. Albert O. Hirschman — Hayek argues a reform endangers a freedom we already hold, which is the third shape Hirschman names; Hirschman does not dispute it, he asks for a quantity someone can check. Ronald Coase — Both are about prices. Hayek says the price system carries knowledge scattered across millions of heads, and nothing coordinates better. Coase asks why, if prices are that good, people inside a firm do what the manager says instead. One is about what prices can do; the other is about what using them costs. John Maynard Keynes — Both accepted that no one can know everything. Hayek trusted prices as signals scattered through everyone's hands, so each person acts where they know. Keynes feared that expectations can lose their footing together, and wanted someone to steady demand when nobody can see. One gave the not-knowing to prices; the other to someone who would stand behind them.
 
 ### Further
-The Wealth of Nations Nassim Taleb Zhang Yiming Ray Dalio Gary Becker Ronald Coase John Maynard Keynes
+The Wealth of Nations Nassim Taleb Zhang Yiming Ray Dalio Gary Becker Ronald Coase John Maynard Keynes Joseph Schumpeter
 
 ========================================================================
 ## Fukuzawa Yukichi
@@ -3388,7 +3388,7 @@ Pick a bet you are tempted by. On a sheet, make three columns: what I can calcul
 Of such matters we simply do not know. Failing conventionally beats succeeding unconventionally, for reputation. The clever guess what the crowd expects the crowd to think. Spread wide enough and you still can't spread out ignorance.
 
 ### Q: What should I read alongside?
-Friedrich Hayek — Both accepted that no one can know everything. Hayek trusted prices as signals scattered through everyone's hands, so each person acts where they know. Keynes feared that expectations can lose their footing together, and wanted someone to steady demand when nobody can see. One gave the not-knowing to prices; the other to someone who would stand behind them. George Soros — Both saw expectations pushing prices. Soros treated that loop as something to trade, riding it and leaving the moment he was wrong. Keynes treated it as something to be wary of, because the professionals were following the crowd to avoid blame, not because they had judged worth. John C. Bogle — Running King's College's money, Keynes moved more and more into a few companies he understood: own what you know. Bogle said it does not matter that you cannot tell which company will win; own the whole market. One asks you to know deeply, the other asks you to admit you cannot pick.
+Friedrich Hayek — Both accepted that no one can know everything. Hayek trusted prices as signals scattered through everyone's hands, so each person acts where they know. Keynes feared that expectations can lose their footing together, and wanted someone to steady demand when nobody can see. One gave the not-knowing to prices; the other to someone who would stand behind them. George Soros — Both saw expectations pushing prices. Soros treated that loop as something to trade, riding it and leaving the moment he was wrong. Keynes treated it as something to be wary of, because the professionals were following the crowd to avoid blame, not because they had judged worth. John C. Bogle — Running King's College's money, Keynes moved more and more into a few companies he understood: own what you know. Bogle said it does not matter that you cannot tell which company will win; own the whole market. One asks you to know deeply, the other asks you to admit you cannot pick. Joseph Schumpeter — Both were born in 1883 and wrote through the same Depression. Keynes looked at the present: demand had fallen short, people had no work, and someone had to fill the gap. Schumpeter looked across decades: new products and methods arrive in rushes and replace the old, and part of every slump is the economy absorbing the last rush. One asked how to get the machine running again; the other asked how the machine gets replaced.
 
 ### Further
 Nassim Taleb George Soros Howard Marks Friedrich Hayek Thorstein Veblen David Ricardo John C. Bogle
@@ -3426,6 +3426,40 @@ Robert Sapolsky — Same system, two handles: Sapolsky on what keeps it switched
 
 ### Further
 Robert Sapolsky Rat Park Cal Newport The Yellow Emperor's Inner Classic Nathaniel Kleitman
+
+========================================================================
+## Joseph Schumpeter
+URL: https://ourword.ai/en/i/schumpeter/
+Tags: How the world works, The industrial age, Creative destruction
+
+Joseph Schumpeter (Austria and the United States · 1883–1950) — Creative destruction. Austrian economist, born in Moravia in 1883. He studied law and economics in Vienna and was a professor at Czernowitz at twenty-six.
+
+### Q: What did this one leave behind?
+Austrian economist, born in Moravia in 1883. He studied law and economics in Vienna and was a professor at Czernowitz at twenty-six. In 1919 he was Austria's finance minister for a few months; later he ran a private bank that failed and left him in debt. From 1932 he taught at Harvard until his death. He saw the economy as a process that never stands still, driven by entrepreneurs who carry out new combinations, the new replacing the old outright. He made the phrase creative destruction famous.
+
+### Q: What actually happened?
+In 1911, at twenty-eight, Schumpeter published The Theory of Economic Development. The economics of the day was best at describing an economy that turned the same circle every year: so much produced, so much consumed, prices as before, everything in balance. In such an economy, he said, there is no development. More people and slowly saved capital are only growth in size. Development is when someone breaks the circle from inside and combines what already exists in a new way. The person who does it he called the entrepreneur.
+
+### The parts · New combinations come in five kinds
+He listed what moves an economy: new consumer goods, new methods of production or transport, new markets, new sources of supply, new forms of industrial organisation. Wars and revolutions condition industrial change, he said, but they are not its prime movers. e.g. A shop that has lasted thirty years may owe it less to a new dish than to a new supplier or a move onto delivery apps.
+
+### The parts · It comes in rushes
+In a footnote he says the revolutions are not strictly incessant. They come in discrete rushes separated by spans of comparative quiet, and the quiet is the economy absorbing the last rush. Revolution and absorption together are what people call the business cycle. e.g. An industry with no big news for five years has not necessarily settled. It may be spreading the last wave through every corner.
+
+### The parts · The theorist of entrepreneurs could not save his bank
+In 1921 he became president of a private bank in Vienna. It ran into trouble, he ended up in debt, and when the bank was taken over in 1924 his resignation was a condition. He wrote that the aptitudes for doing new things are rare. Understanding the job is not the same as doing it. e.g. A professor who has studied startups for ten years will not necessarily run one better than an owner who never read a book on it.
+
+### Q: How do I use it today?
+On one sheet, write the three biggest changes in your field over the last ten years. Mark each one: new product, new method, new market, new source of supply or new organisation. Then add a line: which kind is the next one most likely to be, and from which industry outside yours? The box you cannot fill is where your time should go.
+
+### Lines to keep
+The economy does not turn in circles. It changes in rushes. Understanding the job is not the same as doing it. The quiet years are the economy digesting the last rush.
+
+### Q: What should I read alongside?
+John Maynard Keynes — Both were born in 1883 and wrote through the same Depression. Keynes looked at the present: demand had fallen short, people had no work, and someone had to fill the gap. Schumpeter looked across decades: new products and methods arrive in rushes and replace the old, and part of every slump is the economy absorbing the last rush. One asked how to get the machine running again; the other asked how the machine gets replaced.
+
+### Further
+Friedrich Hayek The Innovator's Dilemma Technological Revolutions
 
 ========================================================================
 ## Julius Caesar
@@ -6547,7 +6581,7 @@ Every technological revolution has an installation period and a deployment perio
 The Innovator's Dilemma — Christensen watches one firm get disrupted, Perez watches a whole society absorb the disruption — the same event under a microscope and a wide lens. Ray Dalio — Two clocks: Dalio times the debt cycle on the financial side, Perez the technology cycle on the production side. Overlay them to know the hour. Sapiens — Harari explains why people come to believe shared fictions, Perez shows that belief turning into actual rail and fibre. Charles P. Kindleberger — Both say bubbles follow a script. Perez times hers by the installation phase of a technology, Kindleberger times his by the looseness of credit - one mania, two rulers. Extraordinary Popular Delusions — Perez sees bubbles as part of a technology's installation, with the wasted money laying the railways and fibre that later pay off. Mackay's tulips left nothing behind when they crashed. One asks whether a mania will leave something; the other asks whether you will be the last one holding it.
 
 ### Further
-Ray Dalio Nassim Taleb The Innovator's Dilemma Thinking in Systems Peter Thiel Why Nations Fail Charles P. Kindleberger
+Ray Dalio Nassim Taleb The Innovator's Dilemma Thinking in Systems Peter Thiel Why Nations Fail Charles P. Kindleberger Joseph Schumpeter
 
 ========================================================================
 ## Tending the Roots of Wisdom
@@ -6969,7 +7003,7 @@ Good management was the most powerful reason they failed to stay atop their indu
 Peter Thiel — Two sides of one event: the dilemma explains why a good company loses, Thiel tells you how to be the thing that makes it lose. Jeff Bezos — Bezos ran Christensen's remedy deliberately — AWS was built outside the retail body, and that independence is what allowed it to be small. The Comprehensive Mirror — Structural failure, ancient and modern: the Mirror on why regimes rot, the Dilemma on why good companies lose. The underlying pattern is the same. The Last Hot-Metal Edition — Same upheaval from two sides: the Dilemma stands with the company and explains why its decisions were reasonable, this stands with the workers the morning after. Technological Revolutions — Christensen watches one firm get disrupted, Perez watches a whole society absorb the disruption — the same event under a microscope and a wide lens. Thinking in Systems — Two accounts of good people producing bad outcomes: Christensen gives one mechanism in detail, Meadows gives the whole catalogue. A case study against a pathology.
 
 ### Further
-Peter Thiel Wang Xing Zhang Yiming Andy Grove Technological Revolutions Thinking in Systems
+Peter Thiel Wang Xing Zhang Yiming Andy Grove Technological Revolutions Thinking in Systems Joseph Schumpeter
 
 ========================================================================
 ## The Last Hot-Metal Edition
@@ -21366,6 +21400,72 @@ Where it goes wrong: insisting on an optimum nobody would ever guess; or abusing
 When people cannot communicate, they converge on what each expects the other to expect.
 A focal point wins on prominence, not on merit.
 Meeting in New York? Most said the information booth at noon.
+
+========================================================================
+## Joseph Schumpeter · A Bombardment, Not a Door
+URL: https://ourword.ai/en/i/schumpeter/bombardment-not-a-door/
+Source: Joseph Schumpeter, Capitalism, Socialism and Democracy (1942), chapter VII, The Process of Creative Destruction
+Tags: Deep read, Joseph Schumpeter, The competition that counts is not about price
+
+Your whole field is fighting on price and the margins keep thinning. Where does the competition that can actually kill you come from?
+
+### Q: What actually happened?
+In 1942, at Harvard, Schumpeter looked at how economists studied an industry: a few big firms, moves and countermoves on price, all inside a pattern where methods and organisation never changed. That, he said, was not the competition that counted. What counted came from the new commodity, the new technology, the new source of supply, the new type of organisation, competition that strikes not at the margins of the profits and the outputs of the existing firms but at their foundations and their very lives. The difference, he wrote, was a bombardment against forcing a door.
+
+### The parts · Price wars are fought inside the old pattern
+Economists had only just learned to look past price to quality and selling effort, he said, and still they studied competition within fixed methods and fixed organisation. Outside the textbook, what decides things is a new arrival with a decisive cost or quality advantage.
+e.g. Film makers fought each other over a few cents a roll. What took their business was the digital camera, not any one of them.
+
+### The parts · It works before it arrives
+This kind of competition does not need to show up to have its effect. It is an ever-present threat that shapes behaviour before any attack comes. A firm alone in its field still feels itself to be competing, and often behaves as if it were.
+e.g. A company with the local market to itself keeps cutting costs and fixing service, because it knows someone with a different method could turn up.
+
+### The parts · A snapshot hides the story
+He faulted analysts who looked at one moment and read the big firms' moves as price-fixing and restriction. They missed that those firms were trying to keep on their feet, on ground that is slipping away from under them. A business practice only makes sense across decades.
+e.g. When you size up an industry, don't just compare this year's margins. Ask whether these products will still exist in ten years, and why.
+
+### Q: How do I use it today?
+Where you are: Your field is crowded, everyone competes on price and service, margins shrink every year, and you are deciding whether to cut again or look for another way out.
+Ask first: Do I have something new, a product, a method, a source of supply, a way of organising, that gives a decisive cost or quality edge, so I stop fighting over the last cent? And is something from outside this field already heading into it?
+Where it goes wrong: Reading it as permission to ignore price and just disrupt. He said price competition is not the decisive kind, not that it does not exist. Without that new thing in hand, abandon the ordinary fight and the ordinary fight will finish you first.
+
+### Lines to keep
+It disciplines before it attacks.
+Forcing a door is no match for a bombardment.
+While you argue over price, the ground may be moving.
+
+========================================================================
+## Joseph Schumpeter · Getting Things Done
+URL: https://ourword.ai/en/i/schumpeter/getting-things-done/
+Source: Joseph Schumpeter, Capitalism, Socialism and Democracy (1942), chapter XII, Crumbling Walls, section I
+Tags: Deep read, Joseph Schumpeter, When you do something new, the resistance is part of the job
+
+Your new way is plainly better and nobody will move. Is the resistance a sign you got something wrong, or does it come with doing anything new?
+
+### Q: What actually happened?
+In 1942 Schumpeter defined the entrepreneur's work: using an invention or an untried technical possibility to make a new commodity, opening a new source of supply or a new outlet, reorganising an industry. It is hard, he said, for two reasons. The new things lie outside of the routine tasks which everybody understands, and the environment resists, from simple refusal to finance or to buy, to physical attack on the man who tries to produce it. So the function does not consist in inventing anything. It consists in getting things done.
+
+### The parts · The resistance is in the definition
+For him, doing new things counts as a separate function precisely because it sits outside routine and meets resistance. Work that nobody resists needs no one in this role. Being stuck does not prove you made a mistake; it may only prove what kind of work you are doing.
+e.g. Three departments are stalling your new process. That alone says nothing about the process. The real question is how much push you have left.
+
+### The parts · Beyond the familiar beacons
+To act with confidence beyond the range of familiar beacons and to overcome that resistance, he wrote, takes aptitudes present in only a small fraction of people. The old road has signposts. The new one does not, so judgement and nerve have to come from you.
+e.g. No market report exists for a business nobody has run. You have to convince yourself before you can convince anyone with money.
+
+### The parts · Resistance changes shape
+By his time, he noted, the resistance of consumers and producers to a new kind of thing because it is new had well-nigh vanished. What would not die out, as long as the system lasted, was resistance from interests the innovation threatened. Work out which one you have hit.
+e.g. People will happily try new software now. What blocks you is whose job it shrinks and whose authority it takes away.
+
+### Q: How do I use it today?
+Where you are: You have a new way of doing something that you are sure is better. You have chased it for weeks and nobody moves.
+Ask first: Which resistance is this? If the thing sits outside everyone's routine and nobody knows how to take it on, build the road first so it is easy to walk. If it threatens someone's interests, work out who loses what and what you can offer in return.
+Where it goes wrong: Reading resistance as proof you are right. It is normal for new things, not evidence of a good idea. In the same section he predicted that teams of specialists would turn innovation into routine and make the entrepreneur obsolete; we leave that half out, but even there his definition only counts what gets done.
+
+### Lines to keep
+An idea nobody pushes through is not the entrepreneur's work.
+Nobody resists routine. That is why routine needs no entrepreneur.
+First ask: is it the newness they resist, or the threat?
 
 ========================================================================
 ## Seneca · Time is the one cost you cannot earn back

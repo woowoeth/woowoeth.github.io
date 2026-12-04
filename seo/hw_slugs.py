@@ -37,6 +37,7 @@ SLUGS = {
     "孙权": "sun-quan",
     "纳撒尼尔·克莱特曼": "kleitman",
     "曹参": "cao-can",
+    "熊彼特": "schumpeter",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",
     "弗吉尼亚·伍尔夫": "woolf",

@@ -722,6 +722,12 @@ QUOTE_ASKS = {
     "woolf/write-in-a-rage":
         "我带着火气做的东西，回头看全歪了。",
 
+    # 熊彼特
+    "schumpeter/bombardment-not-a-door":
+        "大家都在拼价格，我只能跟着降吗？",
+    "schumpeter/getting-things-done":
+        "我的新办法明明更好，就是没人肯动。",
+
     # 曹参
     "cao-can/keep-what-works":
         "接了前任的摊子，我要不要全改？",

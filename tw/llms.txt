@@ -1,11 +1,11 @@
 # OurWord (人類世界生存法則)
 
-> 231 people and books on how the world actually works, across 2,600 years
+> 232 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎麼處理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 231 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 232 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 231 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
+一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 232 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
 
 ## Read it
 
@@ -18,7 +18,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 73
+- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 74
 - [現代](https://ourword.ai/tw/t/modern/) — 63
 - [先秦與古典時代](https://ourword.ai/tw/t/classical-era/) — 38
 - [權力與組織](https://ourword.ai/tw/t/power/) — 36
@@ -28,9 +28,9 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [創業與產品](https://ourword.ai/tw/t/startups/) — 22
 - [秦漢至魏晉](https://ourword.ai/tw/t/han-wei/) — 21
 - [謀略與競爭](https://ourword.ai/tw/t/strategy/) — 21
+- [世界如何運轉](https://ourword.ai/tw/t/world/) — 21
 - [家庭與關係](https://ourword.ai/tw/t/family/) — 20
 - [識人與相處](https://ourword.ai/tw/t/people/) — 20
-- [世界如何運轉](https://ourword.ai/tw/t/world/) — 20
 - [身心與生活](https://ourword.ai/tw/t/living/) — 19
 - [中古](https://ourword.ai/tw/t/medieval/) — 19
 - [近世](https://ourword.ai/tw/t/early-modern/) — 17
@@ -432,6 +432,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [稀缺 · 隧道效應](https://ourword.ai/tw/i/scarcity/tunneling/): 稀缺 · 隧道效應——急事會擠掉要緊事。越忙越顧不上重要的事。這一篇要回答的是：那不是沒安排好，是機制。
 - [托馬斯·謝林 · 自縛雙手的優勢](https://ourword.ai/tw/i/schelling/binding-yourself/): 托馬斯·謝林 · 自縛雙手的優勢——砍掉選項換可信。博弈論的常識是選項越多越好。這一篇要回答的是：謝林為什麼證明了相反的情形。
 - [托馬斯·謝林 · 謝林點](https://ourword.ai/tw/i/schelling/focal-points/): 托馬斯·謝林 · 謝林點——不溝通的會合。兩個人在紐約走散，無法聯繫，去哪碰頭？這一篇要回答的是：為什麼多數人給出了同一個答案。
+- [熊彼特 · 炮轟，不是撞門](https://ourword.ai/tw/i/schumpeter/bombardment-not-a-door/): 熊彼特 · 炮轟，不是撞門——真正算數的競爭，不在價格上。同行都在拼價格。這一篇要回答的是：真正能要你命的那種競爭，是從哪兒來的。
+- [熊彼特 · 把事辦成](https://ourword.ai/tw/i/schumpeter/getting-things-done/): 熊彼特 · 把事辦成——做新事，阻力本來就在這份活裡面。新辦法沒人肯動。這一篇要回答的是：這份阻力，是你哪裡做錯了，還是做新事本來就有。
 - [塞涅卡 · 時間是唯一追不回的成本](https://ourword.ai/tw/i/seneca/on-shortness-of-life/): 塞涅卡 · 時間是唯一追不回的成本——先算時間再算錢。同一個人為幾十塊錢貨比三家，卻輕易答應一場無意義的應酬。這一篇要回答的是：這筆賬錯在哪。
 - [塞涅卡 · 憤怒有一道閘門](https://ourword.ai/tw/i/seneca/on-anger/): 塞涅卡 · 憤怒有一道閘門——攔不住印象，攔得住判斷。憤怒看著像瞬間爆發。這一篇要回答的是：它其實分三步，其中一步歸你管。
 - [商鞅 · 徙木立信](https://ourword.ai/tw/i/shang-yang/moving-the-pole/): 商鞅 · 徙木立信——先證明說話算數。變法條文早就寫好了，他卻先去搬了一根木頭。這一篇要回答的是：那根木頭解決的是什麼問題。
@@ -602,7 +604,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫檢測儀](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (231 entrys)
+## Index (232 entrys)
 
 - [BJ·福格](https://ourword.ai/tw/i/bj-fogg/): BJ·福格（2019年·斯坦福行為設計實驗室）——小到不會失敗。斯坦福行為設計實驗室創始人，研究行為如何被設計出來。他給出一個公式：行為發生需要動機、能力、提示三者同時到位。多數人失敗在只調動機——靠決心和自我激勵——而動機天然起伏，靠它維持的習慣必然崩。他的主張相反：把行為縮到小得不需要動機，然後掛在一個已有的動作後面。
 - [C.S.劉易斯](https://ourword.ai/tw/i/cs-lewis/): C.S.劉易斯（1898-1963年·英國牛津）——妻子死後幾個月的日記。作家，牛津和劍橋的教授，寫過《納尼亞傳奇》和大量勸人信仰的書。五十八歲結婚，妻子喬伊四年後因癌症去世。之後幾個月他在四本練習簿上記自己的狀態，後來用筆名出版，就是《卿卿如晤》。收他是因為「重要的人走了」那六個問題，原來靠弗蘭克爾和蘇軾在答——一個是集中營的倖存者，一個是被貶的官員
@@ -741,6 +743,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [毛澤東](https://ourword.ai/tw/i/mao/): 毛澤東（近代·1893-1976）——集中優勢。從師範生到建立新中國，毛澤東一生最重要的能力是：在最混亂的局面裡找到主要矛盾，然後把全部力量壓上去。《矛盾論》《實踐論》《論持久戰》，是他把軍事實踐昇華為哲學的三件代表作。
 - [漢娜·阿倫特](https://ourword.ai/tw/i/arendt/): 漢娜·阿倫特（1906-1975年·德國→美國）——不思考是一種狀態。政治思想家。1961 年她去耶路撒冷旁聽一場審判，原以為會看到一個惡魔，結果看到的是一個平庸的人：滿嘴套話，講不出一句自己的話，反覆說自己只是執行命令。她給這個現象起了個名字，平庸之惡——不是因為壞才做的，是因為根本沒想過。她自己的經歷是另一條線：1933 年在柏林被捕後流亡，1
 - [漢武帝](https://ourword.ai/tw/i/han-wudi/): 漢武帝（西漢·前156-前87）——知道停。西漢皇帝，名劉徹，前141年即位，在位五十四年，本紀在《漢書》。他在位的大半時間都在對匈奴、西域用兵，也在內政上收鹽鐵、立察舉。這一頁不替他的一生下總評，只取他晚年的一件事：前89年有人請他在西域輪臺以東屯田，他不批，下詔把前面幾十年的代價擺到桌面上，隨後把力氣轉回農事。收他是因
+- [熊彼特](https://ourword.ai/tw/i/schumpeter/): 熊彼特（奧地利—美國·1883—1950）——創造性毀滅。熊彼特，1883年生於摩拉維亞，在維也納大學讀法律和經濟，二十六歲到切爾諾維茨大學當教授。1919年做過幾個月奧地利財政部長，後來當私人銀行總裁，銀行出了問題，他背了債；1932年去哈佛，一直教到去世。他把經濟看成一個一刻不停在變的過程，推動它的是做出新組合的企業家，新的把舊的整
 - [愛因斯坦](https://ourword.ai/tw/i/einstein/): 愛因斯坦（德國·1879-1955）——想像。物理學家，相對論之父，但他最重要的遺產不是某個具體的公式，而是一種思考方式——思想實驗。「如果我騎在一束光上，我會看到什麼？」這個問題，他16歲時就開始想，想了十年，最終推導出狹義相對論。他證明了：在物理學實驗室無法進行的實驗，可以在腦子裡完成。他把「想像力」從藝術領域帶進了科學
 - [愛德華·德西](https://ourword.ai/tw/i/deci/): 愛德華·德西（美國·1942-）——內在動機。美國心理學家，1942年生，1970年在卡內基梅隆大學拿到心理學博士，此後長期在羅切斯特大學任教。1971年他發表了一個當時的行為主義者很難接受的實驗：花錢讓人去做一件他本來愛做的事，錢一停，他比從沒拿過錢的時候做得還少。此後他和理查德·瑞安一起，把這條線索做成了自我決定理論：人
 - [愛比克泰德](https://ourword.ai/tw/i/epictetus/): 愛比克泰德（古羅馬·約55-135）——控制二分法。生下來就是奴隸，主人埃帕弗羅狄圖斯是尼祿的秘書。他一條腿瘸，終身未愈。獲釋後在羅馬講學，公元93年圖密善把所有哲學家趕出意大利，他遷到希臘西北的尼科波利斯辦學，一直講到死。他一個字都沒寫過——現存的《論說集》和《手冊》全是學生阿里安記的課堂筆記，語氣直白，時常帶著訓人的口吻，因為

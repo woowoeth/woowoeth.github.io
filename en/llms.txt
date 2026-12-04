@@ -1,9 +1,9 @@
 # OurWord (OurWord)
 
-> 231 people and books on how the world actually works, across 2,600 years
+> 232 people and books on how the world actually works, across 2,600 years
 > See how people before you handled it.
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 231 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 232 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
 ## Read it
 
@@ -16,16 +16,16 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [The industrial age](https://ourword.ai/en/t/the-industrial-age/) — 69
+- [The industrial age](https://ourword.ai/en/t/the-industrial-age/) — 70
 - [Modern](https://ourword.ai/en/t/modern/) — 67
 - [Power and organisation](https://ourword.ai/en/t/power-and-organisation/) — 36
 - [Pre-Qin and classical](https://ourword.ai/en/t/pre-qin-and-classical/) — 36
 - [Qin, Han and the Six Dynasties](https://ourword.ai/en/t/qin-han-and-the-six-dynasties/) — 26
 - [Learning and growth](https://ourword.ai/en/t/learning-and-growth/) — 25
 - [Mind and feeling](https://ourword.ai/en/t/mind-and-feeling/) — 25
+- [How the world works](https://ourword.ai/en/t/how-the-world-works/) — 22
 - [Money and risk](https://ourword.ai/en/t/money-and-risk/) — 22
 - [Starting and building](https://ourword.ai/en/t/starting-and-building/) — 22
-- [How the world works](https://ourword.ai/en/t/how-the-world-works/) — 21
 - [Strategy and competition](https://ourword.ai/en/t/strategy-and-competition/) — 21
 - [Family and relationships](https://ourword.ai/en/t/family-and-relationships/) — 20
 - [Reading people](https://ourword.ai/en/t/reading-people/) — 20
@@ -426,6 +426,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [Scarcity · Tunnelling](https://ourword.ai/en/i/scarcity/tunneling/): Scarcity · Tunnelling — The urgent crowds out the important. The busier you get, the less the important things get done. This piece argues that is a mechanism rather than bad planning.
 - [Thomas Schelling · The advantage of tied hands](https://ourword.ai/en/i/schelling/binding-yourself/): Thomas Schelling · The advantage of tied hands — Trade options away for credibility. Game theory says more options are better. This is about the case where Schelling proved the opposite.
 - [Thomas Schelling · The Schelling point](https://ourword.ai/en/i/schelling/focal-points/): Thomas Schelling · The Schelling point — Meeting without being able to talk. Two people are lost in New York and cannot call each other. This is about why most of them pick the same spot.
+- [Joseph Schumpeter · A Bombardment, Not a Door](https://ourword.ai/en/i/schumpeter/bombardment-not-a-door/): Joseph Schumpeter · A Bombardment, Not a Door — The competition that counts is not about price. Your whole field is fighting on price and the margins keep thinning. Where does the competition that can actually kill you come from?
+- [Joseph Schumpeter · Getting Things Done](https://ourword.ai/en/i/schumpeter/getting-things-done/): Joseph Schumpeter · Getting Things Done — When you do something new, the resistance is part of the job. Your new way is plainly better and nobody will move. Is the resistance a sign you got something wrong, or does it come with doing anything new?
 - [Seneca · Time is the one cost you cannot earn back](https://ourword.ai/en/i/seneca/on-shortness-of-life/): Seneca · Time is the one cost you cannot earn back — Price things in hours before you price them in money. The same man haggles over a small bill and gives away a whole evening without a thought. Where the arithmetic goes wrong.
 - [Seneca · Anger has a gate, and it is the second step](https://ourword.ai/en/i/seneca/on-anger/): Seneca · Anger has a gate, and it is the second step — You cannot stop the impression. You can withhold the assent. Anger looks like a single explosion. It is three movements, and exactly one of them is available to you.
 - [Shang Yang · Moving the pole](https://ourword.ai/en/i/shang-yang/moving-the-pole/): Shang Yang · Moving the pole — Prove you mean it before you ask. The new code was already drafted and he went and moved a piece of timber first. This is about what the timber solved.
@@ -596,7 +598,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [AI Bubble Monitor](https://ourword.ai/ai/)
 - [Zouni](https://ourword.ai/zouni/)
 
-## Index (231 entrys)
+## Index (232 entrys)
 
 - [Albert Einstein](https://ourword.ai/en/i/einstein/): Albert Einstein (Germany · 1879–1955) — Imagination. The physicist, and the father of relativity — but the legacy that travels furthest is not a formula, it is a way of working.
 - [Albert O. Hirschman](https://ourword.ai/en/i/hirschman/): Albert O. Hirschman (United States · 1915-2012) — Voice. A German-born American economist. He left Berlin in 1933, fought in Spain in 1936, spent 1940 in Marseille forging papers and finding mountain…
@@ -692,6 +694,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [John Gottman](https://ourword.ai/en/i/gottman/): John Gottman (1994 · University of Washington) — Four fatal signals. A psychologist who recorded thousands of couples in a laboratory, coding expression, tone and heart rate frame by frame, then…
 - [John Maynard Keynes](https://ourword.ai/en/i/keynes/): John Maynard Keynes (Britain · 1883–1946) — Not knowing. British economist, born in Cambridge in 1883, whose General Theory of 1936 founded macroeconomics.
 - [John Ratey](https://ourword.ai/en/i/john-ratey/): John Ratey (2008 · Harvard Medical School) — Move, then think. A professor of psychiatry at Harvard Medical School who redefined what exercise is for. The primary return, he argues, is not the body…
+- [Joseph Schumpeter](https://ourword.ai/en/i/schumpeter/): Joseph Schumpeter (Austria and the United States · 1883–1950) — Creative destruction. Austrian economist, born in Moravia in 1883. He studied law and economics in Vienna and was a professor at…
 - [Julius Caesar](https://ourword.ai/en/i/caesar/): Julius Caesar (Rome · 100–44 BC) — The crossing. Rome's most famous general and its dictator, and the source of the line about the die being cast.
 - [Karl Popper](https://ourword.ai/en/i/popper/): Karl Popper (1902–1994 · Vienna and London) — It has to be refutable. A philosopher of science whose opening question was ordinary and whose answer changed the subject. Astrology explains events and…
 - [Kazuo Inamori](https://ourword.ai/en/i/inamori/): Kazuo Inamori (1932–2022 · Kyoto) — The multiplier. Founded Kyocera at twenty-seven and the telecoms company that became KDDI at fifty-two, both of which reached the Fortune 500.

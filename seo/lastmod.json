@@ -992,8 +992,8 @@
   "h": "00926df806736afc"
  },
  "i/hayek/": {
-  "d": "2026-10-04",
-  "h": "70d88e4d1dd42e95"
+  "d": "2026-12-04",
+  "h": "b4e442bfb1978d3e"
  },
  "i/hayek/fatal-conceit/": {
   "d": "2026-08-29",
@@ -1184,8 +1184,8 @@
   "h": "9794d8e3bdd6a980"
  },
  "i/innovators-dilemma/": {
-  "d": "2026-09-02",
-  "h": "90485336dca773b0"
+  "d": "2026-12-04",
+  "h": "0b4ab80431597831"
  },
  "i/innovators-dilemma/good-management-fails/": {
   "d": "2026-08-29",
@@ -1292,8 +1292,8 @@
   "h": "022338654353723f"
  },
  "i/keynes/": {
-  "d": "2026-11-13",
-  "h": "a74a3a7cf8aab01d"
+  "d": "2026-12-04",
+  "h": "40cf962b16eb72ec"
  },
  "i/keynes/fail-conventionally/": {
   "d": "2026-10-04",
@@ -2227,6 +2227,18 @@
   "d": "2026-08-29",
   "h": "47f1f4e8329d59a5"
  },
+ "i/schumpeter/": {
+  "d": "2026-12-04",
+  "h": "2305f0566689d580"
+ },
+ "i/schumpeter/bombardment-not-a-door/": {
+  "d": "2026-12-04",
+  "h": "e67270ae4e8d10c3"
+ },
+ "i/schumpeter/getting-things-done/": {
+  "d": "2026-12-04",
+  "h": "0d2d8bfd8b1ebd87"
+ },
  "i/seneca/": {
   "d": "2026-10-11",
   "h": "61bc02fa08bb80b9"
@@ -2504,8 +2516,8 @@
   "h": "ec69d48f374c02dc"
  },
  "i/technological-revolutions/": {
-  "d": "2026-11-17",
-  "h": "55f0d8b794af2e7f"
+  "d": "2026-12-04",
+  "h": "3616253875c30c9c"
  },
  "i/technological-revolutions/bubble-in-the-script/": {
   "d": "2026-08-29",
