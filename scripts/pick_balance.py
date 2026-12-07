@@ -37,7 +37,7 @@ STREAK = 3        # 连续几条同一侧就算偏
 # 这张表分的是「中文读者自己的传统」和「别人的传统」，两侧都该有人。
 CN = {
     "feng-yi", "xiao-he", "zhao-wuling-wang", "zhou-gong", "yan-ying", "xu-xiake", "mozi", "wei-zheng", "liu-xiu", "fan-zhongyan", "zichan", "su-qin", "chen-ping", "li-qingzhao", "lin-huiyin", "jin-wengong", "liji", "huangdi-neijing", "lin-xiangru", "lushi-chunqiu", "yanshi-jiaxun",
-    "analects", "bai-gui", "caigentan", "cao-cao", "cao-can",
+    "analects", "bai-gui", "caigentan", "cao-cao", "cao-can", "wu-qi",
     "chu-shijian", "du-fu", "fan-li", "feng-dao", "guan-zhong", "guiguzi",
     "guo-jia", "guo-ziyi", "han-feizi", "han-xin", "hu-xueyan", "huineng",
     "huo-qubing", "i-ching", "li-bi", "li-ka-shing", "li-shimin", "liu-bang",

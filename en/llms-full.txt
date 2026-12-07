@@ -1,7 +1,7 @@
-# OurWord — 232 people and books on how the world actually works, across 2,600 years
+# OurWord — 233 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 232 entrys.
+# Full corpus, plain text. 233 entrys.
 
 ========================================================================
 ## Albert Einstein
@@ -843,10 +843,10 @@ This week pick one thing you have been itching to step into and have not yet. Wr
 Holding on to what works is a skill too. Not every mess is waiting for you to tidy it. Get the people right and the rules can stay still.
 
 ### Q: What should I read alongside?
-Shang Yang — Both took charge of a state at a new beginning. Shang Yang's first act in Qin was to overturn the laws, setting up a pole at the south gate of the capital and paying gold to whoever carried it to the north gate, so people would believe the change was real. Cao Can's first act in the capital was to change nothing, and when the emperor asked why, he asked whether the emperor measured up to the founder. One used a pole to make people believe things would change; the other used wine to make them believe nothing would.
+Shang Yang — Both took charge of a state at a new beginning. Shang Yang's first act in Qin was to overturn the laws, setting up a pole at the south gate of the capital and paying gold to whoever carried it to the north gate, so people would believe the change was real. Cao Can's first act in the capital was to change nothing, and when the emperor asked why, he asked whether the emperor measured up to the founder. One used a pole to make people believe things would change; the other used wine to make them believe nothing would. Wu Qi — Both arrived in a new place to serve as chief minister. Wu Qi, in Chu, tightened the laws, cut offices and stripped distant royal kin; Chu grew strong quickly, and when his king died the nobles killed him. Cao Can, in the Han capital, changed none of his predecessor's rules and spent his days drinking; he died in office three years later and the people sang about him. One governed by moving, the other by staying still, and Wu Qi was the one who had said it lies in virtue, not in terrain.
 
 ### Further
-Xiao He Liu Bang Tao Te Ching
+Xiao He Liu Bang Tao Te Ching Wu Qi
 
 ========================================================================
 ## Cao Cao
@@ -5902,7 +5902,7 @@ When the law is not carried out, it is those above who break it. A sage who can 
 Zhang Juzheng — The same fate, opposite legacies: Shang Yang died and his system lived, Zhang Juzheng died and his was taken apart. The difference is who was left with a reason to defend it. Han Feizi — Theory and practice of the same school: Han Feizi wrote the system down, Shang Yang ran it, and both were killed by the thing they had built. Guan Zhong — Two routes to a strong state: Guan Zhong enriches the people and the state follows, Shang Yang installs the law and the wealth follows. Wu Zetian — Two people who broke a settled order: Shang Yang broke aristocratic privilege, she broke the bar on her sex, and both paid heavily for it. The Wealth of Nations — Both are designing a route to a strong state. Shang Yang binds people to the land and suppresses trade, Smith credits division and exchange. Both routes work, at wildly different prices. King Wuling of Zhao — Both rewrote a state's old rules. Shang Yang put down opposition with decrees and heavy penalties, building trust first and law second, and did not argue with opponents. Wuling walked to the opponent's door and argued to the point he cared about. Cao Can — Both took charge of a state at a new beginning. Shang Yang's first act in Qin was to overturn the laws, setting up a pole at the south gate of the capital and paying gold to whoever carried it to the north gate, so people would believe the change was real. Cao Can's first act in the capital was to change nothing, and when the emperor asked why, he asked whether the emperor measured up to the founder. One used a pole to make people believe things would change; the other used wine to make them believe nothing would.
 
 ### Further
-Han Feizi Zhang Juzheng Guan Zhong Cao Cao Li Shimin The Wealth of Nations Mencius Lee Kuan Yew Napoleon Bai Gui The Old Regime and the Revolution Why Nations Fail King Wuling of Zhao The Duke of Zhou Wang Anshi
+Han Feizi Zhang Juzheng Guan Zhong Cao Cao Li Shimin The Wealth of Nations Mencius Lee Kuan Yew Napoleon Bai Gui The Old Regime and the Revolution Why Nations Fail King Wuling of Zhao The Duke of Zhou Wang Anshi Wu Qi
 
 ========================================================================
 ## Shi Tiesheng
@@ -6399,7 +6399,7 @@ The victorious army wins first and seeks battle afterwards. Winning a hundred ba
 John Boyd — Both put the decision before the clash. Sun Tzu settles it in preparation, Boyd in speed of turning. On War — The two halves of the subject: Sun Tzu on how to win, Clausewitz on why the plan deforms. One assumes the count can be completed, the other that it never is. Strategies of the Warring States — One states principles that can be taught in public; the other records what was actually said to one man on one day to change his mind. Finite and Infinite Games — Sun Tzu solves competition entirely as a finite game and every technique serves the win; Carse asks why you assumed this round had to end at all. Thinking, Fast and Slow — Reckoning in the temple is a forced start-up of the slow system: settle the count before deciding whether to fight at all. Mozi — Sun Tzu teaches how to win: work out the odds first, then move. Mozi teaches how to make the other side afraid to start: put the odds in front of him and ask him to work them out.
 
 ### Further
-Han Feizi John Boyd Fan Li Peter Thiel Cao Cao Guan Zhong Zhuge Liang Mao Zedong Guo Jia The I Ching Han Xin Huo Qubing Miyamoto Musashi Napoleon On War Thomas Schelling Sima Yi Strategies of the Warring States Su Yu Xiang Yu Machiavelli Nassim Taleb Sapiens Mozi Su Qin
+Han Feizi John Boyd Fan Li Peter Thiel Cao Cao Guan Zhong Zhuge Liang Mao Zedong Guo Jia The I Ching Han Xin Huo Qubing Miyamoto Musashi Napoleon On War Thomas Schelling Sima Yi Strategies of the Warring States Su Yu Xiang Yu Machiavelli Nassim Taleb Sapiens Mozi Su Qin Wu Qi
 
 ========================================================================
 ## Søren Kierkegaard
@@ -7837,6 +7837,40 @@ Pu Songling — Both spent decades unrecognised. His day came; Pu Songling's nev
 
 ### Further
 Su Shi Pu Songling Marie Curie
+
+========================================================================
+## Wu Qi
+URL: https://ourword.ai/en/i/wu-qi/
+Tags: Power and organisation, Pre-Qin and classical, Merit
+
+Wu Qi (Warring States · died 381 BC) — Merit. General and reformer of the early Warring States, from the state of Wey. He beat Qi in the field for Lu, then served Wei, took five cities from Qin and held the West…
+
+### Q: What did this one leave behind?
+General and reformer of the early Warring States, from the state of Wey. He beat Qi in the field for Lu, then served Wei, took five cities from Qin and held the West River so that Qin dared not move east. In Chu he became chief minister, tightened the laws, cut useless offices and stripped distant royal kin to pay fighting men. When his patron died, the nobles killed him. Sima Qian says his book on war was in every household.
+
+### Q: What actually happened?
+After Tian Wen died, a man named Gongshu became chief minister of Wei, married a princess, and wanted Wu Qi gone. His servant had a plan. Wu Qi is upright and proud of his name, he said. Tell the ruler that Wu Qi may not stay and that the way to test him is to offer him a princess. Then invite Wu Qi home and have your wife, the princess, treat you with open contempt in front of him. Seeing that, he will refuse. He did refuse, the ruler grew suspicious, and Wu Qi, fearing punishment, left for Chu.
+
+### The parts · In virtue, not in terrain
+Sailing down the West River, the ruler of Wei looked back and said the strength of the mountains and river was his state's treasure. Wu Qi said it lay in virtue, not in terrain. Three dynasties had such defences and fell. Rule badly, he said, and everyone in this boat becomes an enemy. e.g. A company thinks its moat is patents and distribution. Customers stay because someone actually answers the phone when things go wrong.
+
+### The parts · He told the ruler, then could not do it himself
+Sima Qian ends with a sigh. Wu Qi told the ruler of Wei to rely on virtue rather than position, yet in Chu he lost his life through harshness and little kindness. He stripped the nobles to pay soldiers; Chu grew strong, and they killed him the moment the king died. e.g. The manager who talks best about trust may push through a reorganisation without winning over a single person first.
+
+### The parts · Put the strongest part where it counts
+Before hiring him, the ruler of Wei asked his adviser Li Ke about Wu Qi. Greedy and lustful, Li Ke said, but in war no one surpasses him. The ruler made him a general and later gave him the West River. Use the strength and guard against the flaw separately. e.g. You hire the best engineer with the worst temper. Decide where to put him before you spend any effort trying to fix the temper.
+
+### Q: How do I use it today?
+Write down the moat you are proudest of: a big client, a skill, a title. Then write one more line: if it vanished tomorrow, who would still stand with me? If that line has few names on it, start adding to it this week.
+
+### Lines to keep
+Mountains and rivers do not hold people's hearts. What you can say is not always what you can do. Put a person's strongest part where it counts.
+
+### Q: What should I read alongside?
+Cao Can — Both arrived in a new place to serve as chief minister. Wu Qi, in Chu, tightened the laws, cut offices and stripped distant royal kin; Chu grew strong quickly, and when his king died the nobles killed him. Cao Can, in the Han capital, changed none of his predecessor's rules and spent his days drinking; he died in office three years later and the people sang about him. One governed by moving, the other by staying still, and Wu Qi was the one who had said it lies in virtue, not in terrain.
+
+### Further
+Shang Yang Cao Can Sun Tzu
 
 ========================================================================
 ## Wu Zetian
@@ -24797,6 +24831,72 @@ Where it goes wrong: reading it as swallow your anger and write calmly. Woolf do
 Be angry. Just don't let anger hold the pen.
 What you make in a temper looks crooked by morning.
 Keep the grievance for yourself; give the work to the work.
+
+========================================================================
+## Wu Qi · Then It Goes to You
+URL: https://ourword.ai/en/i/wu-qi/whom-to-entrust/
+Source: Sima Qian, Records of the Grand Historian, Biographies of Sunzi and Wu Qi
+Tags: Deep read, Wu Qi, Who gets the post depends on what that moment needs
+
+The record is yours and the job went to him. Why did Wu Qi, who won on every count, accept it after a single question?
+
+### Q: What actually happened?
+Wei appointed Tian Wen chief minister, and Wu Qi went to him. Shall we compare our merits? Leading the army, making soldiers glad to die, keeping enemy states from scheming: how do you compare? Not as well, said Tian Wen. Running the officials, winning the people, filling the treasury? Not as well. Holding the West River against Qin? Not as well. Then why are you above me? Tian Wen said: the ruler is young, the state is uneasy, the ministers are not won over. At such a time, is it given to you or to me? After a long silence Wu Qi said: to you.
+
+### The parts · Right answers to the wrong question
+Army, government, frontier: every count was real, and Tian Wen conceded each one. But what the post had to do that year was not war or revenue. A new ruler had just taken over. A record answers what you have done. A post asks who can steady things now.
+e.g. The top performer was passed over for the person both merged departments would talk to. The company had merged that year.
+
+### The parts · Asked to his face, accepted to his face
+Wu Qi did not grumble behind backs. He went to Tian Wen and laid it out, count by count. Tian Wen answered with one question. Wu Qi was silent a long time, then conceded, and Sima Qian says he knew from then on that he was the lesser man.
+e.g. Passed over? Ask the person who got it, face to face: if I were in that seat, what would go differently with the most urgent thing?
+
+### The parts · Trust is not earned by merit alone
+In Lu people had called him suspicious and cruel, and the ruler let him go. When the ruler of Wei asked about him, the answer was that he was greedy and lustful but unmatched in war. When a young ruler is unsure, what counts is whom people can rest easy with.
+e.g. The most capable person is often the one a new boss loses most sleep over. Before you want the seat, ask whether you let people rest easy.
+
+### Q: How do I use it today?
+Where you are: You did more than he did and did it better, and the post went to him. The longer you think about it the angrier you get.
+Ask first: What does this post most need to get done right now? On that one thing, which of us fits better?
+Where it goes wrong: This does not mean merit doesn't count. Tian Wen's question was about that particular moment; when the moment passes, the account is reopened. Nor is it an excuse for not asking: Wu Qi laid out all three counts to the man's face before he conceded.
+
+### Lines to keep
+In all three you are below me, and your place is above mine.
+At such a time, is it given to you or to me?
+That is why I am above you.
+
+========================================================================
+## Wu Qi · The General Sucked the Wound
+URL: https://ourword.ai/en/i/wu-qi/sucking-the-wound/
+Source: Sima Qian, Records of the Grand Historian, Biographies of Sunzi and Wu Qi
+Tags: Deep read, Wu Qi, His kindness is real, and so is what it will cost you
+
+Someone above you is unusually good to you. Why did the mother of Wu Qi's soldier weep when she heard what the general had done for her son?
+
+### Q: What actually happened?
+As a general, Wu Qi wore and ate what the lowest soldier wore and ate. He slept without a mat, marched instead of riding, and carried his own rations. When a soldier had an abscess, Wu Qi sucked out the pus himself. The soldier's mother heard and wept. Your son is a common soldier, someone said, and the general did this for him. Why weep? Years ago, she said, he did the same for his father, who then would not take a step back in battle and died. Now he has done it for my son, and I do not know where he will die.
+
+### The parts · Ask what happened to the last one
+Everyone else saw a general bending down. She saw an earlier time he bent down, and what came after. To read a kindness, don't ask how sincere it is now. Ask what became of the last person who received it.
+e.g. Your boss takes you to dinner and says you are being fast-tracked. Find out where the last fast-tracked person is now.
+
+### The parts · The kindness is real, and so is its use
+Wu Qi was not pretending. He lived as the lowest soldier lived, and Sima Qian says he won the hearts of all his men. Because it was real, they would not retreat. The mother did not weep because he was lying. She knew what sincerity like that would cost.
+e.g. The manager who stays up with you fixing the deck means it. He also needs you to carry the hardest project next quarter. Both are true.
+
+### The parts · Leaders should hear the weeping too
+Read from the other side, this is for whoever leads. Your kindness will be read as a bill, by your people and by their families. The mother could do the sum, and so can the people under you. Kindness that only appears before a push gets seen through.
+e.g. Buy the team dinner only before a crunch and within a few rounds dinner just means another late night.
+
+### Q: How do I use it today?
+Where you are: Someone above you is unusually good to you. They promote you, cover for you, confide in you, and something about it makes you uneasy.
+Ask first: What happened to the last person treated this way? What will this kindness ask of me in return, and am I willing to give it?
+Where it goes wrong: Not every kindness is a calculation. Wu Qi really did live with his soldiers. The mother did not weep because he was false but because her son would fight to the death for something true. Seeing the price clearly and choosing to pay it is also a choice.
+
+### Lines to keep
+He shared food and clothes with the lowest of his soldiers.
+His father would not take a step back, and died.
+I do not know where he will die.
 
 ========================================================================
 ## Wu Zetian · Promote out of turn, drop just as fast

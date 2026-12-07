@@ -734,6 +734,12 @@ QUOTE_ASKS = {
     "cao-can/leave-the-markets-alone":
         "每一处我都想管，结果哪件都没做完。",
 
+    # 吴起
+    "wu-qi/whom-to-entrust":
+        "三件事我都比他强，位子却给了他。",
+    "wu-qi/sucking-the-wound":
+        "上面待我特别好，我反而心里发毛。",
+
     # 纳撒尼尔·克莱特曼
     "kleitman/twenty-eight-hours":
         "我想早点睡，可一到点就是不困。",
