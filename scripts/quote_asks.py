@@ -740,6 +740,12 @@ QUOTE_ASKS = {
     "wu-qi/sucking-the-wound":
         "上面待我特别好，我反而心里发毛。",
 
+    # 罗素
+    "russell/twice-as-many-pins":
+        "活干得快了，我却不敢早走。",
+    "russell/passive-pleasures":
+        "下了班，我只剩力气刷手机。",
+
     # 纳撒尼尔·克莱特曼
     "kleitman/twenty-eight-hours":
         "我想早点睡，可一到点就是不困。",

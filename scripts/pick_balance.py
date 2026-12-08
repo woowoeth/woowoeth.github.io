@@ -52,7 +52,7 @@ CN = {
 }
 FO = {
     "bhagavad-gita", "churchill", "curie", "illich", "weil", "postman",
-    "hirschman", "veblen", "beauvoir", "kierkegaard", "aristotle", "ricardo", "newton", "leonardo", "thoreau", "tolstoy", "bogle", "henry-ford", "woolf", "popular-delusions", "darwin", "william-james", "mendel", "pascal", "kafka", "winnicott", "kindleberger", "parkinson", "merton", "axelrod",
+    "hirschman", "veblen", "beauvoir", "kierkegaard", "aristotle", "ricardo", "newton", "leonardo", "thoreau", "tolstoy", "bogle", "henry-ford", "woolf", "popular-delusions", "darwin", "william-james", "mendel", "pascal", "kafka", "winnicott", "kindleberger", "parkinson", "merton", "axelrod", "russell",
     "becker", "nightingale", "cowan", "herbert-simon", "kleitman", "schumpeter", "deci", "coase", "keynes", "porter", "thucydides",
 }
 

@@ -1,11 +1,11 @@
 # OurWord (人類世界生存法則)
 
-> 233 people and books on how the world actually works, across 2,600 years
+> 234 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎麼處理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 233 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 234 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 233 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
+一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 234 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
 
 ## Read it
 
@@ -18,7 +18,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 74
+- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 75
 - [現代](https://ourword.ai/tw/t/modern/) — 63
 - [先秦與古典時代](https://ourword.ai/tw/t/classical-era/) — 39
 - [權力與組織](https://ourword.ai/tw/t/power/) — 37
@@ -26,9 +26,9 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [學習與成長](https://ourword.ai/tw/t/learning/) — 24
 - [財富與風險](https://ourword.ai/tw/t/wealth/) — 23
 - [創業與產品](https://ourword.ai/tw/t/startups/) — 22
+- [世界如何運轉](https://ourword.ai/tw/t/world/) — 22
 - [秦漢至魏晉](https://ourword.ai/tw/t/han-wei/) — 21
 - [謀略與競爭](https://ourword.ai/tw/t/strategy/) — 21
-- [世界如何運轉](https://ourword.ai/tw/t/world/) — 21
 - [家庭與關係](https://ourword.ai/tw/t/family/) — 20
 - [識人與相處](https://ourword.ai/tw/t/people/) — 20
 - [身心與生活](https://ourword.ai/tw/t/living/) — 19
@@ -422,6 +422,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [任正非 · 讓聽得見炮聲的人呼喚炮火](https://ourword.ai/tw/i/ren-zhengfei/sound-of-gunfire/): 任正非 · 讓聽得見炮聲的人呼喚炮火——權力向一線倒轉。機關不下放權力，一線打不了仗。這一篇要回答的是：這句口號背後那次組織結構的倒轉。
 - [大衛·李嘉圖 · 樣樣比他強，也該分出去](https://ourword.ai/tw/i/ricardo/better-at-both/): 大衛·李嘉圖 · 樣樣比他強，也該分出去——該留下的，是你強得最多的那一件。樣樣都是我最好。這一篇要回答的是：既然誰都不如你，為什麼還要把活分出去。
 - [大衛·李嘉圖 · 最後開的那塊地](https://ourword.ai/tw/i/ricardo/the-last-field/): 大衛·李嘉圖 · 最後開的那塊地——鋪得越開，新加的那一份落在越差的地方。生意越做越大。這一篇要回答的是：為什麼新開的那一攤總比前面的掙得少，而它定下的不只是它自己。
+- [羅素 · 針造多了一倍](https://ourword.ai/tw/i/russell/twice-as-many-pins/): 羅素 · 針造多了一倍——效率省下來的工夫，被換成了什麼。工具快了，人沒閒。這一篇要回答的是：省下來的那一半時間，到底去了哪兒。
+- [羅素 · 累到只想坐著看](https://ourword.ai/tw/i/russell/passive-pleasures/): 羅素 · 累到只想坐著看——閒下來只會刷手機，多半是白天被用空了。下班只剩力氣刷手機。這一篇要回答的是：這是人變懶了，還是力氣早被用光了。
 - [人類簡史 · 靠虛構合作](https://ourword.ai/tw/i/sapiens/fictions-that-cooperate/): 人類簡史 · 靠虛構合作——公司也是一個故事。黑猩猩的協作上限是幾十只，智人能百萬級協作。這一篇要回答的是：赫拉利說差別在一種誰也摸不著的東西。
 - [人類簡史 · 小麥馴化了我們](https://ourword.ai/tw/i/sapiens/wheat-domesticated-us/): 人類簡史 · 小麥馴化了我們——奢侈品陷阱。農業革命讓人口暴增，也讓普通人過得更糟。這一篇要回答的是：一個物種的成功和它成員的幸福為什麼會背離。
 - [薩波爾斯基 · 為逃命設計，被開成常態](https://ourword.ai/tw/i/sapolsky/stress-mismatch/): 薩波爾斯基 · 為逃命設計，被開成常態——關不掉才是問題。人和斑馬用同一套壓力系統。這一篇要回答的是：為什麼只有人得病。
@@ -606,7 +608,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫檢測儀](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (233 entrys)
+## Index (234 entrys)
 
 - [BJ·福格](https://ourword.ai/tw/i/bj-fogg/): BJ·福格（2019年·斯坦福行為設計實驗室）——小到不會失敗。斯坦福行為設計實驗室創始人，研究行為如何被設計出來。他給出一個公式：行為發生需要動機、能力、提示三者同時到位。多數人失敗在只調動機——靠決心和自我激勵——而動機天然起伏，靠它維持的習慣必然崩。他的主張相反：把行為縮到小得不需要動機，然後掛在一個已有的動作後面。
 - [C.S.劉易斯](https://ourword.ai/tw/i/cs-lewis/): C.S.劉易斯（1898-1963年·英國牛津）——妻子死後幾個月的日記。作家，牛津和劍橋的教授，寫過《納尼亞傳奇》和大量勸人信仰的書。五十八歲結婚，妻子喬伊四年後因癌症去世。之後幾個月他在四本練習簿上記自己的狀態，後來用筆名出版，就是《卿卿如晤》。收他是因為「重要的人走了」那六個問題，原來靠弗蘭克爾和蘇軾在答——一個是集中營的倖存者，一個是被貶的官員
@@ -779,6 +781,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [維果茨基](https://ourword.ai/tw/i/vygotsky/): 維果茨基（1934年·蘇聯心理學家）——再高一點。蘇聯心理學家，三十七歲去世，留下的概念卻影響了整個教育學。他最重要的貢獻是「最近發展區」——一個人能力有兩條線：自己能做到的，和在他人幫助下能做到的。兩條線之間那段空隙，才是學習真正發生的地方。低於它是重複，高於它是挫敗。他還強調思維是從社會互動內化來的：先是和別人一起做，然後才
 - [羅伯特·K·默頓](https://ourword.ai/tw/i/merton/): 羅伯特·K·默頓（美國·1910-2003）——自證。美國社會學家，1910年生於費城的貧民區，父母是東歐移民，1941年起在哥倫比亞大學任教直到退休。他一輩子不做宏大體系，只做一件事：把人們隱約感覺到、卻叫不出名字的社會機制拎出來，起一個準確的名字，再證明它怎麼運轉。今天到處在用的幾個詞都是他起的——自證預言、角色榜樣、非預期後果
 - [羅伯特·阿克塞爾羅德](https://ourword.ai/tw/i/axelrod/): 羅伯特·阿克塞爾羅德（美國·1943-）——互惠。美國政治學家，1943年生，長期任教於密歇根大學。他一輩子追著同一個問題：兩個互不信任、頭頂又沒有裁判的對手，憑什麼可能合作。1980年他做了一件當時沒人做過的事——不去論證什麼策略最優，而是向各國學者徵集策略程序，讓它們在計算機裡打一場循環賽，誰得分高誰說了算。冠軍是所有程序裡
+- [羅素](https://ourword.ai/tw/i/russell/): 羅素（英國·1872—1970）——閒暇。羅素，1872年生於英國，數學家、邏輯學家，分析哲學的開創者之一。1901年他發現了後來以他命名的悖論，動搖了當時數學的地基；1910到1913年和懷特海合出三卷《數學原理》，想把數學全部建在邏輯上。1950年得諾貝爾文學獎。收他是因為「日子被工具佔滿」那裡掛的人都在講工具怎麼佔
 - [羅納德·科斯](https://ourword.ai/tw/i/coase/): 羅納德·科斯（英國·1910—2013）——交易成本。英國經濟學家，1910年生於倫敦，後來到美國，在芝加哥大學教到1982年退休，1991年拿諾貝爾經濟學獎，2013年去世，活了一百零二歲。他一生被引用最多的是兩篇論文，一篇寫在1937年他二十六歲，一篇寫在1960年，各問了一個別人覺得不必問的問題：既然價格能協調一切，為什麼還有
 - [老鼠公園](https://ourword.ai/tw/i/rat-park/): 老鼠公園（1978年·西蒙菲莎大學）——成癮要看籠子。七十年代末的一組實驗，加上一場沒人設計的自然實驗，合起來動搖了關於成癮的一個常識。標準做法是把老鼠單獨關在空籠子裡，給一瓶摻嗎啡的水，它會喝到死——結論看著很硬：一沾就完。布魯斯·亞歷山大問了另一個問題：如果籠子不是空的呢。他造了一個有同伴、有輪子、有隧道的大圍欄，同樣兩瓶水，那
 - [胡雪巖](https://ourword.ai/tw/i/hu-xueyan/): 胡雪巖（清·1823-1885）——靠山。晚清最著名的商人，白手起家做到大清首富，官至布政使銜、賞穿黃馬褂、戴二品紅頂子——「紅頂商人」這個詞就是為他造的。他也是中國近代第一個和外商正面打商戰的人，並且輸得乾乾淨淨：從巔峰到抄家，只用了兩年。他的成功和失敗，用的是同一套邏輯。（注意：坊間流傳的大量「胡雪巖語錄」出自高陽的

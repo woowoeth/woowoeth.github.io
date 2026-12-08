@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 233 people and books on how the world actually works, across 2,600 years
+> 234 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 233 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 234 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 233 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 234 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -18,7 +18,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [工业时代](https://ourword.ai/t/industrial-age/) — 74
+- [工业时代](https://ourword.ai/t/industrial-age/) — 75
 - [现代](https://ourword.ai/t/modern/) — 63
 - [先秦与古典时代](https://ourword.ai/t/classical-era/) — 39
 - [权力与组织](https://ourword.ai/t/power/) — 37
@@ -26,9 +26,9 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [学习与成长](https://ourword.ai/t/learning/) — 24
 - [财富与风险](https://ourword.ai/t/wealth/) — 23
 - [创业与产品](https://ourword.ai/t/startups/) — 22
+- [世界如何运转](https://ourword.ai/t/world/) — 22
 - [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 21
 - [谋略与竞争](https://ourword.ai/t/strategy/) — 21
-- [世界如何运转](https://ourword.ai/t/world/) — 21
 - [家庭与关系](https://ourword.ai/t/family/) — 20
 - [识人与相处](https://ourword.ai/t/people/) — 20
 - [身心与生活](https://ourword.ai/t/living/) — 19
@@ -422,6 +422,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [任正非 · 让听得见炮声的人呼唤炮火](https://ourword.ai/i/ren-zhengfei/sound-of-gunfire/): 任正非 · 让听得见炮声的人呼唤炮火——权力向一线倒转。机关不下放权力，一线打不了仗。这一篇要回答的是：这句口号背后那次组织结构的倒转。
 - [大卫·李嘉图 · 样样比他强，也该分出去](https://ourword.ai/i/ricardo/better-at-both/): 大卫·李嘉图 · 样样比他强，也该分出去——该留下的，是你强得最多的那一件。样样都是我最好。这一篇要回答的是：既然谁都不如你，为什么还要把活分出去。
 - [大卫·李嘉图 · 最后开的那块地](https://ourword.ai/i/ricardo/the-last-field/): 大卫·李嘉图 · 最后开的那块地——铺得越开，新加的那一份落在越差的地方。生意越做越大。这一篇要回答的是：为什么新开的那一摊总比前面的挣得少，而它定下的不只是它自己。
+- [罗素 · 针造多了一倍](https://ourword.ai/i/russell/twice-as-many-pins/): 罗素 · 针造多了一倍——效率省下来的工夫，被换成了什么。工具快了，人没闲。这一篇要回答的是：省下来的那一半时间，到底去了哪儿。
+- [罗素 · 累到只想坐着看](https://ourword.ai/i/russell/passive-pleasures/): 罗素 · 累到只想坐着看——闲下来只会刷手机，多半是白天被用空了。下班只剩力气刷手机。这一篇要回答的是：这是人变懒了，还是力气早被用光了。
 - [人类简史 · 靠虚构合作](https://ourword.ai/i/sapiens/fictions-that-cooperate/): 人类简史 · 靠虚构合作——公司也是一个故事。黑猩猩的协作上限是几十只，智人能百万级协作。这一篇要回答的是：赫拉利说差别在一种谁也摸不着的东西。
 - [人类简史 · 小麦驯化了我们](https://ourword.ai/i/sapiens/wheat-domesticated-us/): 人类简史 · 小麦驯化了我们——奢侈品陷阱。农业革命让人口暴增，也让普通人过得更糟。这一篇要回答的是：一个物种的成功和它成员的幸福为什么会背离。
 - [萨波尔斯基 · 为逃命设计，被开成常态](https://ourword.ai/i/sapolsky/stress-mismatch/): 萨波尔斯基 · 为逃命设计，被开成常态——关不掉才是问题。人和斑马用同一套压力系统。这一篇要回答的是：为什么只有人得病。
@@ -606,7 +608,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (233 entrys)
+## Index (234 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -779,6 +781,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [维果茨基](https://ourword.ai/i/vygotsky/): 维果茨基（1934年·苏联心理学家）——再高一点。苏联心理学家，三十七岁去世，留下的概念却影响了整个教育学。他最重要的贡献是「最近发展区」——一个人能力有两条线：自己能做到的，和在他人帮助下能做到的。两条线之间那段空隙，才是学习真正发生的地方。低于它是重复，高于它是挫败。他还强调思维是从社会互动内化来的：先是和别人一起做，然后才
 - [罗伯特·K·默顿](https://ourword.ai/i/merton/): 罗伯特·K·默顿（美国·1910-2003）——自证。美国社会学家，1910年生于费城的贫民区，父母是东欧移民，1941年起在哥伦比亚大学任教直到退休。他一辈子不做宏大体系，只做一件事：把人们隐约感觉到、却叫不出名字的社会机制拎出来，起一个准确的名字，再证明它怎么运转。今天到处在用的几个词都是他起的——自证预言、角色榜样、非预期后果
 - [罗伯特·阿克塞尔罗德](https://ourword.ai/i/axelrod/): 罗伯特·阿克塞尔罗德（美国·1943-）——互惠。美国政治学家，1943年生，长期任教于密歇根大学。他一辈子追着同一个问题：两个互不信任、头顶又没有裁判的对手，凭什么可能合作。1980年他做了一件当时没人做过的事——不去论证什么策略最优，而是向各国学者征集策略程序，让它们在计算机里打一场循环赛，谁得分高谁说了算。冠军是所有程序里
+- [罗素](https://ourword.ai/i/russell/): 罗素（英国·1872—1970）——闲暇。罗素，1872年生于英国，数学家、逻辑学家，分析哲学的开创者之一。1901年他发现了后来以他命名的悖论，动摇了当时数学的地基；1910到1913年和怀特海合出三卷《数学原理》，想把数学全部建在逻辑上。1950年得诺贝尔文学奖。收他是因为「日子被工具占满」那里挂的人都在讲工具怎么占
 - [罗纳德·科斯](https://ourword.ai/i/coase/): 罗纳德·科斯（英国·1910—2013）——交易成本。英国经济学家，1910年生于伦敦，后来到美国，在芝加哥大学教到1982年退休，1991年拿诺贝尔经济学奖，2013年去世，活了一百零二岁。他一生被引用最多的是两篇论文，一篇写在1937年他二十六岁，一篇写在1960年，各问了一个别人觉得不必问的问题：既然价格能协调一切，为什么还有
 - [老鼠公园](https://ourword.ai/i/rat-park/): 老鼠公园（1978年·西蒙菲莎大学）——成瘾要看笼子。七十年代末的一组实验，加上一场没人设计的自然实验，合起来动摇了关于成瘾的一个常识。标准做法是把老鼠单独关在空笼子里，给一瓶掺吗啡的水，它会喝到死——结论看着很硬：一沾就完。布鲁斯·亚历山大问了另一个问题：如果笼子不是空的呢。他造了一个有同伴、有轮子、有隧道的大围栏，同样两瓶水，那
 - [胡雪岩](https://ourword.ai/i/hu-xueyan/): 胡雪岩（清·1823-1885）——靠山。晚清最著名的商人，白手起家做到大清首富，官至布政使衔、赏穿黄马褂、戴二品红顶子——「红顶商人」这个词就是为他造的。他也是中国近代第一个和外商正面打商战的人，并且输得干干净净：从巅峰到抄家，只用了两年。他的成功和失败，用的是同一套逻辑。（注意：坊间流传的大量「胡雪岩语录」出自高阳的
