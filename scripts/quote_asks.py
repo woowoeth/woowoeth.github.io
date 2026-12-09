@@ -740,6 +740,12 @@ QUOTE_ASKS = {
     "wu-qi/sucking-the-wound":
         "上面待我特别好，我反而心里发毛。",
 
+    # 汉文帝
+    "han-wendi/the-slander-law":
+        "他们不敢说，是因为说错了会挨罚。",
+    "han-wendi/the-horse-at-the-bridge":
+        "他冲撞的是我，我想罚得比规矩重。",
+
     # 罗素
     "russell/twice-as-many-pins":
         "活干得快了，我却不敢早走。",

@@ -39,6 +39,7 @@ SLUGS = {
     "曹参": "cao-can",
     "吴起": "wu-qi",
     "罗素": "russell",
+    "汉文帝": "han-wendi",
     "熊彼特": "schumpeter",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",

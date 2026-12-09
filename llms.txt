@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 234 people and books on how the world actually works, across 2,600 years
+> 235 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 234 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 235 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 234 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 235 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -21,13 +21,13 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [工业时代](https://ourword.ai/t/industrial-age/) — 75
 - [现代](https://ourword.ai/t/modern/) — 63
 - [先秦与古典时代](https://ourword.ai/t/classical-era/) — 39
-- [权力与组织](https://ourword.ai/t/power/) — 37
+- [权力与组织](https://ourword.ai/t/power/) — 38
 - [心智与情绪](https://ourword.ai/t/mind/) — 26
 - [学习与成长](https://ourword.ai/t/learning/) — 24
 - [财富与风险](https://ourword.ai/t/wealth/) — 23
+- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 22
 - [创业与产品](https://ourword.ai/t/startups/) — 22
 - [世界如何运转](https://ourword.ai/t/world/) — 22
-- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 21
 - [谋略与竞争](https://ourword.ai/t/strategy/) — 21
 - [家庭与关系](https://ourword.ai/t/family/) — 20
 - [识人与相处](https://ourword.ai/t/people/) — 20
@@ -209,6 +209,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [韩非子 · 不恃人之为吾善](https://ourword.ai/i/han-feizi/not-counting-on-goodness/): 韩非子 · 不恃人之为吾善——别设计需要好人的制度。一套制度如果只有在人足够自觉时才转得动，它就还没开始工作。这一篇要回答的是：该怎么设计不依赖自觉的规则。
 - [韩非子 · 二柄](https://ourword.ai/i/han-feizi/two-handles/): 韩非子 · 二柄——赏与罚不能借人。权力具体是什么？这一篇要回答的是：它其实只有两样东西，而且都不能转手。
 - [韩非子 · 形名参同](https://ourword.ai/i/han-feizi/form-and-name/): 韩非子 · 形名参同——说了什么，做到什么。考核最难的不是定标准，是标准和事实对不上时怎么办。这一篇要回答的是：一套两千年前就写清楚的对账法。
+- [汉文帝 · 诽谤之木](https://ourword.ai/i/han-wendi/the-slander-law/): 汉文帝 · 诽谤之木——人不开口，先找那条罚开口的规矩。他们不说，不是胆小。这一篇要回答的是：文帝想听到自己的过失，为什么不是去求人说，而是先废掉一条罪名。
+- [汉文帝 · 廷尉当是](https://ourword.ai/i/han-wendi/the-horse-at-the-bridge/): 汉文帝 · 廷尉当是——气头上想多罚的那一分，是规矩最怕的。他惊的是我的马。这一篇要回答的是：文帝气得要重罚，张释之说了什么，让他想了很久，改口说廷尉判得对。
 - [汉武帝 · 轮台的那封诏书](https://ourword.ai/i/han-wudi/luntai-edict/): 汉武帝 · 轮台的那封诏书——收手最难的一步，是先把前面的账翻出来。有人劝他再往前一步，他把前面的账翻了出来。这一篇要回答的是：该停的时候，话怎么说。
 - [汉武帝 · 收了手，力气往哪儿放](https://ourword.ai/i/han-wudi/after-the-retreat/): 汉武帝 · 收了手，力气往哪儿放——停下来不是躺平，要给原来往外使的劲另找个去处。他把仗停了，随后给人和力气另找了去处。这一篇要回答的是：收手之后，下一步做什么。
 - [韩信 · 背水一战](https://ourword.ai/i/han-xin/back-to-the-river/): 韩信 · 背水一战——把退路先拿掉。背水列阵是兵家大忌，他却赢了。这一篇要回答的是：那两个被后人忽略的前置条件。
@@ -608,7 +610,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (234 entrys)
+## Index (235 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -747,6 +749,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [段永平](https://ourword.ai/i/duan-yongping/): 段永平（当代·1961-）——本分。步步高集团创始人，OPPO和vivo的精神源头，巴菲特股东大会上，出价62万美元与巴菲特共进午餐的那个中国人。他的核心：本分（说话算数，做对的事）、长期主义、错事即停。
 - [毛泽东](https://ourword.ai/i/mao/): 毛泽东（近代·1893-1976）——集中优势。从师范生到建立新中国，毛泽东一生最重要的能力是：在最混乱的局面里找到主要矛盾，然后把全部力量压上去。《矛盾论》《实践论》《论持久战》，是他把军事实践升华为哲学的三件代表作。
 - [汉娜·阿伦特](https://ourword.ai/i/arendt/): 汉娜·阿伦特（1906-1975年·德国→美国）——不思考是一种状态。政治思想家。1961 年她去耶路撒冷旁听一场审判，原以为会看到一个恶魔，结果看到的是一个平庸的人：满嘴套话，讲不出一句自己的话，反复说自己只是执行命令。她给这个现象起了个名字，平庸之恶——不是因为坏才做的，是因为根本没想过。她自己的经历是另一条线：1933 年在柏林被捕后流亡，1
+- [汉文帝](https://ourword.ai/i/han-wendi/): 汉文帝（西汉·前203—前157）——纳言。汉文帝刘恒，刘邦的儿子，原是代王，诸吕被诛之后由大臣迎立，在位二十三年。他废了连坐、废了肉刑、减免田租，自己穿粗厚的绨衣；他和儿子景帝的时代后来被称作「文景之治」。收他是因为「身边人不敢跟我说真话」那里挂的人都在教你怎么问、怎么听、怎么让人安心；他说的是另一句：人不开口，常常是因
 - [汉武帝](https://ourword.ai/i/han-wudi/): 汉武帝（西汉·前156-前87）——知道停。西汉皇帝，名刘彻，前141年即位，在位五十四年，本纪在《汉书》。他在位的大半时间都在对匈奴、西域用兵，也在内政上收盐铁、立察举。这一页不替他的一生下总评，只取他晚年的一件事：前89年有人请他在西域轮台以东屯田，他不批，下诏把前面几十年的代价摆到桌面上，随后把力气转回农事。收他是因
 - [熊彼特](https://ourword.ai/i/schumpeter/): 熊彼特（奥地利—美国·1883—1950）——创造性毁灭。熊彼特，1883年生于摩拉维亚，在维也纳大学读法律和经济，二十六岁到切尔诺维茨大学当教授。1919年做过几个月奥地利财政部长，后来当私人银行总裁，银行出了问题，他背了债；1932年去哈佛，一直教到去世。他把经济看成一个一刻不停在变的过程，推动它的是做出新组合的企业家，新的把旧的整
 - [爱因斯坦](https://ourword.ai/i/einstein/): 爱因斯坦（德国·1879-1955）——想象。物理学家，相对论之父，但他最重要的遗产不是某个具体的公式，而是一种思考方式——思想实验。「如果我骑在一束光上，我会看到什么？」这个问题，他16岁时就开始想，想了十年，最终推导出狭义相对论。他证明了：在物理学实验室无法进行的实验，可以在脑子里完成。他把「想象力」从艺术领域带进了科学

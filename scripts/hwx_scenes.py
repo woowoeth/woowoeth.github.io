@@ -27,7 +27,9 @@ SCENES = [
     ("有些人我一见就烦，说不上为什么。",
      [("jung", "the-shadow"), ("adler", "separation-of-tasks")]),
     ("我气头上定的事，还能收回吗？",
-     [("thucydides", "the-morrow-brought-repentance")]),
+     [("thucydides", "the-morrow-brought-repentance"), ("han-wendi", "the-horse-at-the-bridge")]),
+    ("他冲撞的是我，我想罚得比规矩重。",
+     [("han-wendi", "the-horse-at-the-bridge")]),
 ]),
 ("做不完", "要做决定", [
     ("东西太多带不走，我先扔哪一样？",
@@ -500,7 +502,7 @@ SCENES = [
     ("汇报都很好，我却总觉得不对。",
      [("grove", "inflection-and-cassandras"), ("li-shimin", "hearing-all-sides")]),
     ("上次说真话的人，后来怎样了？",
-     [("mao", "methods-of-work"), ("li-shimin", "boat-and-water")]),
+     [("mao", "methods-of-work"), ("li-shimin", "boat-and-water"), ("han-wendi", "the-slander-law")]),
     ("我听到的答应，其实没当真。",
      [("chris-voss", "thats-right"), ("liu-bang", "changing-mid-sentence")]),
     ("身边人说的都是我爱听的。",
@@ -1312,6 +1314,8 @@ SCENES = [
      [("yan-ying", "price-of-shoes")]),
     ("他当面说我无礼，我下不来台。",
      [("yan-ying", "the-man-he-ransomed")]),
+    ("他们不敢说，是因为说错了会挨罚。",
+     [("han-wendi", "the-slander-law")]),
 ]),
 ("家里的活没人算", "家里的事", [
     ("我忙了这么多年，手里没有自己的钱。",
