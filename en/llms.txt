@@ -1,9 +1,9 @@
 # OurWord (OurWord)
 
-> 235 people and books on how the world actually works, across 2,600 years
+> 236 people and books on how the world actually works, across 2,600 years
 > See how people before you handled it.
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 235 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 236 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
 ## Read it
 
@@ -26,11 +26,11 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [How the world works](https://ourword.ai/en/t/how-the-world-works/) — 23
 - [Money and risk](https://ourword.ai/en/t/money-and-risk/) — 22
 - [Starting and building](https://ourword.ai/en/t/starting-and-building/) — 22
+- [Family and relationships](https://ourword.ai/en/t/family-and-relationships/) — 21
 - [Strategy and competition](https://ourword.ai/en/t/strategy-and-competition/) — 21
-- [Family and relationships](https://ourword.ai/en/t/family-and-relationships/) — 20
 - [Reading people](https://ourword.ai/en/t/reading-people/) — 20
 - [Body and daily life](https://ourword.ai/en/t/body-and-daily-life/) — 19
-- [Early modern](https://ourword.ai/en/t/early-modern/) — 17
+- [Early modern](https://ourword.ai/en/t/early-modern/) — 18
 - [Medieval](https://ourword.ai/en/t/medieval/) — 16
 
 <!-- chapters:begin -->
@@ -316,6 +316,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [Liu Yan · Give the post a future first](https://ourword.ai/en/i/liu-yan/rank-outweighs-profit/): Liu Yan · Give the post a future first — he did not hunt for honest men, he changed the post. You replaced the person and it went wrong again. Is what needs replacing the person, or the post they sat in?
 - [Jesse Livermore · Sitting tight](https://ourword.ai/en/i/livermore/sitting-tight/): Jesse Livermore · Sitting tight — Being right was never the hard part. A speculator famous for speed put the credit somewhere unexpected. The chapter explains why sitting is harder than being right.
 - [Jesse Livermore · Hope and fear, the wrong way round](https://ourword.ai/en/i/livermore/hope-and-fear-inverted/): Jesse Livermore · Hope and fear, the wrong way round — The instinct points in the wrong direction. Four fortunes and several bankruptcies, distilled into one rule about two emotions pointing the wrong way.
+- [John Locke · You Go First](https://ourword.ai/en/i/locke/open-your-mind-first/): John Locke · You Go First — A child stops confiding where the parent never started. Your son tells you nothing. Locke asks a plainer question first: what have you ever told him?
+- [John Locke · Travellers in a Strange Country](https://ourword.ai/en/i/locke/travellers-in-a-strange-country/): John Locke · Travellers in a Strange Country — He stopped asking because the asking got him nowhere. As a small child he asked about everything. Now he asks nothing. Locke wants to know what happened to the questions.
 - [Lu Buwei · A rare commodity](https://ourword.ai/en/i/lu-buwei/rare-goods/): Lu Buwei · A rare commodity — What a thing is worth depends on who you sell it to. A price depends on the buyer. How do you value something nobody around you takes seriously?
 - [Lu Buwei · What have you done for Qin?](https://ourword.ai/en/i/lu-buwei/what-merit/): Lu Buwei · What have you done for Qin? — When the one person you rose with is gone, the account is reopened. Your patron is gone and the account is reopened. What do you stand on when the person who raised you is no longer there?
 - [The Annals of Lu Buwei · Stop reading the impression; change his position](https://ourword.ai/en/i/lushi-chunqiu/eight-observations/): The Annals of Lu Buwei · Stop reading the impression; change his position — Eight observations and six tests, and the cheap ones come last. I keep misreading people and see the tells only afterwards. This chapter says an impression is not evidence.
@@ -604,7 +606,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [AI Bubble Monitor](https://ourword.ai/ai/)
 - [Zouni](https://ourword.ai/zouni/)
 
-## Index (235 entrys)
+## Index (236 entrys)
 
 - [Albert Einstein](https://ourword.ai/en/i/einstein/): Albert Einstein (Germany · 1879–1955) — Imagination. The physicist, and the father of relativity — but the legacy that travels furthest is not a formula, it is a way of working.
 - [Albert O. Hirschman](https://ourword.ai/en/i/hirschman/): Albert O. Hirschman (United States · 1915-2012) — Voice. A German-born American economist. He left Berlin in 1933, fought in Spain in 1936, spent 1940 in Marseille forging papers and finding mountain…
@@ -700,6 +702,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [John C. Bogle](https://ourword.ai/en/i/bogle/): John C. Bogle (United States · 1929–2019) — Cost. Founder of Vanguard, who in 1976 launched the first index fund for ordinary investors and so created the index-investing industry. His case comes…
 - [John Cacioppo](https://ourword.ai/en/i/cacioppo/): John Cacioppo (1951–2018 · University of Chicago) — Loneliness is a signal. A founder of social neuroscience who spent a career on one question: what loneliness actually is in the body and the brain.
 - [John Gottman](https://ourword.ai/en/i/gottman/): John Gottman (1994 · University of Washington) — Four fatal signals. A psychologist who recorded thousands of couples in a laboratory, coding expression, tone and heart rate frame by frame, then…
+- [John Locke](https://ourword.ai/en/i/locke/): John Locke (England · 1632–1704) — Confiding. English philosopher who trained in medicine and served as physician to the Earl of Shaftesbury.
 - [John Maynard Keynes](https://ourword.ai/en/i/keynes/): John Maynard Keynes (Britain · 1883–1946) — Not knowing. British economist, born in Cambridge in 1883, whose General Theory of 1936 founded macroeconomics.
 - [John Ratey](https://ourword.ai/en/i/john-ratey/): John Ratey (2008 · Harvard Medical School) — Move, then think. A professor of psychiatry at Harvard Medical School who redefined what exercise is for. The primary return, he argues, is not the body…
 - [Joseph Schumpeter](https://ourword.ai/en/i/schumpeter/): Joseph Schumpeter (Austria and the United States · 1883–1950) — Creative destruction. Austrian economist, born in Moravia in 1883. He studied law and economics in Vienna and was a professor at…

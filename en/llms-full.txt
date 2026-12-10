@@ -1,7 +1,7 @@
-# OurWord — 235 people and books on how the world actually works, across 2,600 years
+# OurWord — 236 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 235 entrys.
+# Full corpus, plain text. 236 entrys.
 
 ========================================================================
 ## Albert Einstein
@@ -1380,7 +1380,7 @@ Perfect care does not raise someone who can face disappointment. The blanket a c
 Attachment Theory — Both are about having someone near in early life. Bowlby asks whether that person is reliable, so the child dares to go far; Winnicott asks whether, when she is there, she can leave him room to be alone for a while. Carl Rogers — Rogers teaches you to step toward the other person and say back what he feels, so he feels understood. Winnicott adds a line: sometimes the right thing is not to ask, but to let him know someone is outside the door and willing to wait until he comes out himself. Simone de Beauvoir — Both study a compliant self. Winnicott looks for its origin in the earliest relationships; Beauvoir looks for it in how society teaches a girl, again and again, to please.
 
 ### Further
-Attachment Theory Carl Rogers Virginia Satir Alfred Adler Simone de Beauvoir
+Attachment Theory Carl Rogers Virginia Satir Alfred Adler Simone de Beauvoir John Locke
 
 ========================================================================
 ## Du Fu
@@ -2099,7 +2099,7 @@ This week write down one rule at home that binds you but not the person who made
 A rule its maker breaks is only pressure. He meant well, and what I learned was shame. Everything I wrote was a farewell to you.
 
 ### Q: What should I read alongside?
-Alfred Adler — Contemporaries, both born in Austria-Hungary, both wrote about how parents shape a child. Adler said the past does not decide you, the purpose you give it does, and that a parent's task should be separated from your own. Kafka set down thirty years of incidents for his father, admitted they had shaped him, and still refused to make them a charge. One tells you to cut the cord; the other lays the whole account on the table first.
+Alfred Adler — Contemporaries, both born in Austria-Hungary, both wrote about how parents shape a child. Adler said the past does not decide you, the purpose you give it does, and that a parent's task should be separated from your own. Kafka set down thirty years of incidents for his father, admitted they had shaped him, and still refused to make them a charge. One tells you to cut the cord; the other lays the whole account on the table first. John Locke — Locke urged fathers to drop the stiff manner as their sons grew and to talk over the family's affairs with them. At thirty-six Kafka wrote his father a long letter about a father who never dropped it, and a son who found it harder and harder to speak in front of him. One is advice to fathers; the other reads like a reply from a house where the advice was never taken.
 
 ### Further
 Leo Tolstoy Murray Bowen Alfred Adler
@@ -3425,6 +3425,40 @@ Esther Perel — Two different illnesses: he treats the wound, she treats the em
 Esther Perel Harvard Study of Adult Development C.S. Lewis Attachment Theory Murray Bowen Crucial Conversations Robert Axelrod Aristotle
 
 ========================================================================
+## John Locke
+URL: https://ourword.ai/en/i/locke/
+Tags: Family and relationships, Early modern, Confiding
+
+John Locke (England · 1632–1704) — Confiding. English philosopher who trained in medicine and served as physician to the Earl of Shaftesbury.
+
+### Q: What did this one leave behind?
+English philosopher who trained in medicine and served as physician to the Earl of Shaftesbury. His Two Treatises of Government and An Essay Concerning Human Understanding (1689–90) made him a founder of liberal political thought and of British empiricism. Some Thoughts Concerning Education (1693), first written as letters to a friend about raising a son, has been in print ever since.
+
+### Q: What actually happened?
+Locke never married and had no children. In 1683 he followed the fallen Shaftesbury into exile in Holland, and for a time had to live in hiding. Over those years he wrote letter after letter to his friend Edward Clarke about how to bring up Clarke's son. When the letters were published in 1693, he told Clarke in the dedication that they were written for his sake, and read more like the private conversation of two friends than a discourse meant for the public.
+
+### The parts · Reason with children
+Reasoning with children, Locke wrote, is the true way of dealing with them. They understand it as early as they understand language, and they like being treated as rational creatures sooner than adults imagine. That pride should be cherished, not trampled. e.g. 'No more games tonight, you have an exam at eight' works better than 'because I said so'.
+
+### The parts · Credit and shame beat the rod
+Of everything that moves the mind, he held, esteem and disgrace are the strongest. Once a child loves credit and dreads shame, you have planted a principle that keeps working on its own, without an adult standing over him. e.g. Mentioning something he did well in front of someone he admires will stay with him longer than a new toy.
+
+### The parts · Harsh punishment does little good
+Severe punishment, Locke thought, does little good and much harm, and the children beaten most seldom turn out best. He did not rule it out: for obstinate defiance he still allowed blows, but only as a last resort and never for small faults. e.g. A beating may stop it today. It also teaches him to hide it better next time.
+
+### Q: How do I use it today?
+This week, when you talk with your child, count two things: how many questions you ask, and how many things you tell about yourself. If it is all questions, start tomorrow with something that happened to you today, and do not follow it with a question.
+
+### Lines to keep
+It is never too early to reason with a child. A love of credit outlasts the fear of a beating. What holds him for a day may not hold him for life.
+
+### Q: What should I read alongside?
+Franz Kafka — Locke urged fathers to drop the stiff manner as their sons grew and to talk over the family's affairs with them. At thirty-six Kafka wrote his father a long letter about a father who never dropped it, and a son who found it harder and harder to speak in front of him. One is advice to fathers; the other reads like a reply from a house where the advice was never taken.
+
+### Further
+Maria Montessori Donald Winnicott Thomas Gordon
+
+========================================================================
 ## John Maynard Keynes
 URL: https://ourword.ai/en/i/keynes/
 Tags: How the world works, The industrial age, Not knowing
@@ -4545,7 +4579,7 @@ A child's work isn't taught in. It happens in a prepared room. Help me to do it 
 Rat Park — The same instruction in two fields: change the cage before you correct the creature in it. Lev Vygotsky — Both put the adult in the background, and disagree about when to step in: she waits, he leans in one notch. Thomas Gordon — Both ask the adult to hold back. She changes the room; he changes the sentence.
 
 ### Further
-Thomas Gordon Lev Vygotsky Rat Park
+Thomas Gordon Lev Vygotsky Rat Park John Locke
 
 ========================================================================
 ## Marie Curie
@@ -7370,7 +7404,7 @@ Say what this does to me, not what kind of person you are. Work out whose proble
 Maria Montessori — Both ask the adult to hold back. She changes the room; he changes the sentence. Han Feizi — Two theories of getting compliance: rules and consequences, or naming the effect on you. Both work, on different things. Alfred Adler — Two ways of asking whose problem this is: Gordon's answer picks the method, Adler's decides whether it is yours to touch at all. Carl Rogers — Teacher and student: Rogers set the condition, Gordon turned it into three sentences an ordinary parent could say.
 
 ### Further
-Maria Montessori Arlie Hochschild Carl Rogers Crucial Conversations
+Maria Montessori Arlie Hochschild Carl Rogers Crucial Conversations John Locke
 
 ========================================================================
 ## Thomas Schelling
@@ -17828,6 +17862,72 @@ Where it goes wrong: running it as blind momentum chasing, or knowing the rule a
 Instead of hoping he must fear; instead of fearing he must hope.
 He must fear that his loss may develop into a much bigger loss.
 There is nothing new in Wall Street. Speculation is as old as the hills.
+
+========================================================================
+## John Locke · You Go First
+URL: https://ourword.ai/en/i/locke/open-your-mind-first/
+Source: John Locke, Some Thoughts Concerning Education (1693), sections 95-97
+Tags: Deep read, John Locke, A child stops confiding where the parent never started
+
+Your son tells you nothing. Locke asks a plainer question first: what have you ever told him?
+
+### Q: What actually happened?
+Writing to his friend Edward Clarke about Clarke's son, Locke turned to the years when a boy grows up. Many fathers, he said, love their sons and give them a generous allowance, yet hide their estates and concerns from them as if guarding a secret of state from a spy. They keep up a stiff, distant manner for life, and the son loses the one refuge he most needed. Locke's remedy ran the other way. If you want him to open his heart to you, you must begin to do so with him first.
+
+### The parts · Tell him your affairs
+Nothing binds a father and son so well, Locke wrote, as openly sharing your concerns and plans. Other kindnesses without it still leave the son in some doubt. When he sees you open your mind, he starts to care about the family's affairs as his own.
+e.g. Pick one real thing, whether to move house or a problem at work, explain it over dinner and ask what he thinks.
+
+### The parts · Ask his advice where he knows something
+As the boy grows, talk with him familiarly and consult him on things he understands. "The sooner you treat him as a man, the sooner he will begin to be one." If his advice is right, follow it as his, and give him the credit.
+e.g. Let the teenager who knows computers choose the spec for your new laptop, buy exactly that one, and tell people he picked it.
+
+### The parts · Advise, do not command
+When he does come to you, unless the matter could end in some fatal, irreparable harm, Locke says to "advise only as a friend of more experience", with nothing of command in it. Mix in authority and he stops asking. Nor expect twenty to think like fifty.
+e.g. He wants to take a year off for a project. Ask about his plan, name the risks you have seen, then say: your call.
+
+### Q: How do I use it today?
+Where you are: your child tells you less and less, and every question gets 'fine' and a closed door.
+Ask first: in the past year, how many things about my own life have I told him, rather than asked about his?
+Where it goes wrong: reading this as 'tell the child everything' and pouring adult worries and marriage trouble onto him. Locke means sharing what he can understand and consulting him on what he knows. Nor is it letting go: where the harm would be fatal and irreparable, you still step in.
+
+### Lines to keep
+If you want his confidences, offer yours first.
+Answer his question with an order and he stops asking.
+A house that guards its secrets from the child gets guarded against.
+
+========================================================================
+## John Locke · Travellers in a Strange Country
+URL: https://ourword.ai/en/i/locke/travellers-in-a-strange-country/
+Source: John Locke, Some Thoughts Concerning Education (1693), sections 118-120
+Tags: Deep read, John Locke, He stopped asking because the asking got him nowhere
+
+As a small child he asked about everything. Now he asks nothing. Locke wants to know what happened to the questions.
+
+### Q: What actually happened?
+Locke asks the reader to imagine being set down in Japan with all our knowledge and good sense. We would ask a thousand questions that a haughty local might find idle and impertinent, and we would be glad to meet anyone willing to answer them properly. That, he says, is a child's position every day. "They are travellers newly arrived in a strange country, of which they know nothing". Questions that look trivial to us are urgent to them.
+
+### The parts · Answer what he is really asking
+Do not check his questions or let them be laughed at. Answer at the level of his age, without burying him in notions above it. "Mark what it is his mind aims at in the question, and not what words he expresses it in".
+e.g. A child asks why people die. What she may want to know is whether you will. Answer that first.
+
+### The parts · Brush him off and he learns to brush you off
+Children, Locke warns, "easily perceive when they are slighted or deceived", and quickly pick up the same tricks of neglect, pretence and falsehood. Never play false with anyone, he says, and least of all with children.
+e.g. You wave him away with 'you'll understand when you're older'. A few years later his answer to you is 'nothing'.
+
+### The parts · When the questions stop, the boredom starts
+He thought one great reason children trifle their time away on silly games is that their curiosity was baulked and their questions neglected. Answered properly, they would have found more pleasure in learning, where there is always something new.
+e.g. He comes home and disappears into his phone. Think back a few years to how you handled the questions he used to bring.
+
+### Q: How do I use it today?
+Where you are: the child who once asked about everything now asks nothing, and shrugs when you ask him.
+Ask first: the last time he asked me something, did I answer it properly, or did I wave him away?
+Where it goes wrong: thinking every question needs a complete, correct answer. Locke wants the question taken seriously and answered at his level, not a flood of explanation. If you do not know, do not invent something to get rid of him; he was clear that children should never be given deceiving answers.
+
+### Lines to keep
+What bores you to answer is new to him.
+A child who gets brushed off learns to brush off.
+The questions did not stop because he grew up.
 
 ========================================================================
 ## Lu Buwei · A rare commodity

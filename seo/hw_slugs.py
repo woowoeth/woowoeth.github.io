@@ -40,6 +40,7 @@ SLUGS = {
     "吴起": "wu-qi",
     "罗素": "russell",
     "汉文帝": "han-wendi",
+    "约翰·洛克": "locke",
     "熊彼特": "schumpeter",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",

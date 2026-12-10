@@ -53,6 +53,7 @@ NAMES = {
     "cao-can": ("Cao Can", "Power and organisation"),
     "wu-qi": ("Wu Qi", "Power and organisation"),
     "russell": ("Bertrand Russell", "How the world works"),
+    "locke": ("John Locke", "Family and relationships"),
     "han-wendi": ("Emperor Wen of Han", "Power and organisation"),
     "schumpeter": ("Joseph Schumpeter", "How the world works"),
     "zhao-wuling-wang": ("King Wuling of Zhao", "Power and organisation"),

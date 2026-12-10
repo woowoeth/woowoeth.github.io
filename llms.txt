@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 235 people and books on how the world actually works, across 2,600 years
+> 236 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 235 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 236 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 235 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 236 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -28,12 +28,12 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 22
 - [创业与产品](https://ourword.ai/t/startups/) — 22
 - [世界如何运转](https://ourword.ai/t/world/) — 22
+- [家庭与关系](https://ourword.ai/t/family/) — 21
 - [谋略与竞争](https://ourword.ai/t/strategy/) — 21
-- [家庭与关系](https://ourword.ai/t/family/) — 20
 - [识人与相处](https://ourword.ai/t/people/) — 20
 - [身心与生活](https://ourword.ai/t/living/) — 19
 - [中古](https://ourword.ai/t/medieval/) — 19
-- [近世](https://ourword.ai/t/early-modern/) — 17
+- [近世](https://ourword.ai/t/early-modern/) — 18
 
 ## How it is built
 
@@ -322,6 +322,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [刘晏 · 先让那个位子有前程](https://ourword.ai/i/liu-yan/rank-outweighs-profit/): 刘晏 · 先让那个位子有前程——他不去挑清廉的人，他改的是位子。位子上的人换过一轮，事照样出。这一篇要回答的是：该换的到底是人，还是那个位子。
 - [利弗莫尔 · 坐功](https://ourword.ai/i/livermore/sitting-tight/): 利弗莫尔 · 坐功——对了就别动。一个以进出神速闻名的投机客，把功劳记在了不动上。这一篇要回答的是：坐着为什么比判断难。
 - [利弗莫尔 · 把希望和恐惧对调](https://ourword.ai/i/livermore/hope-and-fear-inverted/): 利弗莫尔 · 把希望和恐惧对调——本能用反了方向。他四起四落，破产过多次。这一篇要回答的是：他从自己的血里提炼出的那条对调法则。
+- [约翰·洛克 · 先开口的得是你](https://ourword.ai/i/locke/open-your-mind-first/): 约翰·洛克 · 先开口的得是你——孩子不说，常常是因为大人先不说。他什么都不跟你讲。这一篇要回答的是：话是从哪一头断的，又该从哪一头接上。
+- [约翰·洛克 · 初来乍到的旅人](https://ourword.ai/i/locke/travellers-in-a-strange-country/): 约翰·洛克 · 初来乍到的旅人——他不再问，多半是问过几次没人好好答。他小时候什么都问。这一篇要回答的是：那些问题后来去了哪儿。
 - [吕不韦 · 奇货可居](https://ourword.ai/i/lu-buwei/rare-goods/): 吕不韦 · 奇货可居——同一个人，值多少要看卖给谁。价钱看卖给谁。这一篇要回答的是：手上的东西眼前没人当回事，它到底值多少。
 - [吕不韦 · 君何功于秦](https://ourword.ai/i/lu-buwei/what-merit/): 吕不韦 · 君何功于秦——靠一个人起来的，那个人走了账要重算。靠山走了，账要重算。这一篇要回答的是：你是靠一个人起来的，那个人不在了，你还凭什么站着。
 - [吕氏春秋 · 别凭印象断人，换八个位置去看他](https://ourword.ai/i/lushi-chunqiu/eight-observations/): 吕氏春秋 · 别凭印象断人，换八个位置去看他——八观六验：看他要什么，更要看他不要什么。我总是看走眼，事后才发现破绽一直在。这一篇要回答的是：印象不是证据，得知道在哪几个位置上看。
@@ -610,7 +612,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (235 entrys)
+## Index (236 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -778,6 +780,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [约翰·博格](https://ourword.ai/i/bogle/): 约翰·博格（美国·1929-2019）——成本。美国先锋集团（Vanguard）创始人，1976 年推出面向普通人的第一只指数基金，开创了指数投资这个行业。他的主张只有两句：扣费之前，所有投资者合起来拿的就是市场的回报，扣费之后整体一定落后；既然挑不出赢家，就把整个市场买下来，把成本压到最低，然后别动。收他是因为「让钱生钱」那
 - [约翰·卡乔波](https://ourword.ai/i/cacioppo/): 约翰·卡乔波（1951-2018·芝加哥大学）——孤独是信号不是缺陷。社会神经科学的创立者之一，一辈子研究一件事：孤独在身体和大脑里到底是什么。他做的第一件事是把定义拧紧——孤独不是身边没人，是你想要的联结和实际有的之间那道差，所以热闹的房间里也可以很孤独。定义一改，孤独就从性格问题变成了信号，和饥饿、口渴、疼痛归进同一类：都在提醒你去补一样对生存
 - [约翰·戈特曼](https://ourword.ai/i/gottman/): 约翰·戈特曼（1994年·华盛顿大学）——四种致命信号。心理学家，在实验室里录下几千对夫妻的对话，逐帧标记表情、语气、心率，然后追踪他们几年后是否离婚。他的结论不靠理论：只看一段十五分钟的争吵，他判断这对夫妻会不会分开，准确率超过九成。真正预测破裂的不是吵得凶不凶，是吵的时候有没有出现四种特定的信号。（注意：那个「九成」是模型在自己拟
+- [约翰·洛克](https://ourword.ai/i/locke/): 约翰·洛克（英国·1632—1704）——开口。约翰·洛克，1632年生于英国，哲学家，学过医，做过沙夫茨伯里伯爵的医生。1689到1690年间他出版了《政府论》和《人类理解论》，前一本是现代自由主义政治思想的源头之一，后一本开了英国经验论的头。1693年的《教育漫话》原是他写给朋友谈带孩子的信，印了三百多年。收他是因为「孩子
 - [约翰·瑞迪](https://ourword.ai/i/john-ratey/): 约翰·瑞迪（2008年·哈佛医学院）——先动再想。哈佛医学院精神科教授。他把运动重新定义了一遍：运动的首要收益不是身材，是大脑。运动会促使大脑分泌一类支持神经元生长与连接的蛋白，他称之为「大脑的肥料」，直接影响学习效率、情绪调节和抗压能力。他的主张是，把运动当成健身房里的事，等于把最便宜的认知与情绪药物放着不用。
 - [纳撒尼尔·克莱特曼](https://ourword.ai/i/kleitman/): 纳撒尼尔·克莱特曼（美国·1895-1999）——睡眠。克莱特曼，美国生理学家，现代睡眠研究的开创者。他生在当时俄国的基希讷乌，1915 年到美国，1925 年进芝加哥大学生理系，在那里办起了世界上第一个睡眠实验室。1939 年出版《睡眠与清醒》，1953 年和学生阿瑟林斯基发表快速眼动睡眠的发现。活到一百零四岁。收他是因为「睡不好」
 - [纳瓦尔](https://ourword.ai/i/naval/): 纳瓦尔（当代·1974-）——杠杆。AngelList联合创始人，早期投资了Twitter、Uber、Notion等公司。2018年他在Twitter上发了一个推文串「如何在不出卖灵魂的情况下致富」，在全球传播超过数百万次。他不是财务顾问，是一个在数字时代找到了「个人主权」路径的思考者。

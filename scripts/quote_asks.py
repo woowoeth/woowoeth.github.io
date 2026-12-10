@@ -746,6 +746,12 @@ QUOTE_ASKS = {
     "han-wendi/the-horse-at-the-bridge":
         "他冲撞的是我，我想罚得比规矩重。",
 
+    # 约翰·洛克
+    "locke/open-your-mind-first":
+        "他的事我都要问，我的事从不跟他讲。",
+    "locke/travellers-in-a-strange-country":
+        "他小时候什么都问，现在不问我了。",
+
     # 罗素
     "russell/twice-as-many-pins":
         "活干得快了，我却不敢早走。",
