@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 236 people and books on how the world actually works, across 2,600 years
+> 237 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 236 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 237 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 236 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 237 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -24,13 +24,13 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [权力与组织](https://ourword.ai/t/power/) — 38
 - [心智与情绪](https://ourword.ai/t/mind/) — 26
 - [学习与成长](https://ourword.ai/t/learning/) — 24
+- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 23
 - [财富与风险](https://ourword.ai/t/wealth/) — 23
-- [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 22
 - [创业与产品](https://ourword.ai/t/startups/) — 22
 - [世界如何运转](https://ourword.ai/t/world/) — 22
 - [家庭与关系](https://ourword.ai/t/family/) — 21
+- [识人与相处](https://ourword.ai/t/people/) — 21
 - [谋略与竞争](https://ourword.ai/t/strategy/) — 21
-- [识人与相处](https://ourword.ai/t/people/) — 20
 - [身心与生活](https://ourword.ai/t/living/) — 19
 - [中古](https://ourword.ai/t/medieval/) — 19
 - [近世](https://ourword.ai/t/early-modern/) — 18
@@ -549,6 +549,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [项羽 · 衣绣夜行](https://ourword.ai/i/xiang-yu/brocade-at-night/): 项羽 · 衣绣夜行——为了被看见而做决定。有人劝他定都关中，他要回彭城。这一篇要回答的是：他给的理由暴露了什么。
 - [萧何 · 先收图籍](https://ourword.ai/i/xiao-he/take-the-records/): 萧何 · 先收图籍——人人抢金帛的时候，先把账本拿走。机会来了，所有人都在抢眼前最值钱的东西。这一篇要回答的是：萧何为什么去拿了一堆没人要的文书，后来它们换来了什么。
 - [萧何 · 功人功狗](https://ourword.ai/i/xiao-he/hunter-and-hounds/): 萧何 · 功人功狗——论功要先问：没有他，这仗打得成吗。你干的是后方的活，前线嫌你没出过力。这一篇要回答的是：刘邦怎么把一个没打过仗的人排在所有将军前面。
+- [谢安 · 壁后置人](https://ourword.ai/i/xie-an/the-men-behind-the-wall/): 谢安 · 壁后置人——对方在暗处布的局，当面说破就散了一半。墙后埋着兵。这一篇要回答的是：谢安去赴一场冲着他来的杀局，没有硬顶也没有躲，只说了一句话，局为什么就散了。
+- [谢安 · 屐齿之折](https://ourword.ai/i/xie-an/the-broken-clog/): 谢安 · 屐齿之折——人前的稳是一件差事，得有个地方放下。他不是不紧张。这一篇要回答的是：大战前后，谢安在人前一直稳着，这份稳是怎么撑起来的，又放在了哪里。
 - [徐光启 · 先学底下那本](https://ourword.ai/i/xu-guangqi/start-from-the-root/): 徐光启 · 先学底下那本——新东西换得快，先找它底下不换的那一层。他挑了最枯燥的那本。这一篇要回答的是：新东西太多，该从哪儿学起。
 - [徐光启 · 把针给你](https://ourword.ai/i/xu-guangqi/golden-needle/): 徐光启 · 把针给你——要的不是绣好的那只鸳鸯，是绣它的那根针。他要的是针，不是鸳鸯。这一篇要回答的是：答案来得太容易时，该抓住什么。
 - [徐霞客 · 湘江遇盗](https://ourword.ai/i/xu-xiake/robbed-on-the-xiang/): 徐霞客 · 湘江遇盗——半路出了大事，先算回去之后还出不出得来。走到半路，钱物一夜全没了，人人都劝你先回去。这一篇要回答的是：徐霞客遇盗之后，为什么没有回家。
@@ -612,7 +614,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (236 entrys)
+## Index (237 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -816,6 +818,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [诸葛亮](https://ourword.ai/i/zhuge-liang/): 诸葛亮（三国·181-234）——隆中对。「运筹帷幄」的代名词，「鞠躬尽瘁」的化身。他未出茅庐时就规划了三分天下的格局，辅佐刘备建立蜀汉，治蜀二十年法治清明，六出祁山以攻代守。
 - [诺伯特·维纳](https://ourword.ai/i/wiener/): 诺伯特·维纳（1894-1964年·美国）——技术还没落地就去提醒人。控制论的提出者，1948 年《控制论》出版，1950 年《人有人的用处》。他的位置在这个库里比较特殊：他既是把机器控制这套东西推出来的人，也是最早公开说它会大规模顶替流水线工人的人。1949 年他写信给美国汽车工人联合会的领袖鲁瑟，说自己不愿意这件事在毫无准备的情况下发生，希望工
 - [诺斯古德·帕金森](https://ourword.ai/i/parkinson/): 诺斯古德·帕金森（英国·1909-1993）——膨胀。英国历史学家，1909年生，专业是英国海军史，1950年起在新加坡的马来亚大学当历史教授。1955年11月19日，《经济学人》登出一篇不署名的短文，第一句就是后来人人都会引的那条定律——工作会一直胀大，把你给它的时间全部占掉，那是他写的。两年后他把这篇短文连同一批同样刻薄的观察结
+- [谢安](https://ourword.ai/i/xie-an/): 谢安（东晋·320—385）——雅量。谢安，字安石，东晋名相。年轻时名气已经很大，朝廷几次征召都推掉，在会稽东山住了很多年，四十多岁才出来做官。后来桓温想篡位，他和王坦之一起顶住；前秦苻坚号称百万南下，他坐镇京城，指派谢石、谢玄等人在淝水以少胜多。收他是因为「遇上不讲理」和「长期紧绷」里挂的人，教的多是怎么讲理、怎么
 - [贝索斯](https://ourword.ai/i/bezos/): 贝索斯（美·1964年-）——飞轮效应·Day 1。杰夫·贝索斯，亚马逊创始人。1994年放弃华尔街对冲基金高薪，在车库创办网上书店，把它做成横跨电商、云计算（AWS）、物流、硬件的两万亿美元帝国。他是长期主义最极端的实践者：亚马逊连续二十年微利甚至亏损，把所有现金流砸进飞轮，被华尔街嘲讽二十年，然后赢了二十年。他的方法论——飞轮
 - [费曼](https://ourword.ai/i/feynman/): 费曼（1918-1988年·美国）——不骗自己。诺贝尔物理奖得主，参与过曼哈顿计划，调查过挑战者号事故。他留给非物理学家的东西比留给物理学家的更多——一套关于「怎么知道自己是不是真懂」的判据。他的标准苛刻到近乎冒犯：如果你不能把一个概念讲到大一新生听懂，说明你自己没懂。他也把这条用在整个科学界身上：科学的第一原则是不要骗自己，
 - [资治通鉴](https://ourword.ai/i/zizhi-tongjian/): 资治通鉴（北宋·1065-1084）——鉴。司马光用19年主持编写，294卷，记录前403年到959年共1362年历史。书名由宋神宗题：「鉴于往事，有资于治道」。它是给统治者看的历史教科书，核心问题只有一个：政权为什么兴，政权为什么亡。186篇「臣光曰」是司马光的判断，精华在这里。与史记的「写人」不同，资治通鉴写的是「权力

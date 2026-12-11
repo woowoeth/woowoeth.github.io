@@ -1051,7 +1051,7 @@ SCENES = [
     ("我要不要照他的路数回敬？",
      [("gandhi", "means-are-seeds"), ("su-shi", "no-bad-people")]),
     ("对方来势很硬，我硬碰吗？",
-     [("gandhi", "salt-march"), ("machiavelli", "feared-not-hated")]),
+     [("gandhi", "salt-march"), ("machiavelli", "feared-not-hated"), ("xie-an", "the-men-behind-the-wall")]),
     ("对方根本不跟我讲道理。",
      [("gandhi", "salt-march"), ("crowd", "descent-in-crowds")]),
     ("他给的条件我不信，拒了又是我理亏。",
@@ -1060,6 +1060,8 @@ SCENES = [
      [("thucydides", "the-strong-do-what-they-can")]),
     ("被逼着答应的事，我还要认吗？",
      [("qi-huangong", "forced-promise")]),
+    ("他暗地里布好了局，我要不要点破？",
+     [("xie-an", "the-men-behind-the-wall")]),
 ]),
 ("功劳被抢", "跟人打交道", [
     ("事是我做的，功是别人的。",
@@ -1470,6 +1472,8 @@ SCENES = [
      [("liji", "one-tension-one-release")]),
     ("我一干活就急，像有人在后面追。",
      [("william-james", "unclamp")]),
+    ("人前我一直撑着，没人知道我多紧。",
+     [("xie-an", "the-broken-clog")]),
 ]),
 ("想戒又戒不掉", "身体与精力", [
     ("「等这阵过了」我说了几次了。",

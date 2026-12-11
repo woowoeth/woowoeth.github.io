@@ -746,6 +746,12 @@ QUOTE_ASKS = {
     "han-wendi/the-horse-at-the-bridge":
         "他冲撞的是我，我想罚得比规矩重。",
 
+    # 谢安
+    "xie-an/the-men-behind-the-wall":
+        "他暗地里布好了局，我要不要点破？",
+    "xie-an/the-broken-clog":
+        "人前我一直撑着，没人知道我多紧。",
+
     # 约翰·洛克
     "locke/open-your-mind-first":
         "他的事我都要问，我的事从不跟他讲。",

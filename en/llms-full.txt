@@ -1,7 +1,7 @@
-# OurWord — 236 people and books on how the world actually works, across 2,600 years
+# OurWord — 237 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 236 entrys.
+# Full corpus, plain text. 237 entrys.
 
 ========================================================================
 ## Albert Einstein
@@ -2586,7 +2586,7 @@ His merit covered the empire and his ruler did not suspect him. I deal with peop
 Han Xin — The same impossible position: Han Xin kept proving he was a threat and his clan was destroyed, Guo Ziyi kept proving he was harmless and died in bed. Zhang Liang — Two ways to survive success: Zhang Liang left the table, Guo Ziyi stayed at it with his cards face up, which is much the harder trick. Feng Dao — Two first-rate survivors of disorder, but Guo Ziyi stayed loyal inside one dynasty while Feng Dao crossed four. Where the boundary of loyalty sits, they answer differently. The Duke of Zhou — Both were suspected by their courts. Guo Ziyi made himself smaller: he opened his gates and let anyone walk in, showing he was harmless. The duke would not hide. He told those carrying the work with him, and let the finished work answer. One showed he was no threat, the other showed the work could not do without him.
 
 ### Further
-Han Xin Zhang Liang Zeng Guofan Sima Yi Wang Jian Feng Dao Li Bi Lin Xiangru Feng Yi The Duke of Zhou
+Han Xin Zhang Liang Zeng Guofan Sima Yi Wang Jian Feng Dao Li Bi Lin Xiangru Feng Yi The Duke of Zhou Xie An
 
 ========================================================================
 ## Han Feizi
@@ -4209,10 +4209,10 @@ If you are facing someone stronger who will not play fair, don't start by arguin
 Better to agree and leave the wrong with Qin. Within five paces, I can spatter Your Majesty with my blood. When two tigers fight, one of them does not survive. The state's emergency first, my private quarrel second.
 
 ### Q: What should I read alongside?
-Gandhi — Both face a stronger party that will not reason and neither relies on force: Gandhi puts the other side's violence in front of everyone until it loses its legitimacy, while Lin moves earlier, choosing before anyone acts the path on which a broken promise can only be theirs, and keeping something he can take back. Zhang Liang — Both step back when they could press their claim: Zhang Liang turned down thirty thousand households for one small county, yielding to his ruler to disarm suspicion, while Lin yielded to a colleague to keep standing the one line of defence the two of them held together. Zichan — Both held out for a small state against a great one. Lin Xiangru did it with nerve in a single confrontation in front of the king of Qin; Zichan did it with an old rule and a day-long argument. One is a moment, the other is an afternoon.
+Gandhi — Both face a stronger party that will not reason and neither relies on force: Gandhi puts the other side's violence in front of everyone until it loses its legitimacy, while Lin moves earlier, choosing before anyone acts the path on which a broken promise can only be theirs, and keeping something he can take back. Zhang Liang — Both step back when they could press their claim: Zhang Liang turned down thirty thousand households for one small county, yielding to his ruler to disarm suspicion, while Lin yielded to a colleague to keep standing the one line of defence the two of them held together. Zichan — Both held out for a small state against a great one. Lin Xiangru did it with nerve in a single confrontation in front of the king of Qin; Zichan did it with an old rule and a day-long argument. One is a moment, the other is an afternoon. Xie An — Both sat through a meeting set up against them. At Mianchi, Lin Xiangru pushed: within five paces, he said, he could splash the King of Qin with his own blood, and the king did not dare move. At Xinting, Xie An smiled, named the men behind the wall and left Huan Wen a way down. One made the other side afraid to strike; the other made it embarrassing to.
 
 ### Further
-Guo Ziyi Zhang Liang Gandhi Su Shi Zichan
+Guo Ziyi Zhang Liang Gandhi Su Shi Zichan Xie An
 
 ========================================================================
 ## Liu Bang
@@ -8083,6 +8083,40 @@ Han Xin — Both were among the Han founders. Han Xin's merit lay on the battlef
 Liu Bang Zhang Liang Han Xin Feng Yi Wei Zheng Liu Xiu Cao Can
 
 ========================================================================
+## Xie An
+URL: https://ourword.ai/en/i/xie-an/
+Tags: Reading people, Qin, Han and the Six Dynasties, Composure
+
+Xie An (Eastern Jin · 320–385) — Composure. Xie An was a chief minister of the Eastern Jin. For years he refused office and lived in the Eastern Hills at Kuaiji, coming out only in his forties.
+
+### Q: What did this one leave behind?
+Xie An was a chief minister of the Eastern Jin. For years he refused office and lived in the Eastern Hills at Kuaiji, coming out only in his forties. With Wang Tanzhi he blocked the warlord Huan Wen's attempt on the throne, and when Fu Jian of Former Qin came south with an army said to be a million strong, he held the capital and directed the generals who won at the Fei River in 383.
+
+### Q: What actually happened?
+Xie An turned down summons to office for years and lived quietly in the Eastern Hills. Only after his brother Xie Wan was dismissed did he think of serving, and by then he was over forty. When he set out from Xinting to join Huan Wen's staff, the court came to see him off. The censor Gao Song teased him: people used to say, if Anshi won't come out, what will become of the people? Now what will the people make of you? Xie An looked deeply ashamed.
+
+### The parts · He came out when no one else was left
+The history records only the order of events. While his brother held office, Xie An stayed in the hills. When his brother was dismissed and the family had no one at court, he began to think of serving. The question that year was not whether he wanted to, but whether he was needed. e.g. You turned down the management role for years because someone else carried it. When that person leaves, the question changes.
+
+### The parts · A reputation is a debt
+Gao Song's joke stung, and Xie An did not answer back. He was ashamed. A name others built for you while you stayed out is a loan. Once you come out, you repay it in work. Owning the debt helps more than arguing. e.g. Everyone said you were the one who should lead the project. Now you lead it, and the praise has turned into a list of expectations.
+
+### The parts · Watch who someone enjoys life with
+Before he came out, Emperor Jianwen, then chief minister, judged that a man who shares his pleasures with others cannot avoid sharing their troubles, so a summons would bring him. How someone enjoys company tells you whether they turn up when it is hard. e.g. The colleague who organises every team outing is often the first to stay late on the night a launch goes wrong.
+
+### Q: How do I use it today?
+Take something you have put off for years: a promotion, a successor's role, going out on your own. Write down who steps in if not you, and whether they can carry it. Then decide whether you can keep saying no.
+
+### Lines to keep
+A name built while you stayed out is repaid in work. Whoever shares the pleasure cannot dodge the trouble. Whether to come out depends on whether you are needed now.
+
+### Q: What should I read alongside?
+Lin Xiangru — Both sat through a meeting set up against them. At Mianchi, Lin Xiangru pushed: within five paces, he said, he could splash the King of Qin with his own blood, and the king did not dare move. At Xinting, Xie An smiled, named the men behind the wall and left Huan Wen a way down. One made the other side afraid to strike; the other made it embarrassing to.
+
+### Further
+Lin Xiangru Guo Ziyi Zhuge Liang
+
+========================================================================
 ## Xu Guangqi
 URL: https://ourword.ai/en/i/xu-guangqi/
 Tags: Learning and growth, Early modern, Start from the bottom
@@ -8512,7 +8546,7 @@ I shall bend to the task until my strength is spent, and only then stop. Without
 Sima Yi — Talent against longevity: Zhuge Liang burned out at fifty-four, Sima Yi waited until seventy-three and collected everything. Fan Li — Two answers to having succeeded: Fan Li walked away at the summit, Zhuge Liang never put it down at all. Guan Zhong — Two first ministers serving an ambitious lord. Guan Zhong's man became hegemon; Zhuge Liang's cause never arrived. Zhang Juzheng — Two tragedies of being irreplaceable: after Zhuge Liang there was nobody to take over, after Zhang Juzheng the whole programme collapsed at once. Guo Jia — The two great advisers of the age divide on risk: Guo Jia looks for the move nobody expects and takes the narrow window, Zhuge Liang builds the position that cannot be knocked over. Liu Xiu — Both acted against someone close: Zhuge Liang executed Ma Su, whom he valued, to keep military law; Liu Xiu, in the same survey, struck hard at governors without merit and left the veteran Liu Long a way out. One is about no favourites; the other about how closeness makes holes in a rule.
 
 ### Further
-Cao Cao Sun Tzu Zeng Guofan Fan Li Sima Yi Li Shimin The Comprehensive Mirror Liu Xiu Liu Bei Sun Quan
+Cao Cao Sun Tzu Zeng Guofan Fan Li Sima Yi Li Shimin The Comprehensive Mirror Liu Xiu Liu Bei Sun Quan Xie An
 
 ========================================================================
 ## Zichan
@@ -25395,6 +25429,72 @@ Where it goes wrong: treating the rear as a reason to expect credit for free. An
 The hound chases the hare; the hunter shows where it is.
 You can only catch game, so you are the hounds.
 He brought dozens of his clan; that merit is not to be forgotten.
+
+========================================================================
+## Xie An · The Men Behind the Wall
+URL: https://ourword.ai/en/i/xie-an/the-men-behind-the-wall/
+Source: Book of Jin, Biography of Xie An
+Tags: Deep read, Xie An, A trap laid in the dark loses half its force once you name it
+
+Soldiers were hidden behind the wall. Xie An walked into a meeting meant to kill him, and neither fought nor fled. Why did one sentence end it?
+
+### Q: What actually happened?
+After Emperor Jianwen died, the warlord Huan Wen marched on the capital, camped at Xinting with his troops on display, and meant to replace the dynasty. He summoned Xie An and Wang Tanzhi, planning to have them killed where they sat. Wang was terrified. Xie An's face did not change. At the meeting Wang sweated through his robes and held his court tablet upside down. Xie An took his seat calmly and said: a lord who follows the Way keeps his guards on the borders, so why does your lordship need men behind the wall? Huan Wen laughed. They talked for most of the day.
+
+### The parts · Turn up
+Asked what to do, Xie An said only that the dynasty's survival rested on this one visit. He did not plead illness. Stay away once and the other side lays a bigger trap next time. Only when you are in the room is there anything left to discuss.
+e.g. A meeting is plainly set up against you. Skip it, and they settle the matter in a meeting without you.
+
+### The parts · Put the hidden thing on the table
+Hidden soldiers only work while you pretend not to know. Once Xie An named them, Huan Wen had two choices: strike in front of everyone, or laugh and stand down. He laughed. Naming it is not a provocation. It turns his choice into a public one.
+e.g. Some people agreed in private to kill your proposal. Open with: I hear there is already a decision, so let's talk about the decision.
+
+### The parts · Leave him a way down
+Xie An wrapped the point in an old saying about where good lords keep their guards. In effect: a man like you has no need to guard against us. Huan Wen could laugh, say he had no choice, and step back without losing face.
+e.g. You surely have your reasons. But do we need this many people in the room for a conversation between the two of us?
+
+### Q: How do I use it today?
+Where you are: The other side has set a trap and is waiting for you to walk in. Reasoning fails, and pushing back looks dangerous.
+Ask first: Does his move only work as long as I act as if I haven't noticed? Can I say it out loud, politely, in front of others?
+Where it goes wrong: Naming it is not exposing him or forcing a confession. Xie An spoke politely and left Huan Wen a way down; corner someone and he has to strike. And not every trap is worth walking into. Xie An went because staying away meant losing the dynasty. If all you risk is some face, you can stay home.
+
+### Lines to keep
+The survival of the dynasty rests on this one visit.
+It is simply that I could not do otherwise.
+A hidden blade works only while you pretend not to see it.
+
+========================================================================
+## Xie An · The Broken Clog
+URL: https://ourword.ai/en/i/xie-an/the-broken-clog/
+Source: Book of Jin, Biography of Xie An
+Tags: Deep read, Xie An, Calm shown for others is a job, and it needs somewhere to be put down
+
+He was not unafraid. Before and after the battle, Xie An stayed calm in front of everyone. Where did that calm come from, and where did he set it down?
+
+### Q: What actually happened?
+Fu Jian of Former Qin brought an army said to be a million strong to the Huai and Fei rivers, and the capital panicked. When the dispatch announcing victory arrived, Xie An was playing weiqi with a guest. He read it, laid it on the couch, showed no joy and went on playing. Asked about it, he answered slowly: the boys have beaten the enemy. When the game was over he went inside, and stepping over the threshold he was so happy that he never noticed he had snapped a tooth off his clog.
+
+### The parts · Everyone reads your face
+Once at sea with friends, a storm came up. The others were afraid; Xie An went on chanting. The boatmen took his ease as a sign and kept sailing. When the wind grew worse he said quietly: where will this take us? Only then did they turn back.
+e.g. You always look relaxed, so the team assumes the project is fine. When the delay is real, say it out loud.
+
+### The parts · Fear spreads
+Before the battle his nephew Xie Xuan asked for orders and was told they had been given. Then they played weiqi for a villa. Xuan was the stronger player, but that day he was afraid and could not win. Xie An stayed out till night, then gave every general his post.
+e.g. The day layoff rumours spread, you run the morning meeting as usual, go through the schedule, and talk to people one by one in the afternoon.
+
+### The parts · Have a threshold
+The broken clog shows the calm was held, and holding costs something. He let it out only once he was past his own threshold. People who are tense for years often have no threshold at all. They are still holding it at home.
+e.g. The twenty minutes in the car after work, when nobody needs an answer and you need not smile at anyone.
+
+### Q: How do I use it today?
+Where you are: You hold steady in front of everyone, people judge how things stand by your face, and nobody knows how tight you are.
+Ask first: Is my calm keeping panic away from others, or keeping real bad news away too? Do I have a threshold past which I can stop holding?
+Where it goes wrong: It does not mean always pretending things are fine. At sea, when the wind truly rose, he spoke and the boat turned back. Calm keeps panic from deciding for you; it does not hide danger. The historian called it forced composure. Hold it if you must, but don't forget where your threshold is.
+
+### Lines to keep
+The boys have beaten the enemy.
+Like this, where will we end up?
+Calm that costs you nothing is not calm you are holding.
 
 ========================================================================
 ## Xu Guangqi · The Book at the Bottom
