@@ -200,8 +200,8 @@
   "h": "8107a0a0c398e63a"
  },
  "i/bismarck/": {
-  "d": "2026-08-31",
-  "h": "50af3fa8de763213"
+  "d": "2026-12-12",
+  "h": "babfef989f47ef65"
  },
  "i/bismarck/art-of-the-possible/": {
   "d": "2026-08-29",
@@ -1531,6 +1531,18 @@
   "d": "2026-09-24",
   "h": "f1e03d360f58ed61"
  },
+ "i/lincoln/": {
+  "d": "2026-12-12",
+  "h": "12828a326454c55f"
+ },
+ "i/lincoln/never-sent-or-signed/": {
+  "d": "2026-12-12",
+  "h": "55e20b280c795ebc"
+ },
+ "i/lincoln/what-the-horses-have-done/": {
+  "d": "2026-12-12",
+  "h": "61d95d3992e0d1ee"
+ },
  "i/liu-bang/": {
   "d": "2026-12-09",
   "h": "9d40be43eb2f9e92"
@@ -1560,8 +1572,8 @@
   "h": "f46c065f824ddba3"
  },
  "i/liu-xiu/": {
-  "d": "2026-11-09",
-  "h": "d615954ba67dfe78"
+  "d": "2026-12-12",
+  "h": "394cfc80892e0a83"
  },
  "i/liu-xiu/bare-heart/": {
   "d": "2026-10-15",
@@ -3128,8 +3140,8 @@
   "h": "f655b1b81745fd59"
  },
  "i/zhuge-liang/": {
-  "d": "2026-12-11",
-  "h": "9be1d12da29f7e62"
+  "d": "2026-12-12",
+  "h": "628c737a0ac5d86a"
  },
  "i/zhuge-liang/close-the-worthy/": {
   "d": "2026-08-29",

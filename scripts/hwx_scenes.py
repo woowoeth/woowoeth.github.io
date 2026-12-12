@@ -19,7 +19,7 @@ SCENES = [
     ("这件事为什么让我这么难受？",
      [("epictetus", "judgments-not-things"), ("epictetus", "dichotomy")]),
     ("火已经上来了，怎么压住？",
-     [("marcus-aurelius", "view-from-above"), ("su-shi", "no-wind-no-rain")]),
+     [("marcus-aurelius", "view-from-above"), ("su-shi", "no-wind-no-rain"), ("lincoln", "never-sent-or-signed")]),
     ("话说出口才发现说错了。",
      [("liu-bang", "changing-mid-sentence"), ("zhang-yiming", "ordinary-mind")]),
     ("我对自己说话，比对谁都狠。",
@@ -30,6 +30,8 @@ SCENES = [
      [("thucydides", "the-morrow-brought-repentance"), ("han-wendi", "the-horse-at-the-bridge")]),
     ("他冲撞的是我，我想罚得比规矩重。",
      [("han-wendi", "the-horse-at-the-bridge")]),
+    ("我写好了一封骂人的信，发不发？",
+     [("lincoln", "never-sent-or-signed")]),
 ]),
 ("做不完", "要做决定", [
     ("东西太多带不走，我先扔哪一样？",
@@ -447,7 +449,9 @@ SCENES = [
 ]),
 ("下不了手", "带人", [
     ("他功劳最大，可这个位子他坐不动了。",
-     [("liu-xiu", "retiring-the-generals")]),
+     [("liu-xiu", "retiring-the-generals"), ("lincoln", "what-the-horses-have-done")]),
+    ("他人缘好，又刚立了功，可就是不动。",
+     [("lincoln", "what-the-horses-have-done")]),
     ("我立的规矩，头一个撞上的是自己人。",
      [("liu-xiu", "the-unaskable-counties")]),
     ("该罚的是跟我最久的人。",

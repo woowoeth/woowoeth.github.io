@@ -1,7 +1,41 @@
-# OurWord — 237 people and books on how the world actually works, across 2,600 years
+# OurWord — 238 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 237 entrys.
+# Full corpus, plain text. 238 entrys.
+
+========================================================================
+## Abraham Lincoln
+URL: https://ourword.ai/en/i/lincoln/
+Tags: Power and organisation, The industrial age, Command
+
+Abraham Lincoln (United States · 1809–1865) — Command. Born in a log cabin in Kentucky in 1809, he taught himself enough law to practise it and became the sixteenth President of the United States in 1861.
+
+### Q: What did this one leave behind?
+Born in a log cabin in Kentucky in 1809, he taught himself enough law to practise it and became the sixteenth President of the United States in 1861. He led the Union through the Civil War, signed the Emancipation Proclamation in 1863 and was assassinated in 1865. In the first years of the war he went through one commander after another in the East, and his letters to them survive in the Collected Works.
+
+### Q: What actually happened?
+In January 1863 Lincoln gave Joseph Hooker command of the Army of the Potomac and wrote to him the same day. He listed what he liked: brave, skilful, confident, ambitious within reason. Then what he did not: Hooker had undermined his predecessor, and had been heard saying the army and the government needed a dictator. "Only those generals who gain successes, can set up dictators. What I now ask of you is military success, and I will risk the dictatorship."
+
+### The parts · Appoint him and tell him your doubts
+Appointment letters are usually all praise. Lincoln put the praise and the reservations in the same letter: there are some things, he wrote, "in regard to which, I am not quite satisfied with you." From the first day Hooker knew where he stood. e.g. In the conversation where you promote someone, name the one thing that worries you, instead of saving it for the day it goes wrong.
+
+### The parts · Agree on results, not opinions
+Lincoln did not put Hooker on trial for the remark about a dictator, nor argue with it. He pulled the conversation back to one thing: victories. Whether the talk was right could wait. What he would deliver was settled now. e.g. A new manager says in private that the company's processes are nonsense. Skip the debate and agree on what he delivers by next quarter.
+
+### The parts · What you did to your boss comes back
+He warned Hooker that the spirit of criticising the commander, which Hooker had helped to spread through the army, would now "turn upon you", and promised to help put it down. A culture does not check who started it. e.g. If you rose by picking at your predecessor behind his back, that is what your own team has learned from you.
+
+### Q: How do I use it today?
+Before you promote someone or hand them something large next week, write three lines: why I chose you; what I am not sure of; what I need you to deliver. Then say all three to their face.
+
+### Lines to keep
+Praise and doubt in one letter tell a person where he stands. Argue less about views; agree more about results. The mood you stir up will come back for you.
+
+### Q: What should I read alongside?
+Zhuge Liang — Both had a general who let the big chance slip. Zhuge Liang executed Ma Su and paid for military discipline with a life. Lincoln wrote Meade a furious letter, filed it unsent, and left him in command. Ma Su lost a battle by disobeying orders; Meade won one and did not finish it. One was a fault to punish, the other a victory to be angry about, and they called for different answers.
+
+### Further
+Zhuge Liang Otto von Bismarck Liu Xiu
 
 ========================================================================
 ## Albert Einstein
@@ -4320,7 +4354,7 @@ With the realm unsettled, two tigers must not fight in private. I part you today
 Liu Bang — Both were founders who had to deal with veterans. Under Liu Bang Han Xin was killed, Peng Yue was minced and Ying Bu was executed; under Liu Xiu Jia Fu and Deng Yu gave up their armies and got marquisates, Special Advancement and a seat in counsel. Liu Bang's page is about using people better than yourself; this one is about what to do with them afterwards. Zhuge Liang — Both acted against someone close: Zhuge Liang executed Ma Su, whom he valued, to keep military law; Liu Xiu, in the same survey, struck hard at governors without merit and left the veteran Liu Long a way out. One is about no favourites; the other about how closeness makes holes in a rule. Emperor Wu of Han — Both faced the Western Regions. Wu stopped only after decades of campaigns. Liu Xiu, with his own country just settled, was asked by the states there to send a protector-general and declined at the start. One pulled back after spreading out; the other worked out first whether he could carry it.
 
 ### Further
-Liu Bang Xiao He Feng Yi Zhuge Liang Wei Zheng
+Liu Bang Xiao He Feng Yi Zhuge Liang Wei Zheng Abraham Lincoln
 
 ========================================================================
 ## Liu Yan
@@ -5307,7 +5341,7 @@ Politics is the art of the possible, the attainable, the next best. We are a sat
 Napoleon — Napoleon rode momentum until his opponents collapsed; Bismarck fixed his winnings by halting. One won at fighting, the other at stopping. Lee Kuan Yew — Two realists: Lee held a small state as a node, Bismarck held a large one as a pivot.
 
 ### Further
-Zhang Juzheng Lee Kuan Yew Napoleon Thomas Schelling
+Zhang Juzheng Lee Kuan Yew Napoleon Thomas Schelling Abraham Lincoln
 
 ========================================================================
 ## Paul Graham
@@ -8543,10 +8577,10 @@ If you find that everything is passing through you, ask which of the two it is: 
 I shall bend to the task until my strength is spent, and only then stop. Without detachment no clarity of purpose; without stillness no reaching far. If we do not attack, the cause dies anyway. Better than sitting and waiting.
 
 ### Q: What should I read alongside?
-Sima Yi — Talent against longevity: Zhuge Liang burned out at fifty-four, Sima Yi waited until seventy-three and collected everything. Fan Li — Two answers to having succeeded: Fan Li walked away at the summit, Zhuge Liang never put it down at all. Guan Zhong — Two first ministers serving an ambitious lord. Guan Zhong's man became hegemon; Zhuge Liang's cause never arrived. Zhang Juzheng — Two tragedies of being irreplaceable: after Zhuge Liang there was nobody to take over, after Zhang Juzheng the whole programme collapsed at once. Guo Jia — The two great advisers of the age divide on risk: Guo Jia looks for the move nobody expects and takes the narrow window, Zhuge Liang builds the position that cannot be knocked over. Liu Xiu — Both acted against someone close: Zhuge Liang executed Ma Su, whom he valued, to keep military law; Liu Xiu, in the same survey, struck hard at governors without merit and left the veteran Liu Long a way out. One is about no favourites; the other about how closeness makes holes in a rule.
+Sima Yi — Talent against longevity: Zhuge Liang burned out at fifty-four, Sima Yi waited until seventy-three and collected everything. Fan Li — Two answers to having succeeded: Fan Li walked away at the summit, Zhuge Liang never put it down at all. Guan Zhong — Two first ministers serving an ambitious lord. Guan Zhong's man became hegemon; Zhuge Liang's cause never arrived. Zhang Juzheng — Two tragedies of being irreplaceable: after Zhuge Liang there was nobody to take over, after Zhang Juzheng the whole programme collapsed at once. Guo Jia — The two great advisers of the age divide on risk: Guo Jia looks for the move nobody expects and takes the narrow window, Zhuge Liang builds the position that cannot be knocked over. Liu Xiu — Both acted against someone close: Zhuge Liang executed Ma Su, whom he valued, to keep military law; Liu Xiu, in the same survey, struck hard at governors without merit and left the veteran Liu Long a way out. One is about no favourites; the other about how closeness makes holes in a rule. Abraham Lincoln — Both had a general who let the big chance slip. Zhuge Liang executed Ma Su and paid for military discipline with a life. Lincoln wrote Meade a furious letter, filed it unsent, and left him in command. Ma Su lost a battle by disobeying orders; Meade won one and did not finish it. One was a fault to punish, the other a victory to be angry about, and they called for different answers.
 
 ### Further
-Cao Cao Sun Tzu Zeng Guofan Fan Li Sima Yi Li Shimin The Comprehensive Mirror Liu Xiu Liu Bei Sun Quan Xie An
+Cao Cao Sun Tzu Zeng Guofan Fan Li Sima Yi Li Shimin The Comprehensive Mirror Liu Xiu Liu Bei Sun Quan Xie An Abraham Lincoln
 
 ========================================================================
 ## Zichan
@@ -17484,6 +17518,72 @@ Where it goes wrong: the other person wants your position, not an apology, and e
 When two tigers fight, one of them does not survive.
 The state's emergency first, my private quarrel second.
 Dull as I am, would I be afraid of General Lian?
+
+========================================================================
+## Abraham Lincoln · What the Horses Have Done
+URL: https://ourword.ai/en/i/lincoln/what-the-horses-have-done/
+Source: Lincoln to George B. McClellan, 13 October 1862, and telegram of October 1862; Collected Works, vol. 5
+Tags: Deep read, Abraham Lincoln, Before you remove someone, put the account in writing
+
+He has just won, his people love him, and he will not move. What do you do before you replace him?
+
+### Q: What actually happened?
+In September 1862 McClellan stopped Lee's invasion at Antietam, and his soldiers adored him. Then he sat for more than a month, waiting on a railroad. Lincoln wrote him a long letter that did the arithmetic: the enemy hauls supplies by wagon from twice as far; your route is the chord, his the arc. "I say “try”; if we never try, we shall never succeed." When McClellan later wired about sore-tongued horses, Lincoln answered in one line. On 5 November he replaced him.
+
+### The parts · Write the account down
+The long letter never says 'you are too slow'. It gives things McClellan could check: distances to the railroad, who had more wagons, the miles to each gap in the Blue Ridge. Hesitation often means all you have is a feeling. Written down, it becomes his chance and your test.
+e.g. Before replacing a long-serving colleague, put three specific incidents with dates on one page and let him answer them.
+
+### The parts · Say 'I hope' once
+Lincoln admits in the letter: "You know I desired, but did not order, you to cross the Potomac below". A wish can be stated once. Left as a wish, it reads as advice that may be ignored, and both of you pay for that.
+e.g. 'Could you get to this soon?' twice with no result. The third time it is 'by Friday at five'.
+
+### The parts · Sarcasm is not a decision
+From a letter of many paragraphs to a telegram of one sentence: the tone changed when the patience ran out. The jibe about the horses felt good and moved nobody. What settled it was the order eleven days later.
+e.g. If you have started needling him in the team chat, the decision you owe has already waited too long.
+
+### Q: How do I use it today?
+Where you are: he has a record and people like him, but he will not move, and you keep putting off the change while your remarks get sharper.
+Ask first: can I write what he is not doing as one page he could check for himself?
+Where it goes wrong: reading this as 'always write a long letter first'. Lincoln's letter was a last chance, not a way to postpone. Once the case is written and a deadline set, act when it passes. And do not let sarcasm stand in for action: the telegram vented his frustration and fixed nothing.
+
+### Lines to keep
+Hesitation is usually a feeling with no account behind it.
+The second time you hope, it should be an instruction.
+By the time you are mocking him, you are late.
+
+========================================================================
+## Abraham Lincoln · Never Sent, or Signed
+URL: https://ourword.ai/en/i/lincoln/never-sent-or-signed/
+Source: Lincoln to George G. Meade, 14 July 1863 (unsent), and to Ulysses S. Grant, 13 July 1863; Collected Works, vol. 6
+Tags: Deep read, Abraham Lincoln, Write the anger out in full and decide about sending tomorrow
+
+You have written the angry email. Lincoln wrote one too. What was it for, and should it go?
+
+### Q: What actually happened?
+In early July 1863 Meade beat Lee at Gettysburg. Lee fell back to the Potomac, found it flooded, and waited while Meade came up and did not attack. On 14 July Lee's army crossed and was gone. Lincoln sat down that day and wrote to Meade: "He was within your easy grasp". He finished the letter, put it in an envelope, and wrote on the outside: "To Gen. Meade, never sent, or signed."
+
+### The parts · Write it all out
+This was no one-line outburst. He set out the facts: twenty thousand veteran troops added to Meade's force; another general who took twelve days to cover fifty-five miles. Written out in full, anger shows which parts are facts and which are only heat.
+e.g. A team member botched the launch. Write the timeline and numbers in a private note first, then mark which lines you could say to his face.
+
+### The parts · Open with thanks
+The letter begins: "I am very—very—grateful to you for the magnificent success you gave the cause of the country at Gettysburg". Meade, hearing of the President's displeasure, had already asked to be relieved. Lincoln was angry about Lee's escape, not about the man.
+e.g. Before you tear into someone who has just delivered something big, name what they delivered. You may find you do not want them gone.
+
+### The parts · The letter he did send
+The day before, he wrote to Grant about Vicksburg, where he had doubted Grant's plan: "I now wish to make the personal acknowledgement that you were right and I was wrong." That one he mailed. Send the apology while it is warm; the reproach can wait.
+e.g. Thanks and apologies go out the day you write them. Criticism gets reread the next morning before you decide whether, and to whom.
+
+### Q: How do I use it today?
+Where you are: someone let a sure thing slip, you cannot sleep, and the email is written with your finger over send.
+Ask first: if this goes, do I want him to do better next time, or do I want to feel better tonight?
+Where it goes wrong: reading this as 'never say anything critical'. Meade already knew the President was displeased. What Lincoln held back was a letter pouring all of it onto a man who had just won the battle at Gettysburg, and Meade led that army to the end of the war. Unsent is not the same as forgotten: reread it, find the real problems, and raise them another day, another way.
+
+### Lines to keep
+Written out, anger separates into facts and heat.
+Mail the apology tonight. Sleep on the reproach.
+Be angry at what happened, not at the man.
 
 ========================================================================
 ## Liu Bang · The three men he was not the equal of

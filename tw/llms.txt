@@ -1,11 +1,11 @@
 # OurWord (人類世界生存法則)
 
-> 237 people and books on how the world actually works, across 2,600 years
+> 238 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎麼處理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 237 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 238 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 237 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
+一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 238 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
 
 ## Read it
 
@@ -18,10 +18,10 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 75
+- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 76
 - [現代](https://ourword.ai/tw/t/modern/) — 63
 - [先秦與古典時代](https://ourword.ai/tw/t/classical-era/) — 39
-- [權力與組織](https://ourword.ai/tw/t/power/) — 38
+- [權力與組織](https://ourword.ai/tw/t/power/) — 39
 - [心智與情緒](https://ourword.ai/tw/t/mind/) — 26
 - [學習與成長](https://ourword.ai/tw/t/learning/) — 24
 - [秦漢至魏晉](https://ourword.ai/tw/t/han-wei/) — 23
@@ -310,6 +310,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [林徽因 · 山西通信](https://ourword.ai/tw/i/lin-huiyin/letter-from-shanxi/): 林徽因 · 山西通信——邁不出門的時候，想想走出來之後是什麼樣。想了很久的事，就是邁不出第一步。這一篇要回答的是：林徽因第一次跟著去山西考察，路上看見了什麼。
 - [藺相如 · 完璧歸趙](https://ourword.ai/tw/i/lin-xiangru/crooked-on-qin/): 藺相如 · 完璧歸趙——先讓理虧落到他那邊。明知對方多半會賴賬，東西給還是不給？這一篇要回答的是：藺相如為什麼主張先答應。
 - [藺相如 · 引車避匿](https://ourword.ai/tw/i/lin-xiangru/two-tigers/): 藺相如 · 引車避匿——讓一步，不是因為怕。有人當眾放話要羞辱你，你一再躲開，身邊的人都說你慫。這一篇要回答的是：讓的時候，怎麼知道自己不是怕。
+- [林肯 · 馬累著了什麼](https://ourword.ai/tw/i/lincoln/what-the-horses-have-done/): 林肯 · 馬累著了什麼——換掉一個人之前，先把賬一筆一筆寫給他看。他剛立了功，就是不動。這一篇要回答的是：換不換他之前，先做哪一步。
+- [林肯 · 沒寄出去的信](https://ourword.ai/tw/i/lincoln/never-sent-or-signed/): 林肯 · 沒寄出去的信——怒氣可以寫全，寄不寄是第二天的事。我寫好了罵人的信。這一篇要回答的是：這封信寫了有什麼用，又該不該寄。
 - [劉邦 · 三個不如](https://ourword.ai/tw/i/liu-bang/three-i-cannot/): 劉邦 · 三個不如——承認別人比你強。開國慶功宴上他問了一個問題，然後自己給了答案。這一篇要回答的是：那個答案為什麼是一種權力，而不是謙虛。
 - [劉邦 · 約法三章](https://ourword.ai/tw/i/liu-bang/three-articles/): 劉邦 · 約法三章——先給一份能記住的規則。剛進入一個陌生地盤，第一件事做什麼？這一篇要回答的是：他為什麼把整部秦法換成了三句話。
 - [劉邦 · 當場改口](https://ourword.ai/tw/i/liu-bang/changing-mid-sentence/): 劉邦 · 當場改口——被踩一腳就換答案。話已經說出口一半，發現說錯了怎麼辦？這一篇要回答的是：劉邦的做法難看，但每一次都對。
@@ -614,7 +616,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫檢測儀](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (237 entrys)
+## Index (238 entrys)
 
 - [BJ·福格](https://ourword.ai/tw/i/bj-fogg/): BJ·福格（2019年·斯坦福行為設計實驗室）——小到不會失敗。斯坦福行為設計實驗室創始人，研究行為如何被設計出來。他給出一個公式：行為發生需要動機、能力、提示三者同時到位。多數人失敗在只調動機——靠決心和自我激勵——而動機天然起伏，靠它維持的習慣必然崩。他的主張相反：把行為縮到小得不需要動機，然後掛在一個已有的動作後面。
 - [C.S.劉易斯](https://ourword.ai/tw/i/cs-lewis/): C.S.劉易斯（1898-1963年·英國牛津）——妻子死後幾個月的日記。作家，牛津和劍橋的教授，寫過《納尼亞傳奇》和大量勸人信仰的書。五十八歲結婚，妻子喬伊四年後因癌症去世。之後幾個月他在四本練習簿上記自己的狀態，後來用筆名出版，就是《卿卿如晤》。收他是因為「重要的人走了」那六個問題，原來靠弗蘭克爾和蘇軾在答——一個是集中營的倖存者，一個是被貶的官員
@@ -743,6 +745,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [杜甫](https://ourword.ai/tw/i/du-fu/): 杜甫（712-770年·河南鞏縣）——四十八歲棄官入蜀。詩人。三十五歲到長安求官，一待十年，考過、獻過賦、四處投詩，沒有一個像樣的位置，四十四歲才得了個看管兵器庫的小官，安史之亂隨即爆發。755 年冬他回奉先縣家裡，小兒子餓死了。759 年辭掉華州的小官帶著家人一路往西南走，幾乎斷糧，760 年到成都靳朋友接濟搭了一間草堂。他一生最好
 - [松下幸之助](https://ourword.ai/tw/i/matsushita/): 松下幸之助（日本·1894—1989年）——自來水哲學。9 歲輟學做學徒，23 歲帶著兩個人在自家做雙燈用插座，最後做出松下電器，被日本人稱為「經營之神」。他的價值不在於把公司做多大，而在於他是第一個把「企業為什麼存在」當成經營技術來回答的人：使命定得對，組織和產品會自己長出來；使命定不對，效率越高越危險。今天講的使命願景、事業部制、
 - [林徽因](https://ourword.ai/tw/i/lin-huiyin/): 林徽因（民國·杭州·1904-1955年）——營造與詩。建築學家、詩人，生在杭州。留學美國學建築，回國後和丈夫梁思成在中國營造學社，跑遍華北鄉野測繪古建築，也寫詩和小說。抗戰時學社遷到四川李莊，她在病床上接著工作。這一頁只取她的三個時刻：眾人都看不清梁下的字，她獨自認出名字，先怕看錯、再去找第二個證據；弟弟死在空戰裡，她承認沒有適合時
+- [林肯](https://ourword.ai/tw/i/lincoln/): 林肯（美國·1809—1865）——用人。亞伯拉罕·林肯，1809年生於肯塔基的一間木屋，幾乎全靠自學當上律師，1861年就任美國第十六任總統，領導聯邦打完南北戰爭，1863年簽署《解放奴隸宣言》，1865年遇刺身亡。內戰頭幾年他一連換了好幾任東線統帥，寫給將領的信都收在《林肯全集》裡。收他是因為「下不了手」和「情緒上頭
 - [槍炮、病菌與鋼鐵](https://ourword.ai/tw/i/guns-germs-steel/): 槍炮、病菌與鋼鐵（1997年）——環境而非人種。賈雷德·戴蒙德 1997 年的著作，次年獲普利策獎。它回答一個幾乎所有人都想過、但很少有人敢直接問的問題：為什麼是歐洲人帶著槍炮、病菌和鋼鐵去征服美洲和大洋洲，而不是反過來。戴蒙德的答案是環境，不是人——各大陸在可馴化物種和地理軸線上的差距，經由糧食生產這個中間變量，被放大成一萬
 - [查爾斯·金德爾伯格](https://ourword.ai/tw/i/kindleberger/): 查爾斯·金德爾伯格（美國·1910-2003）——信貸。美國經濟學家，1910年生於紐約，1948年起在麻省理工學院執教半個世紀，寫過三十多本書。二戰之後他在國務院任職，1947到1948年做歐洲復興計劃的顧問，馬歇爾計劃的文件從他手上過。他一輩子看不上把人假設成一臺算得很準的機器的那種經濟學，寧可去翻三百年的舊賬。1973年的《19
 - [查理·芒格](https://ourword.ai/tw/i/munger/): 查理·芒格（當代·1924-2023）——逆向。巴菲特的合夥人，伯克希爾·哈撒韋副主席，99歲去世。他最重要的貢獻：把巴菲特從「撿菸蒂」進化到「以合理價格買優秀公司」。他的思維工具箱：多元思維模型+認知偏差清單。

@@ -877,4 +877,10 @@ QUOTE_ASKS = {
         "样样我都比他强，为什么还要交给他？",
     "ricardo/the-last-field":
         "我越铺越大，怎么新开的越挣越少？",
+
+    # 林肯
+    "lincoln/what-the-horses-have-done":
+        "他人缘好，又刚立了功，可就是不动。",
+    "lincoln/never-sent-or-signed":
+        "我写好了一封骂人的信，发不发？",
 }
