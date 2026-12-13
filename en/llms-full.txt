@@ -1,7 +1,7 @@
-# OurWord — 238 people and books on how the world actually works, across 2,600 years
+# OurWord — 239 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 238 entrys.
+# Full corpus, plain text. 239 entrys.
 
 ========================================================================
 ## Abraham Lincoln
@@ -4175,7 +4175,7 @@ With bronze as a mirror you straighten your dress. Water carries the boat, and w
 Zhu Yuanzhang — Two theories of how an emperor handles talent: Li Shimin kept the critics and got a golden age, Zhu Yuanzhang removed the founders and got a secure throne. Zeng Guofan — Two ways to hold up a mirror. Li Shimin kept Wei Zheng in the room; Zeng Guofan used a journal nobody else read. The Duke of Zhou — Both wanted to hear the uncomfortable thing. Li Shimin relied on ministers like Wei Zheng and tolerated being contradicted. The duke opened the door first and went out to meet people with his hair still wet. One relied on tolerance, the other on lowering the cost of reaching him. Yan Ying — Both are about getting words across between above and below. Li Shimin sat above, and with ministers like Wei Zheng he could stand to be contradicted. Yan Ying stood below, did not contradict, and handed over a figure so the man above could see it for himself. One teaches how to listen, the other how to speak.
 
 ### Further
-Zeng Guofan Zhuge Liang Liu Bang The Comprehensive Mirror Xunzi Mencius Shang Yang The Duke of Zhou Yan Ying Wei Zheng
+Zeng Guofan Zhuge Liang Liu Bang The Comprehensive Mirror Xunzi Mencius Shang Yang The Duke of Zhou Yan Ying Wei Zheng Zhao Kuangyin
 
 ========================================================================
 ## Lin Huiyin
@@ -4354,7 +4354,7 @@ With the realm unsettled, two tigers must not fight in private. I part you today
 Liu Bang — Both were founders who had to deal with veterans. Under Liu Bang Han Xin was killed, Peng Yue was minced and Ying Bu was executed; under Liu Xiu Jia Fu and Deng Yu gave up their armies and got marquisates, Special Advancement and a seat in counsel. Liu Bang's page is about using people better than yourself; this one is about what to do with them afterwards. Zhuge Liang — Both acted against someone close: Zhuge Liang executed Ma Su, whom he valued, to keep military law; Liu Xiu, in the same survey, struck hard at governors without merit and left the veteran Liu Long a way out. One is about no favourites; the other about how closeness makes holes in a rule. Emperor Wu of Han — Both faced the Western Regions. Wu stopped only after decades of campaigns. Liu Xiu, with his own country just settled, was asked by the states there to send a protector-general and declined at the start. One pulled back after spreading out; the other worked out first whether he could carry it.
 
 ### Further
-Liu Bang Xiao He Feng Yi Zhuge Liang Wei Zheng Abraham Lincoln
+Liu Bang Xiao He Feng Yi Zhuge Liang Wei Zheng Abraham Lincoln Zhao Kuangyin
 
 ========================================================================
 ## Liu Yan
@@ -8475,6 +8475,40 @@ Wang Xing — Two philosophies from the same generation: Zhang Yiming runs on al
 Duan Yongping Jensen Huang Wang Xing The Innovator's Dilemma Friedrich Hayek
 
 ========================================================================
+## Zhao Kuangyin
+URL: https://ourword.ai/en/i/zhao-kuangyin/
+Tags: Power and organisation, Medieval, Proportion
+
+Zhao Kuangyin (Northern Song · 927–976) — Proportion. Zhao Kuangyin, Emperor Taizu of Song, was commander of the Later Zhou palace army until his troops proclaimed him emperor at Chenqiao in 960.
+
+### Q: What did this one leave behind?
+Zhao Kuangyin, Emperor Taizu of Song, was commander of the Later Zhou palace army until his troops proclaimed him emperor at Chenqiao in 960. He founded the Song dynasty, brought Jinghu, Later Shu, Southern Han and Southern Tang under it one by one, and took command of the palace armies back from the veteran generals. He died in 976.
+
+### Q: What actually happened?
+One day after court the emperor sat in a side hall, gloomy for a long time. His attendants asked why. Do you think being the Son of Heaven is easy, he said. This morning, in a moment of haste, I decided something wrongly, and that is why I am unhappy. When the new palace at Bianjing was finished, he sat in the main hall, had every gate thrown open, and said: this is like my heart. The slightest crookedness, and everyone can see it.
+
+### The parts · Own the mistake first
+Nobody had complained. He sat with it, then said it aloud to the people around him. When the person in charge decides something wrongly, they should be the first to know and the first to say so. e.g. You signed off a plan at the weekly meeting and found a missing assumption that afternoon. Open the next meeting by saying you decided too fast.
+
+### The parts · Haste, not ignorance
+He did not blame bad judgement. He blamed the speed of a good mood that morning. People who sit high and whose word is final make their worst calls when a decision feels easy. e.g. A client praises the team in a meeting and you promise a deadline on the spot. Back at your desk, the schedule cannot hold it.
+
+### The parts · Open the gates
+He kept the palace gates open so that any crookedness would show. The point was not to display his virtue. It was to leave himself nowhere to hide a small bias. e.g. Put budgets and the reasons for decisions where the whole team can see them. If you start favouring someone, you will feel it first.
+
+### Q: How do I use it today?
+Tonight, pick one thing you decided too quickly today. Tomorrow, tell the people it affects that you moved too fast and want to look at it again.
+
+### Lines to keep
+When you get it wrong, you should be the first to know. Most bad calls come from haste, not ignorance. Open gates leave crookedness nowhere to hide.
+
+### Q: What should I read alongside?
+Zhu Yuanzhang — Both founded dynasties and both had to deal with the generals who won them. Zhu Yuanzhang used harsh law and great purges, one case after another, dragging in huge numbers of people. Zhao Kuangyin punished the conqueror of Shu without jail or execution, held him down for some years, then told him to his face it had been to set the law and gave his command back. One made people afraid; the other made them see where the line was.
+
+### Further
+Liu Xiu Li Shimin Zhu Yuanzhang
+
+========================================================================
 ## Zhu Yuanzhang
 URL: https://ourword.ai/en/i/zhu-yuanzhang/
 Tags: Power and organisation, Medieval, Nothing to lose
@@ -8506,10 +8540,10 @@ Early on, when resources are thin, no way back can be converted into an asset: s
 I was a commoner of Huaixi. What does the empire add to me? I rose from Chuyang, a commoner with a three-foot sword. Having no way back is a real advantage and a permanent injury.
 
 ### Q: What should I read alongside?
-Liu Bang — Two emperors from the bottom, opposite policies on the men who got them there: Liu Bang scattered wealth to hold them, Zhu Yuanzhang killed them to be safe. Nelson Mandela — Two minds shaped by an extreme start: it left Zhu Yuanzhang unable to trust anyone for the rest of his life, and left Mandela able to put the grievance down. Li Shimin — Two theories of how an emperor handles talent: Li Shimin kept the critics and got a golden age, Zhu Yuanzhang removed the founders and got a secure throne.
+Liu Bang — Two emperors from the bottom, opposite policies on the men who got them there: Liu Bang scattered wealth to hold them, Zhu Yuanzhang killed them to be safe. Nelson Mandela — Two minds shaped by an extreme start: it left Zhu Yuanzhang unable to trust anyone for the rest of his life, and left Mandela able to put the grievance down. Li Shimin — Two theories of how an emperor handles talent: Li Shimin kept the critics and got a golden age, Zhu Yuanzhang removed the founders and got a secure throne. Zhao Kuangyin — Both founded dynasties and both had to deal with the generals who won them. Zhu Yuanzhang used harsh law and great purges, one case after another, dragging in huge numbers of people. Zhao Kuangyin punished the conqueror of Shu without jail or execution, held him down for some years, then told him to his face it had been to set the law and gave his command back. One made people afraid; the other made them see where the line was.
 
 ### Further
-Liu Bang Han Feizi Cao Cao Zhang Juzheng
+Liu Bang Han Feizi Cao Cao Zhang Juzheng Zhao Kuangyin
 
 ========================================================================
 ## Zhuangzi
@@ -26664,6 +26698,70 @@ Where it goes wrong: reading composure as refusing to fight the fights that have
 Keep an ordinary mind while doing extraordinary things.
 Watch your rival too closely and you end up being led.
 See the present as it is and judgement improves.
+
+========================================================================
+## Zhao Kuangyin · The Snowy Night
+URL: https://ourword.ai/en/i/zhao-kuangyin/the-snowy-night/
+Source: History of Song, Biography of Zhao Pu; Annals of Taizu
+Tags: Deep read, Zhao Kuangyin, Leave the hardest piece for last while it still shields you from something worse
+
+Hardest goes last. Why did the founder of the Song, with a pile of wars ahead of him, agree to leave the toughest one until the end?
+
+### Q: What actually happened?
+Late one snowy evening, the minister Zhao Pu assumed the emperor would not come. Then came a knock: Zhao Kuangyin stood in the snow, his brother on the way. They sat on thick mats on the floor, grilling meat over charcoal. The emperor wanted to talk about attacking Taiyuan. Zhao Pu said Taiyuan shielded the west and north; take it, and we face both alone. Better to settle the southern states first; then where could that tiny place run? The emperor laughed: that was his plan too, he was only testing him.
+
+### The parts · Ask what it is shielding you from
+Zhao Pu did not say Taiyuan was hard to take. He said what would happen after: the pressure from the west and north would land on Song directly. A hard problem sometimes stands between you and a bigger one.
+e.g. A difficult old client eats a third of your time, but he also keeps his parent company's procurement office off your back.
+
+### The parts · The early work builds capital for the hard part
+Taking the south first was not avoiding the problem. It turned the last war into one small state against everything else. Do the rest well and the hard piece shrinks. Leaving it last is not dropping it.
+e.g. The billing module is the worst part of the migration. Move everything else first, so the whole team takes on billing together.
+
+### The parts · The order is easy to set and hard to keep
+Despite the plan, in 969 the emperor led an army against Taiyuan himself, dammed the Fen River to flood the city, failed to take it and came home in the sixth month. Agreeing over dinner is easy; holding the order when the hard thing beckons is the test.
+e.g. You planned three small projects before the big account. The big account called, and you moved the whole team.
+
+### Q: How do I use it today?
+Where you are: everything is piling up, the hardest piece is right in front of you, and everyone says start there.
+Ask first: if I solve this now, what do I face directly next? Would doing the rest first make it smaller?
+Where it goes wrong: this is not permission to procrastinate. The southern wars were real work that built real strength, not a way of hiding. The hard piece stays on the list, and one day you go and take it.
+
+### Lines to keep
+Taiyuan guards the west and north. Take it and we face both alone.
+That was my thought exactly. I was only testing you.
+
+========================================================================
+## Zhao Kuangyin · To Set the Law
+URL: https://ourword.ai/en/i/zhao-kuangyin/for-the-law/
+Source: History of Song, Biography of Wang Quanbin
+Tags: Deep read, Zhao Kuangyin, When you punish someone who earned a lot, the weight is set for whoever comes next
+
+Punish for the next ones. Why did the emperor spare a conquering general who broke the law, hold him down for years, and only then explain?
+
+### Q: What actually happened?
+Wang Quanbin conquered the kingdom of Shu, the first merit of the campaign. Then he and his commanders killed surrendered soldiers, seized property and took women, and Shu rose in revolt. Recalled, he was not handed to jailers; officials questioned him and he admitted everything. The court called for death. The emperor spared him and stripped his command. Years later, after Jinling fell, he summoned him: the south was not yet won, so I held you down for some years, to set the law for me. Now I return your command.
+
+### The parts · The weight is set for the next ones
+The emperor said it plainly afterwards: there were still wars to fight in the south. When he punished Wang Quanbin, the people he was really watching were the generals about to march. Go light, and they learn that merit buys a licence to loot.
+e.g. Your top salesperson faked a deal this quarter. As you decide, a dozen other reps are watching to see whether good numbers bend the rules.
+
+### The parts · Punish without humiliating
+The court asked for death. The emperor did not kill him or throw him to the jailers; he had him questioned, then took away his command. The crime was admitted, the penalty was real, and the man kept his dignity.
+e.g. The discipline can be a demotion. It should not be a name read out in the company chat. Close the door, then put it in writing.
+
+### The parts · When you restore, say why
+Once Jinling fell, the emperor called him back and settled the account face to face: holding you down was to set the law; now your command returns, with silver, silk and cash. Said aloud, the punishment became part of the rules, not a private grudge.
+e.g. A year after demoting someone over an incident, you promote them back and tell them the demotion was for the team, not about them.
+
+### Q: How do I use it today?
+Where you are: someone who achieved a great deal has done something seriously wrong, and everyone is watching how you handle it.
+Ask first: how heavy is this, and what will the people still heading into battle read from it?
+Where it goes wrong: "to set the law" was said afterwards, not used as an excuse at the time. The crimes were established and admitted, and the demotion was real. Making an example of someone whose case was never checked sets no law; it only spreads fear.
+
+### Lines to keep
+I held you down for some years, to set the law for me.
+I am not without mercy. Reflect on yourself.
 
 ========================================================================
 ## King Wuling of Zhao · Learn From the Lesser

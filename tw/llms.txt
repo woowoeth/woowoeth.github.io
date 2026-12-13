@@ -1,11 +1,11 @@
 # OurWord (人類世界生存法則)
 
-> 238 people and books on how the world actually works, across 2,600 years
+> 239 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎麼處理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 238 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 239 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 238 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
+一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 239 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
 
 ## Read it
 
@@ -20,8 +20,8 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 - [工業時代](https://ourword.ai/tw/t/industrial-age/) — 76
 - [現代](https://ourword.ai/tw/t/modern/) — 63
+- [權力與組織](https://ourword.ai/tw/t/power/) — 40
 - [先秦與古典時代](https://ourword.ai/tw/t/classical-era/) — 39
-- [權力與組織](https://ourword.ai/tw/t/power/) — 39
 - [心智與情緒](https://ourword.ai/tw/t/mind/) — 26
 - [學習與成長](https://ourword.ai/tw/t/learning/) — 24
 - [秦漢至魏晉](https://ourword.ai/tw/t/han-wei/) — 23
@@ -31,8 +31,8 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [家庭與關係](https://ourword.ai/tw/t/family/) — 21
 - [識人與相處](https://ourword.ai/tw/t/people/) — 21
 - [謀略與競爭](https://ourword.ai/tw/t/strategy/) — 21
+- [中古](https://ourword.ai/tw/t/medieval/) — 20
 - [身心與生活](https://ourword.ai/tw/t/living/) — 19
-- [中古](https://ourword.ai/tw/t/medieval/) — 19
 - [近世](https://ourword.ai/tw/t/early-modern/) — 18
 
 ## How it is built
@@ -585,6 +585,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [張騫 · 十年持節](https://ourword.ai/tw/i/zhang-qian/hold-the-tally/): 張騫 · 十年持節——卡在半路的那些年，別忘了自己原來要去哪兒。他被扣了十多年。這一篇要回答的是：事情卡在半路，等的那些年手裡攥著什麼。
 - [張一鳴 · 延遲滿足感](https://ourword.ai/tw/i/zhang-yiming/delayed-gratification/): 張一鳴 · 延遲滿足感——他最看重的特質。被問看重什麼品質，他反覆給同一個答案。這一篇要回答的是：這個詞在他那裡的具體用法。
 - [張一鳴 · 平常心做非常事](https://ourword.ai/tw/i/zhang-yiming/ordinary-mind/): 張一鳴 · 平常心做非常事——九週年演講。一家以兇猛著稱的公司，九週年講的是平常心。這一篇要回答的是：他點名的那幾種干擾。
+- [趙匡胤 · 雪夜定先後](https://ourword.ai/tw/i/zhao-kuangyin/the-snowy-night/): 趙匡胤 · 雪夜定先後——最硬的那塊先別啃，它暫時還替你擋著別的。最難的放最後。這一篇要回答的是：事情一大堆，最難的那塊就在眼前，趙匡胤和趙普為什麼商量著把它放到最後。
+- [趙匡胤 · 為朕立法](https://ourword.ai/tw/i/zhao-kuangyin/for-the-law/): 趙匡胤 · 為朕立法——罰一個有功的人，分量是給後面的人定的。罰給後面的人看。這一篇要回答的是：平蜀頭功的大將犯了法，趙匡胤為什麼不殺也不辱，壓了他幾年，最後才當面說出為什麼。
 - [趙武靈王 · 向胡人學](https://ourword.ai/tw/i/zhao-wuling-wang/learn-from-the-lesser/): 趙武靈王 · 向胡人學——新東西擋在前面的，往往不是難，是拉不下臉。你要學的東西，來自一群你一向看不上的人。這一篇要回答的是：趙武靈王怎麼越過「向蠻夷學」這道臉面的坎。
 - [趙武靈王 · 先去敲叔叔的門](https://ourword.ai/tw/i/zhao-wuling-wang/go-to-the-uncle-first/): 趙武靈王 · 先去敲叔叔的門——最難推的那個人，親自登門，不發詔令。你要改規矩，最有分量的人先說了不。這一篇要回答的是：武靈王怎麼讓他的叔叔第二天就穿上胡服上朝。
 - [周公 · 流言起來，我不躲](https://ourword.ai/tw/i/zhou-gong/not-stepping-aside/): 周公 · 流言起來，我不躲——躲開最省事，可這攤事離了你就散。有人說你想奪位，可手裡的事，別人接不了。這一篇要回答的是：周公為什麼不躲，不躲之後怎麼做。
@@ -616,7 +618,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫檢測儀](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (238 entrys)
+## Index (239 entrys)
 
 - [BJ·福格](https://ourword.ai/tw/i/bj-fogg/): BJ·福格（2019年·斯坦福行為設計實驗室）——小到不會失敗。斯坦福行為設計實驗室創始人，研究行為如何被設計出來。他給出一個公式：行為發生需要動機、能力、提示三者同時到位。多數人失敗在只調動機——靠決心和自我激勵——而動機天然起伏，靠它維持的習慣必然崩。他的主張相反：把行為縮到小得不需要動機，然後掛在一個已有的動作後面。
 - [C.S.劉易斯](https://ourword.ai/tw/i/cs-lewis/): C.S.劉易斯（1898-1963年·英國牛津）——妻子死後幾個月的日記。作家，牛津和劍橋的教授，寫過《納尼亞傳奇》和大量勸人信仰的書。五十八歲結婚，妻子喬伊四年後因癌症去世。之後幾個月他在四本練習簿上記自己的狀態，後來用筆名出版，就是《卿卿如晤》。收他是因為「重要的人走了」那六個問題，原來靠弗蘭克爾和蘇軾在答——一個是集中營的倖存者，一個是被貶的官員
@@ -826,6 +828,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [費曼](https://ourword.ai/tw/i/feynman/): 費曼（1918-1988年·美國）——不騙自己。諾貝爾物理獎得主，參與過曼哈頓計劃，調查過挑戰者號事故。他留給非物理學家的東西比留給物理學家的更多——一套關於「怎麼知道自己是不是真懂」的判據。他的標準苛刻到近乎冒犯：如果你不能把一個概念講到大一新生聽懂，說明你自己沒懂。他也把這條用在整個科學界身上：科學的第一原則是不要騙自己，
 - [資治通鑑](https://ourword.ai/tw/i/zizhi-tongjian/): 資治通鑑（北宋·1065-1084）——鑑。司馬光用19年主持編寫，294卷，記錄前403年到959年共1362年歷史。書名由宋神宗題：「鑑於往事，有資於治道」。它是給統治者看的歷史教科書，核心問題只有一個：政權為什麼興，政權為什麼亡。186篇「臣光曰」是司馬光的判斷，精華在這裡。與史記的「寫人」不同，資治通鑑寫的是「權力
 - [赫伯特·西蒙](https://ourword.ai/tw/i/herbert-simon/): 赫伯特·西蒙（美國·1916-2001）——有限理性。美國學者，1916年生於密爾沃基，芝加哥大學政治學博士，1949年起在卡內基理工學院（後來的卡內基梅隆大學）教書，一待五十多年，2001年在匹茲堡去世。他沒有固定在一門學科裡：1947年的《管理行為》成了管理學的經典，1975年他和艾倫·紐厄爾一起得了圖靈獎，1978年又得了諾貝
+- [趙匡胤](https://ourword.ai/tw/i/zhao-kuangyin/): 趙匡胤（北宋·927—976）——分寸。趙匡胤，宋太祖，原是後周禁軍統帥，960年在陳橋被擁立稱帝，建立宋朝。在位期間先後平了荊湖、後蜀、南漢、南唐，收回了禁軍宿將的兵權，到976年去世。收他是因為「做不完」和「要立規矩」裡掛的人，講的多是砍掉哪件、規矩怎麼落地；他補的是另兩句：最硬的那塊先別啃，它暫時還替你擋著別的；
 - [趙武靈王](https://ourword.ai/tw/i/zhao-wuling-wang/): 趙武靈王（戰國·趙·前295年卒）——胡服。戰國時趙國國君，前325年即位，前299年傳位給兒子，自稱主父，前295年死於沙丘之亂——這一頁只取他改制的辦法，不論他晚年立嗣的事。他一生做成的主要是一件事：前307年起，下令趙國改穿胡人的短衣窄袖，學騎馬射箭，把靠戰車和步兵的舊打法換成騎兵。這件事難在兩頭：外面是鄰國的強敵，
 - [達·芬奇](https://ourword.ai/tw/i/leonardo/): 達·芬奇（意大利·1452-1519）——先寫他要的。意大利文藝復興的畫家、工程師和解剖學研究者，《最後的晚餐》《蒙娜麗莎》的作者，留下數千頁筆記。約 1482 年，他給米蘭的實際掌權者盧多維科·斯福爾扎寫了一封求職信，草稿留在《大西洋古抄本》裡。這一頁取這封信的兩件事：他把什麼放在最前面，以及信是怎麼收尾的。不假裝知道這封信是不是
 - [達爾文](https://ourword.ai/tw/i/darwin/): 達爾文（英國·1809-1882）——慢工。查爾斯·達爾文，英國博物學家，演化論的奠基人。二十二歲登上小獵犬號環球航行近五年，1837 年開了第一本關於物種的筆記，1859 年出版《物種起源》，提出自然選擇，整個生物學從此換了底。這套理論他攢了二十多年事實才成書，其間大半時間在病中。收他是因為兩件誰都可能碰上的事，他做給人

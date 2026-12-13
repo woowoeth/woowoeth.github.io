@@ -43,6 +43,7 @@ SLUGS = {
     "谢安": "xie-an",
     "约翰·洛克": "locke",
     "林肯": "lincoln",
+    "赵匡胤": "zhao-kuangyin",
     "熊彼特": "schumpeter",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",

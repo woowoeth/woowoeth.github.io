@@ -883,4 +883,10 @@ QUOTE_ASKS = {
         "他人缘好，又刚立了功，可就是不动。",
     "lincoln/never-sent-or-signed":
         "我写好了一封骂人的信，发不发？",
+
+    # 赵匡胤
+    "zhao-kuangyin/the-snowy-night":
+        "最难的那件，我是不是该先啃？",
+    "zhao-kuangyin/for-the-law":
+        "他功劳是真的，错也是真的，我怎么罚？",
 }
