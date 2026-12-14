@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://ourword.ai/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  <url><loc>https://ourword.ai/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/"/>
   </url>
-  <url><loc>https://ourword.ai/all/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
+  <url><loc>https://ourword.ai/all/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/all/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/all/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/all/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/all/"/>
   </url>
-  <url><loc>https://ourword.ai/t/industrial-age/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
+  <url><loc>https://ourword.ai/t/industrial-age/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/t/industrial-age/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/t/the-industrial-age/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/t/industrial-age/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/t/industrial-age/"/>
   </url>
-  <url><loc>https://ourword.ai/t/modern/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
+  <url><loc>https://ourword.ai/t/modern/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/t/modern/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/t/modern/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/t/modern/"/>
@@ -36,7 +36,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/t/classical-era/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/t/classical-era/"/>
   </url>
-  <url><loc>https://ourword.ai/t/mind/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
+  <url><loc>https://ourword.ai/t/mind/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/t/mind/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/t/mind-and-feeling/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/t/mind/"/>
@@ -72,7 +72,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/t/world/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/t/world/"/>
   </url>
-  <url><loc>https://ourword.ai/t/family/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
+  <url><loc>https://ourword.ai/t/family/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/t/family/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/t/family-and-relationships/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/t/family/"/>
@@ -911,6 +911,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/i/franklin/never-say-certainly/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/franklin/never-say-certainly/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/i/franklin/never-say-certainly/"/>
+  </url>
+  <url><loc>https://ourword.ai/i/freud/one-of-yours/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/i/freud/one-of-yours/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/i/freud/one-of-yours/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/freud/one-of-yours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/i/freud/one-of-yours/"/>
+  </url>
+  <url><loc>https://ourword.ai/i/freud/not-as-a-memory/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/i/freud/not-as-a-memory/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/i/freud/not-as-a-memory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/freud/not-as-a-memory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/i/freud/not-as-a-memory/"/>
   </url>
   <url><loc>https://ourword.ai/i/fukuzawa/signs-in-yokohama/</loc><lastmod>2026-09-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/i/fukuzawa/signs-in-yokohama/"/>
@@ -3984,6 +3996,12 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/woolf/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/i/woolf/"/>
   </url>
+  <url><loc>https://ourword.ai/i/freud/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/i/freud/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/i/freud/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/freud/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/i/freud/"/>
+  </url>
   <url><loc>https://ourword.ai/i/zhang-yiming/</loc><lastmod>2026-08-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/i/zhang-yiming/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/i/zhang-yiming/"/>
@@ -4476,7 +4494,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/cacioppo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/i/cacioppo/"/>
   </url>
-  <url><loc>https://ourword.ai/i/gottman/</loc><lastmod>2026-10-18</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+  <url><loc>https://ourword.ai/i/gottman/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/i/gottman/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/i/gottman/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/gottman/"/>
@@ -4596,7 +4614,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/xunzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/i/xunzi/"/>
   </url>
-  <url><loc>https://ourword.ai/i/jung/</loc><lastmod>2026-09-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+  <url><loc>https://ourword.ai/i/jung/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/i/jung/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/i/jung/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/jung/"/>
@@ -4788,7 +4806,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/hirschman/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ourword.ai/i/hirschman/"/>
   </url>
-  <url><loc>https://ourword.ai/i/adler/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+  <url><loc>https://ourword.ai/i/adler/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ourword.ai/i/adler/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ourword.ai/en/i/adler/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ourword.ai/tw/i/adler/"/>

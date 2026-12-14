@@ -1145,11 +1145,13 @@ SCENES = [
     ("当初没写清楚，现在我们各说各的。",
      [("han-feizi", "form-and-name"), ("liu-bang", "three-articles")]),
     ("我想散伙，可事还得做下去。",
-     [("li-ka-shing", "knowing-when-to-stop"), ("han-xin", "neither-nor")]),
+     [("li-ka-shing", "knowing-when-to-stop"), ("han-xin", "neither-nor"), ("freud", "one-of-yours")]),
     ("闹成这样，我们还能合作下去吗。",
      [("axelrod", "shadow-of-the-future"), ("cao-cao", "burning-the-letters")]),
     ("他放话要当众给我难堪，我躲不躲？",
      [("lin-xiangru", "two-tigers")]),
+    ("我们不吵事了，开始猜对方的心思。",
+     [("freud", "one-of-yours")]),
 ]),
 ("觉得没意义", "跟人打交道", [
     ("没有回报的话，我还做不做。",
@@ -1229,7 +1231,7 @@ SCENES = [
 # ── 家庭与关系 ──
 ("跟伴侣吵", "家里的事", [
     ("同一件事我们吵了很多次了。",
-     [("gottman", "four-horsemen"), ("nonviolent-communication", "needs-behind-blame")]),
+     [("gottman", "four-horsemen"), ("nonviolent-communication", "needs-behind-blame"), ("freud", "not-as-a-memory")]),
     ("话说重了，还修得回来吗？",
      [("gottman", "repair-attempts"), ("crucial-conversations", "safety-first")]),
     ("我们说的根本不是同一件事。",
@@ -1240,6 +1242,8 @@ SCENES = [
      [("gottman", "four-horsemen"), ("harvard-study", "relationships-predict-health")]),
     ("吵完复盘，我只记得自己那半边。",
      [("kafka", "his-objection")]),
+    ("道理我们都懂，一吵还是老样子。",
+     [("freud", "not-as-a-memory")]),
 ]),
 ("孩子不听", "家里的事", [
     ("说了很多遍，他还是不做。",

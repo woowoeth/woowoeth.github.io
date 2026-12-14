@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>OurWord — 239 people and books on how the world actually works, across 2,600 years</title>
+    <title>OurWord — 240 people and books on how the world actually works, across 2,600 years</title>
     <link>https://ourword.ai/tw/</link>
     <atom:link href="https://ourword.ai/tw/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 239 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.</description>
+    <description>A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 240 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.</description>
     <language>zh-tw</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:00:00 +0800</lastBuildDate>
 <!-- chapters:begin -->
     <item><title>阿德勒 · 課題分離</title><link>https://ourword.ai/tw/i/adler/separation-of-tasks/</link><guid isPermaLink="true">https://ourword.ai/tw/i/adler/separation-of-tasks/</guid><description>阿德勒 · 課題分離——先分清這是誰的事。人際關係的痛苦大半來自越界。這一篇要回答的是：邊界到底畫在哪。</description><pubDate>Tue, 01 Sep 2026 08:00:00 +0800</pubDate></item>
     <item><title>阿德勒 · 不是因為，是為了</title><link>https://ourword.ai/tw/i/adler/teleology/</link><guid isPermaLink="true">https://ourword.ai/tw/i/adler/teleology/</guid><description>阿德勒 · 不是因為，是為了——把原因換成目的。弗洛伊德問你經歷過什麼，阿德勒問你想用它做什麼。這一篇要回答的是：這個換問法為什麼能解凍。</description><pubDate>Sun, 30 Aug 2026 08:00:00 +0800</pubDate></item>
@@ -142,6 +142,8 @@
     <item><title>弗蘭克爾 · 幸福不能被追求</title><link>https://ourword.ai/tw/i/frankl/happiness-ensues/</link><guid isPermaLink="true">https://ourword.ai/tw/i/frankl/happiness-ensues/</guid><description>弗蘭克爾 · 幸福不能被追求——副產品定律。把幸福當目標的人，恰恰最難幸福。這一篇要回答的是：他給出的機制和替代路徑。</description><pubDate>Sat, 29 Aug 2026 08:00:00 +0800</pubDate></item>
     <item><title>富蘭克林 · 一週只練一條</title><link>https://ourword.ai/tw/i/franklin/one-virtue-a-week/</link><guid isPermaLink="true">https://ourword.ai/tw/i/franklin/one-virtue-a-week/</guid><description>富蘭克林 · 一週只練一條——美德也要排期。他列了十三種美德，然後做了一件所有立志者都不做的事。這一篇要回答的是：那個小本子的設計。</description><pubDate>Sat, 29 Aug 2026 08:00:00 +0800</pubDate></item>
     <item><title>富蘭克林 · 戒掉「肯定」這個詞</title><link>https://ourword.ai/tw/i/franklin/never-say-certainly/</link><guid isPermaLink="true">https://ourword.ai/tw/i/franklin/never-say-certainly/</guid><description>富蘭克林 · 戒掉「肯定」這個詞——斷言換成設想。有人當面告訴他：你讓人受不了。這一篇要回答的是：他改的不是觀點，是句式。</description><pubDate>Sat, 29 Aug 2026 08:00:00 +0800</pubDate></item>
+    <item><title>弗洛伊德 · 一個筆誤</title><link>https://ourword.ai/tw/i/freud/one-of-yours/</link><guid isPermaLink="true">https://ourword.ai/tw/i/freud/one-of-yours/</guid><description>弗洛伊德 · 一個筆誤——吵到開始診斷對方，事情就談不下去了。不吵事了，開始猜心思。這一篇要回答的是：合夥是從哪一步起散的。</description><pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate></item>
+    <item><title>弗洛伊德 · 不是想起來，是又做了一遍</title><link>https://ourword.ai/tw/i/freud/not-as-a-memory/</link><guid isPermaLink="true">https://ourword.ai/tw/i/freud/not-as-a-memory/</guid><description>弗洛伊德 · 不是想起來，是又做了一遍——說破一個老問題，它並不會就此停下。道理都懂，還是照樣吵。這一篇要回答的是：說破了為什麼沒用，下一步做什麼。</description><pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate></item>
     <item><title>福澤諭吉 · 橫濱的招牌</title><link>https://ourword.ai/tw/i/fukuzawa/signs-in-yokohama/</link><guid isPermaLink="true">https://ourword.ai/tw/i/fukuzawa/signs-in-yokohama/</guid><description>福澤諭吉 · 橫濱的招牌——學了幾年，一個字不認識。苦學幾年的東西發現用不上，怎麼辦。這一篇要回答的是：福澤諭吉在橫濱看到招牌那天，為什麼沒有回去接著學荷蘭語。</description><pubDate>Wed, 02 Sep 2026 08:00:00 +0800</pubDate></item>
     <item><title>福澤諭吉 · 實學</title><link>https://ourword.ai/tw/i/fukuzawa/practical-learning/</link><guid isPermaLink="true">https://ourword.ai/tw/i/fukuzawa/practical-learning/</guid><description>福澤諭吉 · 實學——先學天天用得上的。該學什麼、要不要繼續讀下去，怎麼定。這一篇要回答的是：福澤諭吉在《勸學篇》裡把什麼排在了四書五經前面。</description><pubDate>Wed, 02 Sep 2026 08:00:00 +0800</pubDate></item>
     <item><title>福澤諭吉 · 天不在人上造人</title><link>https://ourword.ai/tw/i/fukuzawa/no-one-above/</link><guid isPermaLink="true">https://ourword.ai/tw/i/fukuzawa/no-one-above/</guid><description>福澤諭吉 · 天不在人上造人——差別在學不學，不在生下來。覺得自己天生不如人，怎麼辦。這一篇要回答的是：《勸學篇》第一句話為什麼是那一句，它後半句說的是什麼。</description><pubDate>Wed, 02 Sep 2026 08:00:00 +0800</pubDate></item>

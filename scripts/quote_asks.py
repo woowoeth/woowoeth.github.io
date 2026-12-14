@@ -889,4 +889,10 @@ QUOTE_ASKS = {
         "最难的那件，我是不是该先啃？",
     "zhao-kuangyin/for-the-law":
         "他功劳是真的，错也是真的，我怎么罚？",
+
+    # 弗洛伊德
+    "freud/one-of-yours":
+        "我们不吵事了，开始猜对方的心思。",
+    "freud/not-as-a-memory":
+        "道理我们都懂，一吵还是老样子。",
 }

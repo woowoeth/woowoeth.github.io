@@ -97,6 +97,7 @@ NAMES = {
     "xie-an": ("Xie An", "Reading people"),
     "lincoln": ("Abraham Lincoln", "Power and organisation"),
     "zhao-kuangyin": ("Zhao Kuangyin", "Power and organisation"),
+    "freud": ("Sigmund Freud", "Mind and feeling"),
     "feng-yi": ("Feng Yi", "Reading people"),
     "analects": ("The Analects", "Reading people"),
     "art-of-worldly-wisdom": ("The Art of Worldly Wisdom", "Reading people"),

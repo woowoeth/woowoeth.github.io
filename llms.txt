@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 239 people and books on how the world actually works, across 2,600 years
+> 240 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 239 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 240 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 239 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 240 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -18,11 +18,11 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [工业时代](https://ourword.ai/t/industrial-age/) — 76
+- [工业时代](https://ourword.ai/t/industrial-age/) — 77
 - [现代](https://ourword.ai/t/modern/) — 63
 - [权力与组织](https://ourword.ai/t/power/) — 40
 - [先秦与古典时代](https://ourword.ai/t/classical-era/) — 39
-- [心智与情绪](https://ourword.ai/t/mind/) — 26
+- [心智与情绪](https://ourword.ai/t/mind/) — 27
 - [学习与成长](https://ourword.ai/t/learning/) — 24
 - [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 23
 - [财富与风险](https://ourword.ai/t/wealth/) — 23
@@ -178,6 +178,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [弗兰克尔 · 幸福不能被追求](https://ourword.ai/i/frankl/happiness-ensues/): 弗兰克尔 · 幸福不能被追求——副产品定律。把幸福当目标的人，恰恰最难幸福。这一篇要回答的是：他给出的机制和替代路径。
 - [富兰克林 · 一周只练一条](https://ourword.ai/i/franklin/one-virtue-a-week/): 富兰克林 · 一周只练一条——美德也要排期。他列了十三种美德，然后做了一件所有立志者都不做的事。这一篇要回答的是：那个小本子的设计。
 - [富兰克林 · 戒掉「肯定」这个词](https://ourword.ai/i/franklin/never-say-certainly/): 富兰克林 · 戒掉「肯定」这个词——断言换成设想。有人当面告诉他：你让人受不了。这一篇要回答的是：他改的不是观点，是句式。
+- [弗洛伊德 · 一个笔误](https://ourword.ai/i/freud/one-of-yours/): 弗洛伊德 · 一个笔误——吵到开始诊断对方，事情就谈不下去了。不吵事了，开始猜心思。这一篇要回答的是：合伙是从哪一步起散的。
+- [弗洛伊德 · 不是想起来，是又做了一遍](https://ourword.ai/i/freud/not-as-a-memory/): 弗洛伊德 · 不是想起来，是又做了一遍——说破一个老问题，它并不会就此停下。道理都懂，还是照样吵。这一篇要回答的是：说破了为什么没用，下一步做什么。
 - [福泽谕吉 · 横滨的招牌](https://ourword.ai/i/fukuzawa/signs-in-yokohama/): 福泽谕吉 · 横滨的招牌——学了几年，一个字不认识。苦学几年的东西发现用不上，怎么办。这一篇要回答的是：福泽谕吉在横滨看到招牌那天，为什么没有回去接着学荷兰语。
 - [福泽谕吉 · 实学](https://ourword.ai/i/fukuzawa/practical-learning/): 福泽谕吉 · 实学——先学天天用得上的。该学什么、要不要继续读下去，怎么定。这一篇要回答的是：福泽谕吉在《劝学篇》里把什么排在了四书五经前面。
 - [福泽谕吉 · 天不在人上造人](https://ourword.ai/i/fukuzawa/no-one-above/): 福泽谕吉 · 天不在人上造人——差别在学不学，不在生下来。觉得自己天生不如人，怎么办。这一篇要回答的是：《劝学篇》第一句话为什么是那一句，它后半句说的是什么。
@@ -618,7 +620,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (239 entrys)
+## Index (240 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -704,6 +706,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [庄子](https://ourword.ai/i/zhuangzi/): 庄子（战国·约前369-前286年）——逍遥齐物。名周，宋国蒙人，道家第二座高峰。老子讲柔弱胜刚强，是给用世者的兵法；庄子讲逍遥齐物，是给个体的精神出路。他做过漆园小吏，此后终身不仕，穷到向人借米，却拒绝了楚国相位。《庄子》三十三篇，用寓言把一件事说透：人被功名、是非、得失捆住时，如何赢回内心的自由。两千年来，中国读书人得意时读
 - [弗兰克尔](https://ourword.ai/i/frankl/): 弗兰克尔（奥地利·1905-1997）——意义。心理学家，纳粹集中营幸存者，意义疗法（Logotherapy）创始人。他在奥斯维辛集中营里观察到一个现象：同样的极端条件下，有人崩溃，有人存活，差别不在于体力，而在于「有没有活下去的理由」。他的核心命题：人类最后的自由，是在任何境遇中选择自己态度的自由。
 - [弗吉尼亚·伍尔夫](https://ourword.ai/i/woolf/): 弗吉尼亚·伍尔夫（英国·1882-1941）——自己的房间。弗吉尼亚·伍尔夫，英国小说家、评论家，《达洛维夫人》《到灯塔去》的作者，二十世纪现代主义小说的代表人物之一。1928 年 10 月她在剑桥的两所女子学院讲「女性与小说」，次年扩写成《一间自己的房间》出版，结论只有一句：女人要写小说，得有钱，还得有一间自己的房间。书里的「我」是她设
+- [弗洛伊德](https://ourword.ai/i/freud/): 弗洛伊德（奥地利·1856—1939）——自由联想。西格蒙德·弗洛伊德，1856年生于摩拉维亚，在维也纳行医半个世纪，创立了精神分析：让病人想到什么说什么，从说出来的东西里找被压下去的那部分。他的不少理论，尤其是关于性的那一套，今天多半不被接受；留下来的是几种做法：谈话本身能治病、留意一个人怎么重复、听的时候不急着挑。1938年纳
 - [张一鸣](https://ourword.ai/i/zhang-yiming/): 张一鸣（当代·1983-）——延迟满足。字节跳动创始人，抖音和今日头条的缔造者。他的特点：极度理性，反对模糊，用算法驱动一切。他相信人的认知偏差是最大的效率损耗，因此把「延迟满足」和「反模糊」当成了个人和团队的核心操作系统。
 - [张居正](https://ourword.ai/i/zhang-juzheng/): 张居正（明·1525-1582）——改。明朝两百七十余年，唯一一个真正做到「改变国家」的宰相。万历新政期间，他推行一条鞭法（税制改革）、考成法（官员考核）、清丈田亩——国库从亏空变为储银400万两。他活着时权倾天下，死后不到一年被清算，家破人亡。这是知识库里改革者宿命的最完整版本。
 - [张良](https://ourword.ai/i/zhang-liang/): 张良（汉·前250-前186）——退。汉初三杰里最聪明的那个，也是唯一善终的那个。他的一生是三幕戏：第一幕学忍（圯上老人），第二幕用谋（鸿门宴），第三幕退场（留侯请退）。他的比较对象是韩信（不退被杀）和萧何（半退苟活），张良选择了最彻底也最优雅的路。

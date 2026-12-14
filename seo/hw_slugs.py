@@ -44,6 +44,7 @@ SLUGS = {
     "约翰·洛克": "locke",
     "林肯": "lincoln",
     "赵匡胤": "zhao-kuangyin",
+    "弗洛伊德": "freud",
     "熊彼特": "schumpeter",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",

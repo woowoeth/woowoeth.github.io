@@ -1,7 +1,7 @@
-# OurWord — 239 people and books on how the world actually works, across 2,600 years
+# OurWord — 240 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 239 entrys.
+# Full corpus, plain text. 240 entrys.
 
 ========================================================================
 ## Abraham Lincoln
@@ -146,10 +146,10 @@ The next time a relationship is hurting, run the separation first: who finally p
 Whoever finally pays for the outcome owns the task. What other people think of you is their task, not yours. We are not determined by our experiences, but by the meanings we give them.
 
 ### Q: What should I read alongside?
-Thomas Gordon — Two ways of asking whose problem this is: Gordon's answer picks the method, Adler's decides whether it is yours to touch at all. Epictetus — The same cut two thousand years apart — what is up to me and what is not, against my task and your task. Brené Brown — Both are working on what other people think of me: Adler says it is their task and not yours, Brown says it is a mechanism that can be taken apart — one draws a boundary, the other dismantles a structure. Attachment Theory — Two routes into the same trouble: Adler asks what you are using it for, attachment asks how the template got built. Murray Bowen — Two knives for drawing a line: Adler asks whose task this is, Bowen asks whether their feeling has already got inside you. Family Instructions for the Yan Clan — Both draw a boundary: Adler says it is his task, stay out of it and get on with your own life, while Yan Zhitui says an unkind father gets an unfilial son, so the upstream half is permanently in your name and you fill in that column before discussing anyone else. Franz Kafka — Contemporaries, both born in Austria-Hungary, both wrote about how parents shape a child. Adler said the past does not decide you, the purpose you give it does, and that a parent's task should be separated from your own. Kafka set down thirty years of incidents for his father, admitted they had shaped him, and still refused to make them a charge. One tells you to cut the cord; the other lays the whole account on the table first.
+Thomas Gordon — Two ways of asking whose problem this is: Gordon's answer picks the method, Adler's decides whether it is yours to touch at all. Epictetus — The same cut two thousand years apart — what is up to me and what is not, against my task and your task. Sigmund Freud — Both asked why a person keeps doing the same thing. Freud looked back: the repetition is an old event not yet remembered, and the work is to turn it into memory. Adler looked forward: the person repeats it because it still serves some purpose now. One asks what you went through, the other what you are using it for. Brené Brown — Both are working on what other people think of me: Adler says it is their task and not yours, Brown says it is a mechanism that can be taken apart — one draws a boundary, the other dismantles a structure. Attachment Theory — Two routes into the same trouble: Adler asks what you are using it for, attachment asks how the template got built. Murray Bowen — Two knives for drawing a line: Adler asks whose task this is, Bowen asks whether their feeling has already got inside you. Family Instructions for the Yan Clan — Both draw a boundary: Adler says it is his task, stay out of it and get on with your own life, while Yan Zhitui says an unkind father gets an unfilial son, so the upstream half is permanently in your name and you fill in that column before discussing anyone else. Franz Kafka — Contemporaries, both born in Austria-Hungary, both wrote about how parents shape a child. Adler said the past does not decide you, the purpose you give it does, and that a parent's task should be separated from your own. Kafka set down thirty years of incidents for his father, admitted they had shaped him, and still refused to make them a charge. One tells you to cut the cord; the other lays the whole account on the table first.
 
 ### Further
-Attachment Theory Carl Rogers Viktor Frankl Epictetus Nonviolent Communication Brené Brown Kristin Neff Murray Bowen Family Instructions for the Yan Clan Donald Winnicott Franz Kafka
+Attachment Theory Carl Rogers Viktor Frankl Epictetus Nonviolent Communication Sigmund Freud Brené Brown Kristin Neff Murray Bowen Family Instructions for the Yan Clan Donald Winnicott Franz Kafka
 
 ========================================================================
 ## Anders Ericsson
@@ -985,7 +985,7 @@ What was great in the morning will be little at evening. When the dislike is out
 Excellent Sheep — Both describe a life built to someone else's standard. One catches it at twenty-two, the other at forty.
 
 ### Further
-Excellent Sheep Zhuangzi
+Excellent Sheep Zhuangzi Sigmund Freud
 
 ========================================================================
 ## Carl Rogers
@@ -3456,7 +3456,7 @@ The strongest single predictor of divorce is contempt. Criticism targets the per
 Esther Perel — Two different illnesses: he treats the wound, she treats the emptiness, and the moves point opposite ways. Attachment Theory — Attachment says where the pattern came from; Gottman measures how it is running in the room today. Crucial Conversations — Gottman tells you which signals in a fight predict the end; this tells you what to do in the next three minutes. Aristotle — Both look at a relationship that has turned. Gottman teaches how to repair it so the two can stay; Aristotle first asks whether it can be saved at all, and if not, to own that and part.
 
 ### Further
-Esther Perel Harvard Study of Adult Development C.S. Lewis Attachment Theory Murray Bowen Crucial Conversations Robert Axelrod Aristotle
+Esther Perel Harvard Study of Adult Development C.S. Lewis Sigmund Freud Attachment Theory Murray Bowen Crucial Conversations Robert Axelrod Aristotle
 
 ========================================================================
 ## John Locke
@@ -6107,6 +6107,40 @@ The Duke of Zhou — Both had brothers who turned on them. Xiang tried to kill S
 
 ### Further
 Mencius The Duke of Zhou Records of the Grand Historian
+
+========================================================================
+## Sigmund Freud
+URL: https://ourword.ai/en/i/freud/
+Tags: Mind and feeling, The industrial age, Free association
+
+Sigmund Freud (Austria · 1856–1939) — Free association. Born in Moravia in 1856, he practised medicine in Vienna for half a century and founded psychoanalysis: let the patient say whatever comes to mind, and look in what is…
+
+### Q: What did this one leave behind?
+Born in Moravia in 1856, he practised medicine in Vienna for half a century and founded psychoanalysis: let the patient say whatever comes to mind, and look in what is said for what has been pushed down. Much of his theory, the sexual part above all, is no longer accepted. What lasted are a few practices: that talking can heal, that people repeat what they cannot remember, that a listener should not pick too early. He fled to London after the Nazi annexation of Austria in 1938 and died there the next year.
+
+### Q: What actually happened?
+In 1913 Freud told other analysts how to begin a treatment. At the first meeting, explain one rule. In ordinary talk you keep to the point and push stray thoughts aside; here you must not. You will think something is irrelevant, unimportant or nonsensical. "Never give in to these objections, but mention it even if you feel a disinclination against it, or indeed just because of this." "Act as if you were sitting at the window of a railway train and describing to some one behind you the changing views you see outside."
+
+### The parts · The thing you would rather skip
+The one rule he gave patients was not to edit themselves: say the irrelevant, the embarrassing and the absurd as well. What a person cuts out before speaking is often exactly where the trouble is hiding. e.g. In a project post-mortem, have everyone first write down the small things they thought were not worth mentioning.
+
+### The parts · The listener must not pick either
+For the doctor the same rule ran the other way: attend evenly to everything and fix on nothing in particular. Select by what you expect, he warned, and "there is the danger of never finding anything but what is already known". e.g. In an exit interview, do not steer straight to 'is it the money?' Let the person finish first.
+
+### The parts · Meaning arrives later
+He reminded analysts that "the meaning of the things one hears is, at all events for the most part, only recognizable later on." Rushing to a conclusion or a reply cuts off the part that has not yet taken shape. e.g. Your child comes home with a jumble of small stories. Skip the commentary; in two days you may see which one mattered.
+
+### Q: How do I use it today?
+Next time someone brings you something hard to say, spend the first ten minutes doing one thing: no interrupting, no sorting, no advice, only 'and what else?' when they pause. Afterwards, look for the part they walked around at the start.
+
+### Lines to keep
+The lines people delete are often the answer. Listen for what you expect and you hear only what you knew. What a sentence meant is often clear only later.
+
+### Q: What should I read alongside?
+Alfred Adler — Both asked why a person keeps doing the same thing. Freud looked back: the repetition is an old event not yet remembered, and the work is to turn it into memory. Adler looked forward: the person repeats it because it still serves some purpose now. One asks what you went through, the other what you are using it for.
+
+### Further
+Carl Jung Alfred Adler John Gottman
 
 ========================================================================
 ## Sima Qian
@@ -13165,6 +13199,72 @@ Where it goes wrong: using I conceive as sarcastic politeness while the content 
 I made it a rule to forbear all direct contradiction.
 I conceive, I apprehend, or I imagine a thing to be so.
 No one has ever heard a dogmatical expression escape me.
+
+========================================================================
+## Sigmund Freud · One of Yours
+URL: https://ourword.ai/en/i/freud/one-of-yours/
+Source: Freud and Jung, letters of 16 April 1909, December 1912 and 3 and 6 January 1913; The Freud/Jung Letters, ed. William McGuire (1974)
+Tags: Deep read, Sigmund Freud, Once you start diagnosing your partner, the work cannot be discussed
+
+We have stopped arguing about the work and started reading each other's minds. When does a partnership actually end?
+
+### Q: What actually happened?
+In 1909 Freud wrote that he had "formally adopted" Jung "as eldest son" and named him successor. In December 1912 Jung, writing about a journal's title, said that even Adler's cronies did not count him as one of theirs, except that one capital letter turned "theirs" into "yours". Freud asked if he was "objective" enough to look at the slip without anger. Jung replied: "your technique of treating your pupils like patients is a blunder." On 3 January 1913 Freud proposed "that we abandon our personal relations entirely."
+
+### The parts · From the work to the motives
+The letter was about renaming a journal. Freud answered the slip, not the proposal. Jung answered with a diagnosis of his own: "You go around sniffing out all the symptomatic actions in your vicinity". From then on, whatever either man wrote was more evidence for the other's verdict.
+e.g. Your partner says you decided without asking him. You reply that he needs control. Now everything he says proves your point.
+
+### The parts · An heir cannot simply disagree
+Freud had made Jung his eldest son and crown prince. When Jung went his own way in theory, it could not read as a colleague's different view, only as a son walking out. The weightier the title you give someone, the more each difference looks like betrayal.
+e.g. When the person you are grooming to succeed you proposes another way, ask how you would hear it from a peer.
+
+### The parts · End the friendship, list the work
+Freud's letter ended the friendship and promised in the same breath: "You will never have reason to complain of any lack of correctness on my part where our common undertaking and the pursuit of scientific aims are concerned". Jung agreed in two lines. The association and the journal took more than a year to untangle.
+e.g. On the day you split, write two pages: no more private dealings, and who takes which client, account and contract.
+
+### Q: How do I use it today?
+Where you are: the fights with your partner keep getting worse, and they are no longer about the plan but about what he is really after.
+Ask first: is my next sentence about this decision, or about him?
+Where it goes wrong: reading this as 'never take what they say to heart'. Jung's charge about treating pupils like patients pointed at something real and deserved a straight answer. The mistake was that both men answered with psychology instead of facts. And ending the friendship is not a clean split: after that January letter they stayed tangled in the association and the journal for more than a year.
+
+### Lines to keep
+Diagnose the man and the plan can no longer be argued.
+Crown someone, and every disagreement reads as desertion.
+A friendship ends in a sentence. A handover needs a list.
+
+========================================================================
+## Sigmund Freud · Not as a Memory but as an Action
+URL: https://ourword.ai/en/i/freud/not-as-a-memory/
+Source: Sigmund Freud, "Remembering, Repeating and Working-Through" (1914), Standard Edition, vol. XII
+Tags: Deep read, Sigmund Freud, Pointing out an old pattern will not end it
+
+You both understand what the fight is really about, and you still have it. Why does naming it not help, and what comes next?
+
+### Q: What actually happened?
+In 1914 Freud wrote a short paper on technique. Patients, he said, often do not remember what they have repressed; they act it out. "He reproduces it not as a memory but as an action", repeating it without knowing he repeats. He does not recall defying his parents; he defies the doctor. Later Freud describes beginners who complained that they had pointed out the resistance and nothing changed. They had forgotten "that giving the resistance a name could not result in its immediate cessation."
+
+### The parts · Not only about tonight
+A repetition does not announce itself. When the same fight returns with a new pretext, or with a new partner, it is often an old story being acted out again. Settle only tonight's version and it comes back in different clothes.
+e.g. Three partners, and every fight ends at 'you never listen to me'. Then it is not only about this partner.
+
+### The parts · Naming is the first step
+Beginners took pointing out the resistance for the whole job. Freud said the patient needs time to work through it, carrying on in spite of it, which "may in practice turn out to be an arduous task for the subject of the analysis and a trial of patience for the analyst."
+e.g. You finally say it together: every fight is about feeling ignored. A week later you fight again. That is the start, not a failure.
+
+### The parts · Give it a field
+He did not try to crush the compulsion to repeat. He admitted it into the treatment "as a playground in which it is allowed to expand in almost complete freedom", where it could be watched and traced back. Whatever cannot be stopped is better kept in one place.
+e.g. Set aside one evening a week for the old subject, so it stops surfacing over every dish and every late arrival.
+
+### Q: How do I use it today?
+Where you are: you have had the same fight many times, you have even worked out why together, and the next one goes exactly the same way.
+Ask first: is this fight really about tonight? Where have I felt exactly this before?
+Where it goes wrong: reading this as 'it is all the past, so tonight does not count'. Freud wanted the repetition turned back into memory so it stops steering you, not an excuse for what happened today; your partner's point this time still needs an answer. And 'it takes time to work through' does not mean waiting: he meant carrying on in spite of the resistance, not waiting for it to fade.
+
+### Lines to keep
+When we repeat, we do not know we are repeating.
+Naming a problem does not make it stop.
+What you cannot stop, give a place to.
 
 ========================================================================
 ## Fukuzawa Yukichi · The signs in Yokohama
