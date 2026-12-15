@@ -1,7 +1,7 @@
-# OurWord — 240 people and books on how the world actually works, across 2,600 years
+# OurWord — 241 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 240 entrys.
+# Full corpus, plain text. 241 entrys.
 
 ========================================================================
 ## Abraham Lincoln
@@ -1951,7 +1951,7 @@ Argue the list. Whoever wants to answer has to answer it first. Looking wrong is
 Wei Zheng — Both said no to power to its face. Wei Zheng was telling an emperor, and was kept on as a remonstrator; Fan Zhongyan was taking on a chief minister, was sent away, and had to share a court with him afterwards. One is about getting those above you to listen, the other about the day after. Su Yu — Both had a plan turned down. Su Yu telegraphed his superiors a third time to bring it back; Fan Zhongyan was transferred for arguing, and years later sat in the same court as the man who had overruled him. One is about whether to bring it again, the other about how to live with the answer.
 
 ### Further
-Wei Zheng Su Yu Zhang Juzheng Yan Ying
+Wei Zheng Su Yu Zhang Juzheng Yan Ying Kou Zhun
 
 ========================================================================
 ## Feng Dao
@@ -3821,6 +3821,40 @@ Kazuo Inamori — Inamori heard the dam lecture in person and never got over it;
 
 ### Further
 Kazuo Inamori Ren Zhengfei Duan Yongping Andy Grove Nassim Taleb Henry Ford
+
+========================================================================
+## Kou Zhun
+URL: https://ourword.ai/en/i/kou-zhun/
+Tags: Power and organisation, Medieval, The line
+
+Kou Zhun (Northern Song · 961–1023) — The line. Kou Zhun passed the palace examination at nineteen and became chief minister under Emperor Zhenzong of the Song.
+
+### Q: What did this one leave behind?
+Kou Zhun passed the palace examination at nineteen and became chief minister under Emperor Zhenzong of the Song. When the Khitan invaded in 1004, he pushed the emperor to lead the army in person at Chanyuan, which led to the treaty of the following year. He was blunt: once, when Emperor Taizong rose in anger, Kou held his sleeve until he sat back down and the matter was settled, and Taizong compared him to Wei Zheng. The same bluntness brought him down several times; he ended his life in exile in the far south.
+
+### Q: What actually happened?
+Zhang Yong, serving in Chengdu, heard that Kou Zhun had become chief minister and told his staff: remarkable talent, a pity about the learning. Years later, when Kou was out of office, Zhang passed through and Kou laid on a lavish dinner. Seeing him off outside the city, Kou asked what advice he had. Zhang said slowly: you must read the Biography of Huo Guang. Kou did not follow. At home he found it and read until he reached the phrase 'unlearned and without method'. He laughed: that is Zhang talking about me.
+
+### The parts · Criticism often comes sideways
+Zhang never told him outright that his learning was thin. He gave him the name of a text. Said plainly, it might not have got through to a chief minister; given as a title, Kou had to go and find it, and then the reading was his own. e.g. A senior colleague does not say what you got wrong, only suggests you read an old project post-mortem. Your mistake is probably in it.
+
+### The parts · If you did not follow, go and look
+Kou did not pretend to understand, and he did not treat it as a polite farewell line. He went home, found the biography, and read it to the end of the passage. A cryptic sentence someone leaves you is worth an evening. e.g. The interviewer ends with 'you might look at our last annual report'. Actually read it, and you will see where you sounded thin.
+
+### The parts · Be able to laugh when it lands
+Reaching 'unlearned and without method', he laughed and said it was about him. Hit on a weak spot, he did not argue or hold a grudge. Being able to laugh is what lets the next piece of advice in. e.g. A colleague covers your proposal in comments. Start your reply with 'you are right about these', then argue the rest.
+
+### Q: How do I use it today?
+Next time someone leaves you a sentence without explanation, a book, a name or an old file, look it up that same day, and when you are done ask yourself one thing: which part of me were they talking about?
+
+### Lines to keep
+Advice that is not spelled out has to be looked up. Do not let a line you did not understand pass as politeness. If you can laugh when it lands, it got through.
+
+### Q: What should I read alongside?
+Zhang Liang — Both did something that saved their dynasty, and afterwards behaved in opposite ways. Offered his pick of thirty thousand households, Zhang Liang asked only for the small town where he had first met the emperor, and later said he wanted to leave worldly affairs. Kou Zhun was rather proud of Chanyuan, and one word from a rival, 'gamble', was enough to cool the emperor on him. One made his credit small; the other wore it.
+
+### Further
+Wei Zheng Fan Zhongyan Zhang Liang
 
 ========================================================================
 ## Kristin Neff
@@ -7898,7 +7932,7 @@ It is because you draw me out that I dare to speak. Do not nod to his face and c
 Yan Ying — Both said unwelcome things to their lords. Yan Ying went round it: the market price of crutches against shoes, and the duke cut the punishments himself. Wei Zheng said it to his face, and could, because Taizong was willing to be pushed and let him go on. Duke Wen of Jin — Duke Wen is the man whose old enemy comes knocking; Wei Zheng is the one who knocks, asked by Li Shimin about the past. The two pages look at the same meeting from either end. Fan Zhongyan — Both said no to power to its face. Wei Zheng was telling an emperor, and was kept on as a remonstrator; Fan Zhongyan was taking on a chief minister, was sent away, and had to share a court with him afterwards. One is about getting those above you to listen, the other about the day after.
 
 ### Further
-Li Shimin Yan Ying Duke Wen of Jin Xiao He Liu Xiu Fan Zhongyan
+Li Shimin Yan Ying Duke Wen of Jin Xiao He Kou Zhun Liu Xiu Fan Zhongyan
 
 ========================================================================
 ## Why Nations Fail
@@ -8432,10 +8466,10 @@ Next time a promotion or a larger position is put in front of you, run the Liu c
 Enfeoff me at Liu and it is enough. I wish to drop the affairs of men and follow Master Red Pine. Withdraw when the work is done: that is the way of heaven.
 
 ### Q: What should I read alongside?
-Han Xin — Same founding, opposite endings: Zhang Liang withdrew completely and died old, Han Xin kept both his army and his ambitions and was killed. Fan Li — The two men who understood leaving. Fan Li left to trade, Zhang Liang left to study the way. Different exits, identical result. Guo Ziyi — Two ways to survive success: Zhang Liang left the table, Guo Ziyi stayed at it with his cards face up, which is much the harder trick. Li Bi — One reign or four: Zhang Liang withdrew for good once the founding was over, Li Bi came back and left four times and finished holding the top office. Lin Xiangru — Both step back when they could press their claim: Zhang Liang turned down thirty thousand households for one small county, yielding to his ruler to disarm suspicion, while Lin yielded to a colleague to keep standing the one line of defence the two of them held together. Feng Yi — Both stepped back from reward. Zhang Liang turned down thirty thousand households and asked for one small county, stepping back from the ruler's gift. Feng Yi kept his rewards and simply stayed out of the argument about merit, filing plain reports and letting the soldiers and the emperor keep the account.
+Han Xin — Same founding, opposite endings: Zhang Liang withdrew completely and died old, Han Xin kept both his army and his ambitions and was killed. Fan Li — The two men who understood leaving. Fan Li left to trade, Zhang Liang left to study the way. Different exits, identical result. Guo Ziyi — Two ways to survive success: Zhang Liang left the table, Guo Ziyi stayed at it with his cards face up, which is much the harder trick. Li Bi — One reign or four: Zhang Liang withdrew for good once the founding was over, Li Bi came back and left four times and finished holding the top office. Kou Zhun — Both did something that saved their dynasty, and afterwards behaved in opposite ways. Offered his pick of thirty thousand households, Zhang Liang asked only for the small town where he had first met the emperor, and later said he wanted to leave worldly affairs. Kou Zhun was rather proud of Chanyuan, and one word from a rival, 'gamble', was enough to cool the emperor on him. One made his credit small; the other wore it. Lin Xiangru — Both step back when they could press their claim: Zhang Liang turned down thirty thousand households for one small county, yielding to his ruler to disarm suspicion, while Lin yielded to a colleague to keep standing the one line of defence the two of them held together. Feng Yi — Both stepped back from reward. Zhang Liang turned down thirty thousand households and asked for one small county, stepping back from the ruler's gift. Feng Yi kept his rewards and simply stayed out of the argument about merit, filing plain reports and letting the soldiers and the emperor keep the account.
 
 ### Further
-Fan Li Li Bi Han Xin Tao Te Ching Liu Bang Guo Ziyi Wang Jian Guiguzi Lin Xiangru Feng Yi Xiao He The Duke of Zhou Chen Ping
+Fan Li Li Bi Han Xin Tao Te Ching Liu Bang Guo Ziyi Wang Jian Guiguzi Kou Zhun Lin Xiangru Feng Yi Xiao He The Duke of Zhou Chen Ping
 
 ========================================================================
 ## Zhang Qian
@@ -16788,6 +16822,72 @@ Where it goes wrong: spending the whole transition on defence and avoiding the r
 Cons land hardest when something new is happening in your life.
 The danger is not that you are weak. You have no template.
 It turns not being conned from a personality into a calendar.
+
+========================================================================
+## Kou Zhun · Not a Coin Over Three Hundred Thousand
+URL: https://ourword.ai/en/i/kou-zhun/three-hundred-thousand/
+Source: History of Song, Biography of Kou Zhun
+Tags: Deep read, Kou Zhun, When the big ask is gone, draw the line for your own side
+
+Even a concession needs a number. Having lost the terms he wanted, why did Kou Zhun still call the envoy into his tent before the talks?
+
+### Q: What actually happened?
+In the winter of 1004 the Khitan invaded. Kou Zhun pushed Emperor Zhenzong to the front and across the river at Chanyuan; the cheering on the walls carried for miles. When the Khitan commander was killed, they asked for peace. Kou wanted them to submit and hand back Youzhou, but the emperor was tired of war. The envoy Cao Liyong was told anything under a million was acceptable. Kou called him into his tent: edict or no edict, go over three hundred thousand and I will have your head. The deal closed at exactly that.
+
+### The parts · Give up the half you cannot get
+Submission and Youzhou were what he really wanted. But the emperor would not fight on, and people were already saying Kou was prolonging the war for his own standing. He let that half go, because he had already lost it.
+e.g. You wanted exclusivity and a price rise; your boss wants it signed this month. Drop exclusivity and hold the price.
+
+### The parts · The loosest gap is often on your side
+Before the other side named a figure, the emperor had already opened the door to a million. The first person to give too much in a negotiation is often not pushed by the opponent, but someone at home in a hurry to finish.
+e.g. Your boss says close it at whatever price. Before the meeting, tell your colleague: below fifteen percent off, we walk.
+
+### The parts · Draw it before they leave, and make it a number
+He did not say give as little as you can. He said three hundred thousand, and a price for crossing it. Across the table the pressure falls on one person, and a vague instruction gives way there; a number with a cost attached holds.
+e.g. Sending someone to renew a contract? Not 'push them down', but 'no more than four hundred thousand a year; above that, come back first'.
+
+### Q: How do I use it today?
+Where you are: the big condition you wanted is gone, and the people above you just want it settled, with plenty of room to give.
+Ask first: of what is left, which line can I actually hold? Is it drawn for the other side, or for whoever is going to the table for us?
+Where it goes wrong: Kou drew his line after he had agreed to talk. He accepted the deal first and then defended its size. Blocking any deal and also refusing every point is not holding a line, it is refusing to compromise. And leave the threat out: say the number clearly and say what happens if it is crossed.
+
+### Lines to keep
+Edict or no edict, do not go over three hundred thousand.
+Anything under a million may be granted.
+He came back with a deal at three hundred thousand.
+
+========================================================================
+## Kou Zhun · The Last Stake
+URL: https://ourword.ai/en/i/kou-zhun/the-last-stake/
+Source: History of Song, Biography of Kou Zhun
+Tags: Deep read, Kou Zhun, A success that rested on someone else's risk becomes a handle when you wear it
+
+A success can be retold. Kou Zhun won the war at Chanyuan; how did a few sentences from a rival make the emperor cool on him for good?
+
+### Q: What actually happened?
+After Chanyuan, Kou Zhun was quite proud of it, and the emperor treated him all the better. Wang Qinruo resented this. One day, as Kou left court first and the emperor watched him go, Wang asked: did His Majesty honour Kou for saving the state? A treaty signed under the enemy's walls, he said, was a disgrace. Then: Has Your Majesty seen gamblers? When the money is nearly gone, they push in all that is left. Your Majesty was Kou Zhun's last stake. From then on the emperor cooled, and the next year Kou lost his post.
+
+### The parts · One event, two stories
+For Kou, Chanyuan was a war won. In Wang's telling it was a disgraceful treaty and a gamble with the emperor. Not a single fact changed, only the telling. The bigger the success, the more weight the other telling carries.
+e.g. The project you pushed through against everyone is foresight when you tell it, and 'he bet the company and got lucky' when someone else does.
+
+### The parts · Your success contains their risk
+It was the emperor who crossed the river and stood on the gate tower in sight of both armies. The more Kou counted Chanyuan as his own, the deeper 'last stake' could cut: by that sum, the emperor was the chip he had pushed in.
+e.g. You talked your boss into betting the whole budget, and it worked. At the celebration, talk about the risk he signed for.
+
+### The parts · Worn every day, it becomes a target
+Before Wang speaks, the history gives one line: Kou was rather proud of this success. Credit worn daily reminds everyone nearby to think about its other side, and the emperor's favour gave envy something to aim at.
+e.g. In the review after a win, talk only about the risks you missed at the time, and let others mention the credit.
+
+### Q: How do I use it today?
+Where you are: something that happened because you pushed for it is now being described as you gambling with everyone.
+Ask first: who carried the risk for this with me, and where did I put them when I told the story?
+Where it goes wrong: this is not a reason to disown credit you earned. Wang's attack was itself a twisting of the facts, and Kou's pride was not the whole reason he fell. What you can do is stop handing over the knife. Nor should fear of the word 'gamble' keep you quiet the next time something needs pushing.
+
+### Lines to keep
+A treaty under the city walls is a disgrace.
+Your Majesty was Kou Zhun's last stake.
+From then on the emperor's regard for him waned.
 
 ========================================================================
 ## Kristin Neff · Self-compassion is not self-esteem

@@ -895,4 +895,10 @@ QUOTE_ASKS = {
         "我们不吵事了，开始猜对方的心思。",
     "freud/not-as-a-memory":
         "道理我们都懂，一吵还是老样子。",
+
+    # 寇准
+    "kou-zhun/three-hundred-thousand":
+        "要的拿不到了，剩下那条线我还守吗？",
+    "kou-zhun/the-last-stake":
+        "事办成了，却被说成我拿他去赌。",
 }

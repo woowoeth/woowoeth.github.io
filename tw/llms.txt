@@ -1,11 +1,11 @@
 # OurWord (人類世界生存法則)
 
-> 240 people and books on how the world actually works, across 2,600 years
+> 241 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎麼處理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 240 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 241 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 240 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
+一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 241 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
 
 ## Read it
 
@@ -20,7 +20,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 - [工業時代](https://ourword.ai/tw/t/industrial-age/) — 77
 - [現代](https://ourword.ai/tw/t/modern/) — 63
-- [權力與組織](https://ourword.ai/tw/t/power/) — 40
+- [權力與組織](https://ourword.ai/tw/t/power/) — 41
 - [先秦與古典時代](https://ourword.ai/tw/t/classical-era/) — 39
 - [心智與情緒](https://ourword.ai/tw/t/mind/) — 27
 - [學習與成長](https://ourword.ai/tw/t/learning/) — 24
@@ -29,9 +29,9 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [創業與產品](https://ourword.ai/tw/t/startups/) — 22
 - [世界如何運轉](https://ourword.ai/tw/t/world/) — 22
 - [家庭與關係](https://ourword.ai/tw/t/family/) — 21
+- [中古](https://ourword.ai/tw/t/medieval/) — 21
 - [識人與相處](https://ourword.ai/tw/t/people/) — 21
 - [謀略與競爭](https://ourword.ai/tw/t/strategy/) — 21
-- [中古](https://ourword.ai/tw/t/medieval/) — 20
 - [身心與生活](https://ourword.ai/tw/t/living/) — 19
 - [近世](https://ourword.ai/tw/t/early-modern/) — 18
 
@@ -286,6 +286,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [納撒尼爾·克萊特曼 · 最低的那幾個鐘頭](https://ourword.ai/tw/i/kleitman/low-tide-hours/): 納撒尼爾·克萊特曼 · 最低的那幾個鐘頭——半夜想的事，天亮再定。半夜醒著，越想越糟。這一篇要回答的是：那個鐘頭想出來的結論，該信幾分。
 - [瑪麗亞·康妮科娃 · 騙子不製造信任](https://ourword.ai/tw/i/konnikova/not-manufacturing-trust/): 瑪麗亞·康妮科娃 · 騙子不製造信任——他用你已經有的需要。被騙之後人最先問的是「我怎麼這麼蠢」。這一篇要回答的是：那個問題本身就問錯了。
 - [瑪麗亞·康妮科娃 · 轉變期是高危窗口](https://ourword.ai/tw/i/konnikova/transition-is-the-window/): 瑪麗亞·康妮科娃 · 轉變期是高危窗口——舊辦法不管用的時候。同一個人一輩子的判斷力差不多，中招卻集中在某幾段時間。這一篇要回答的是：哪幾段。
+- [寇準 · 毋過三十萬](https://ourword.ai/tw/i/kou-zhun/three-hundred-thousand/): 寇準 · 毋過三十萬——大的要不到了，把剩下那條線劃給自己人。讓也要有數。這一篇要回答的是：自己想要的那一半已經要不到了，寇準為什麼還要把談判的人叫進帳裡，劃下三十萬這條線。
+- [寇準 · 孤注](https://ourword.ai/tw/i/kou-zhun/the-last-stake/): 寇準 · 孤注——功勞裡有別人冒的險，掛在身上就成了把柄。功勞會被換個講法。這一篇要回答的是：澶淵一仗是寇準力主打下來的，為什麼王欽若幾句話，就讓真宗從此對他淡了。
 - [克里斯汀·內夫 · 自我關懷不是自尊](https://ourword.ai/tw/i/kristin-neff/not-self-esteem/): 克里斯汀·內夫 · 自我關懷不是自尊——一個要比較，一個不用。自尊是這一代人最熟的詞。這一篇要回答的是：它為什麼在你最需要的時候掉鏈子。
 - [克里斯汀·內夫 · 三樣必須同時在](https://ourword.ai/tw/i/kristin-neff/three-parts/): 克里斯汀·內夫 · 三樣必須同時在——少一樣就變成別的東西。自我關懷被講成「對自己好一點」。這一篇要回答的是：它其實有三個必須同時成立的零件。
 - [拉羅什富科 · 沒人抱怨自己的判斷力](https://ourword.ai/tw/i/la-rochefoucauld/memory-vs-judgment/): 拉羅什富科 · 沒人抱怨自己的判斷力——盲區的形狀。一句十幾個字的箴言，畫出了自我認知的邊界。這一篇要回答的是：為什麼承認前者容易、承認後者幾乎不可能。
@@ -620,7 +622,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫檢測儀](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (240 entrys)
+## Index (241 entrys)
 
 - [BJ·福格](https://ourword.ai/tw/i/bj-fogg/): BJ·福格（2019年·斯坦福行為設計實驗室）——小到不會失敗。斯坦福行為設計實驗室創始人，研究行為如何被設計出來。他給出一個公式：行為發生需要動機、能力、提示三者同時到位。多數人失敗在只調動機——靠決心和自我激勵——而動機天然起伏，靠它維持的習慣必然崩。他的主張相反：把行為縮到小得不需要動機，然後掛在一個已有的動作後面。
 - [C.S.劉易斯](https://ourword.ai/tw/i/cs-lewis/): C.S.劉易斯（1898-1963年·英國牛津）——妻子死後幾個月的日記。作家，牛津和劍橋的教授，寫過《納尼亞傳奇》和大量勸人信仰的書。五十八歲結婚，妻子喬伊四年後因癌症去世。之後幾個月他在四本練習簿上記自己的狀態，後來用筆名出版，就是《卿卿如晤》。收他是因為「重要的人走了」那六個問題，原來靠弗蘭克爾和蘇軾在答——一個是集中營的倖存者，一個是被貶的官員
@@ -697,6 +699,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [孟德爾](https://ourword.ai/tw/i/mendel/): 孟德爾（奧地利帝國·1822-1884）——遺傳。孟德爾，奧地利帝國布爾諾一座奧古斯丁會修道院的修士，遺傳學的奠基人。1856 年到 1863 年，他在修道院的園子裡做豌豆雜交，1866 年發表《植物雜交實驗》，頭一次拿數出來的比例說明性狀怎樣一代代往下傳。論文當時幾乎沒人注意，1900 年被三位植物學家各自重新找到，遺傳學從這
 - [安迪·格魯夫](https://ourword.ai/tw/i/grove/): 安迪·格魯夫（美國·1936-2016）——戰略轉折點。英特爾第三號員工、第四任 CEO。接手時英特爾是一家被日本人打到牆角的內存公司，卸任時是全球最大的芯片公司，市值增長約 30 倍。他真正的貢獻不是造芯片，是把「一家已經贏了的公司如何不死」寫成了方法論——《只有偏執狂才能生存》講戰略轉折點，《高產出管理》是今天所有 OKR 與一對
 - [宮本武藏](https://ourword.ai/tw/i/musashi/): 宮本武藏（日本·1584-1645）——無二。日本歷史上最著名的劍客，一生參與超過60場決鬥，從無敗績。13歲第一次決鬥，60歲寫下《五輪書》。他不只是武藝高超，而是把劍道昇華為一套完整的人生哲學——「兵法之道，即萬事萬物之道」。他影響了日本此後四百年的武士文化、商業哲學和管理思想，被稱為「劍聖」。他和李小龍跨越三百年，說的
+- [寇準](https://ourword.ai/tw/i/kou-zhun/): 寇準（北宋·961—1023）——底線。寇準，字平仲，華州下邽人，十九歲中進士，真宗朝做到宰相。景德元年契丹大舉南下，他力主真宗親征澶州，促成了澶淵之盟。他性子剛直，奏事時曾拉住要起身離開的太宗衣服，請他坐回來把事議完，太宗說得到寇準，就像唐太宗得到魏徵；也因為剛，一生幾起幾落，晚年被一路貶到雷州，再沒回朝。收他是因為
 - [富蘭克林](https://ourword.ai/tw/i/franklin/): 富蘭克林（美·1706-1790年）——十三美德·複利人生。本傑明·富蘭克林，人類歷史上罕見的「全棧人生」：印刷工出身，17歲身無分文闖費城，42歲靠印刷生意實現財務自由後退休，轉身成為科學家（電學）、發明家（避雷針、雙焦眼鏡）、作家（《窮理查年鑑》）、外交家（促成法國援美）、開國元勳（唯一在獨立宣言、美法同盟、巴黎和約、憲法四大文件上都
 - [尼爾·波斯曼](https://ourword.ai/tw/i/postman/): 尼爾·波斯曼（美國·1931-2003）——代價。美國媒介批評家，紐約大學教授，1985年的《娛樂至死》和1992年的《技術壟斷》是他最硬的兩本。他一輩子只反對一件事：把技術當成中性的工具——用不用隨你，好壞看怎麼用。他管技術叫浮士德式的交易：給你一樣東西的同時拿走一樣東西，而給和拿從不落在同一批人身上；並且它從不只是被加進世界
 - [尼采](https://ourword.ai/tw/i/nietzsche/): 尼采（德國·1844-1900）——超越。最被誤讀的哲學家。納粹用他的「超人」理論為種族主義背書——但他本人極度厭惡反猶太主義，和姐姐決裂正是因為這個原因。他真正說的是：人能夠超越「群眾道德」成為「創造自己價值的人」。他10歲喪父，身體極度虛弱，幾乎一生在病痛中度過，最終44歲精神崩潰——卻在此之前寫下了西方哲學史上最有

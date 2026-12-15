@@ -417,7 +417,7 @@ SCENES = [
     ("越解释越像心虚，说还是不说？",
      [("guo-ziyi", "open-gates"), ("wang-jian", "asking-for-fields")]),
     ("功劳太大，我反而开始不安。",
-     [("fan-li", "leave-at-the-top"), ("han-xin", "neither-nor")]),
+     [("fan-li", "leave-at-the-top"), ("han-xin", "neither-nor"), ("kou-zhun", "the-last-stake")]),
     ("我越做越好，上面反而防着我。",
      [("wang-jian", "asking-for-fields"), ("han-xin", "neither-nor")]),
     ("我已经退下来了，他怎么还不放心？",
@@ -428,6 +428,8 @@ SCENES = [
      [("feng-yi", "why-the-fear")]),
     ("流言起来了，我躲，还是不躲？",
      [("zhou-gong", "not-stepping-aside")]),
+    ("事办成了，却被说成我拿他去赌。",
+     [("kou-zhun", "the-last-stake")]),
 ]),
 
 # ── 团队 ──
@@ -1091,7 +1093,7 @@ SCENES = [
 ]),
 ("该不该妥协", "跟人打交道", [
     ("退这一步，是务实还是没底线？",
-     [("bismarck", "art-of-the-possible"), ("lee-kuan-yew", "does-it-work")]),
+     [("bismarck", "art-of-the-possible"), ("lee-kuan-yew", "does-it-work"), ("kou-zhun", "three-hundred-thousand")]),
     ("手段脏了，目的还干净吗？",
      [("gandhi", "means-are-seeds"), ("machiavelli", "as-it-is")]),
     ("对方有诚意，我怎么判断？",
@@ -1104,6 +1106,8 @@ SCENES = [
      [("liji", "come-and-eat")]),
     ("我主动往后撤，算不算认输？",
      [("jin-wengong", "three-stages-back")]),
+    ("要的拿不到了，剩下那条线我还守吗？",
+     [("kou-zhun", "three-hundred-thousand")]),
 ]),
 ("总在讨好别人", "跟人打交道", [
     ("我一直在让，可越让越累。",

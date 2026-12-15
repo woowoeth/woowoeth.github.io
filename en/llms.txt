@@ -1,9 +1,9 @@
 # OurWord (OurWord)
 
-> 240 people and books on how the world actually works, across 2,600 years
+> 241 people and books on how the world actually works, across 2,600 years
 > See how people before you handled it.
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 240 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 241 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
 ## Read it
 
@@ -18,7 +18,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 - [The industrial age](https://ourword.ai/en/t/the-industrial-age/) — 73
 - [Modern](https://ourword.ai/en/t/modern/) — 67
-- [Power and organisation](https://ourword.ai/en/t/power-and-organisation/) — 40
+- [Power and organisation](https://ourword.ai/en/t/power-and-organisation/) — 41
 - [Pre-Qin and classical](https://ourword.ai/en/t/pre-qin-and-classical/) — 37
 - [Qin, Han and the Six Dynasties](https://ourword.ai/en/t/qin-han-and-the-six-dynasties/) — 28
 - [Mind and feeling](https://ourword.ai/en/t/mind-and-feeling/) — 26
@@ -31,7 +31,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [Strategy and competition](https://ourword.ai/en/t/strategy-and-competition/) — 21
 - [Body and daily life](https://ourword.ai/en/t/body-and-daily-life/) — 19
 - [Early modern](https://ourword.ai/en/t/early-modern/) — 18
-- [Medieval](https://ourword.ai/en/t/medieval/) — 17
+- [Medieval](https://ourword.ai/en/t/medieval/) — 18
 
 <!-- chapters:begin -->
 ## Deep reads
@@ -280,6 +280,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [Nathaniel Kleitman · The low-tide hours](https://ourword.ai/en/i/kleitman/low-tide-hours/): Nathaniel Kleitman · The low-tide hours — What you decide at 3 a.m. can wait for daylight. Awake in the night, and every thought gets darker. How far should you trust a conclusion reached at that hour?
 - [Maria Konnikova · The con artist does not build trust](https://ourword.ai/en/i/konnikova/not-manufacturing-trust/): Maria Konnikova · The con artist does not build trust — He uses the need you already have. The first question after being taken in is how could I be so stupid. That question is itself the wrong one.
 - [Maria Konnikova · A transition is the dangerous window](https://ourword.ai/en/i/konnikova/transition-is-the-window/): Maria Konnikova · A transition is the dangerous window — When the old method stops fitting. One person's judgement is roughly constant across a life, yet the losses cluster in a few stretches. This is about which ones.
+- [Kou Zhun · Not a Coin Over Three Hundred Thousand](https://ourword.ai/en/i/kou-zhun/three-hundred-thousand/): Kou Zhun · Not a Coin Over Three Hundred Thousand — When the big ask is gone, draw the line for your own side. Even a concession needs a number. Having lost the terms he wanted, why did Kou Zhun still call the envoy into his tent before the talks?
+- [Kou Zhun · The Last Stake](https://ourword.ai/en/i/kou-zhun/the-last-stake/): Kou Zhun · The Last Stake — A success that rested on someone else's risk becomes a handle when you wear it. A success can be retold. Kou Zhun won the war at Chanyuan; how did a few sentences from a rival make the emperor cool on him for good?
 - [Kristin Neff · Self-compassion is not self-esteem](https://ourword.ai/en/i/kristin-neff/not-self-esteem/): Kristin Neff · Self-compassion is not self-esteem — One of them needs a comparison and the other does not. Self-esteem is the word this generation grew up inside. The question is why it goes missing exactly when it is needed.
 - [Kristin Neff · Three parts, all present at once](https://ourword.ai/en/i/kristin-neff/three-parts/): Kristin Neff · Three parts, all present at once — Take one away and it turns into something else. Self-compassion gets summarised as be nicer to yourself. It is three components, and they have to hold at the same time.
 - [La Rochefoucauld · Nobody complains about their judgement](https://ourword.ai/en/i/la-rochefoucauld/memory-vs-judgment/): La Rochefoucauld · Nobody complains about their judgement — The shape of the blind spot. One sentence draws the border of self-knowledge. This is why the first admission is easy and the second nearly impossible.
@@ -614,7 +616,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [AI Bubble Monitor](https://ourword.ai/ai/)
 - [Zouni](https://ourword.ai/zouni/)
 
-## Index (240 entrys)
+## Index (241 entrys)
 
 - [Abraham Lincoln](https://ourword.ai/en/i/lincoln/): Abraham Lincoln (United States · 1809–1865) — Command. Born in a log cabin in Kentucky in 1809, he taught himself enough law to practise it and became the sixteenth President of the United States in…
 - [Albert Einstein](https://ourword.ai/en/i/einstein/): Albert Einstein (Germany · 1879–1955) — Imagination. The physicist, and the father of relativity — but the legacy that travels furthest is not a formula, it is a way of working.
@@ -721,6 +723,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [Kevin Kelly](https://ourword.ai/en/i/kevin-kelly/): Kevin Kelly (2008 · founding editor of Wired) — True fans. Founding editor of Wired. In 2008 he turned the survival problem of the independent creator into arithmetic: a thousand true fans, a hundred…
 - [King Wuling of Zhao](https://ourword.ai/en/i/zhao-wuling-wang/): King Wuling of Zhao (Warring States · Zhao · d. 295 BC) — Nomad dress. King of Zhao, one of the seven Warring States, from 325 BC. He handed the throne to his son in 299 and died in the Shaqiu coup…
 - [Konosuke Matsushita](https://ourword.ai/en/i/matsushita/): Konosuke Matsushita (Japan · 1894–1989) — Tap water. He left school at nine to be an apprentice, started at twenty-three making a two-socket lamp fitting at home with two helpers, and ended with…
+- [Kou Zhun](https://ourword.ai/en/i/kou-zhun/): Kou Zhun (Northern Song · 961–1023) — The line. Kou Zhun passed the palace examination at nineteen and became chief minister under Emperor Zhenzong of the Song.
 - [Kristin Neff](https://ourword.ai/en/i/kristin-neff/): Kristin Neff (2003 · University of Texas) — Self-compassion. The psychologist who in 2003 turned self-compassion from a devotional word into a measurable psychological variable; the scale she built…
 - [La Rochefoucauld](https://ourword.ai/en/i/la-rochefoucauld/): La Rochefoucauld (France · 1613–1680) — Virtues in disguise. A French duke and a loser of the Fronde. He spent half his life inside aristocratic conspiracies and came out of them with his political…
 - [Lee Kuan Yew](https://ourword.ai/en/i/lee-kuan-yew/): Lee Kuan Yew (Singapore · 1923–2015) — Survival first. In 1965 Singapore was expelled from the Malaysian federation and forced into independence: an island with no hinterland, no fresh water, no…
