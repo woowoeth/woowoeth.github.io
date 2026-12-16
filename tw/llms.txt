@@ -1,11 +1,11 @@
 # OurWord (人類世界生存法則)
 
-> 241 people and books on how the world actually works, across 2,600 years
+> 242 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎麼處理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 241 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 242 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 241 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
+一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 242 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
 
 ## Read it
 
@@ -18,7 +18,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 77
+- [工業時代](https://ourword.ai/tw/t/industrial-age/) — 78
 - [現代](https://ourword.ai/tw/t/modern/) — 63
 - [權力與組織](https://ourword.ai/tw/t/power/) — 41
 - [先秦與古典時代](https://ourword.ai/tw/t/classical-era/) — 39
@@ -26,11 +26,11 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [學習與成長](https://ourword.ai/tw/t/learning/) — 24
 - [秦漢至魏晉](https://ourword.ai/tw/t/han-wei/) — 23
 - [財富與風險](https://ourword.ai/tw/t/wealth/) — 23
+- [識人與相處](https://ourword.ai/tw/t/people/) — 22
 - [創業與產品](https://ourword.ai/tw/t/startups/) — 22
 - [世界如何運轉](https://ourword.ai/tw/t/world/) — 22
 - [家庭與關係](https://ourword.ai/tw/t/family/) — 21
 - [中古](https://ourword.ai/tw/t/medieval/) — 21
-- [識人與相處](https://ourword.ai/tw/t/people/) — 21
 - [謀略與競爭](https://ourword.ai/tw/t/strategy/) — 21
 - [身心與生活](https://ourword.ai/tw/t/living/) — 19
 - [近世](https://ourword.ai/tw/t/early-modern/) — 18
@@ -364,6 +364,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [孟德爾 · 印出來，放著](https://ourword.ai/tw/i/mendel/on-the-record/): 孟德爾 · 印出來，放著——做的東西沒人看，先讓它被找得到。做得紮實，卻沒人理。這一篇要回答的是：沒人看的時候，該把它怎麼放著。
 - [羅伯特·K·默頓 · 假話怎麼變成真事](https://ourword.ai/tw/i/merton/self-fulfilling-prophecy/): 羅伯特·K·默頓 · 假話怎麼變成真事——懷疑會替自己造出證據。有人開始防著你，你越澄清越像心虛。這一篇要回答的是：這個圈是怎麼合上的，又只能從哪裡斷開。
 - [羅伯特·K·默頓 · 凡有的還要加給他](https://ourword.ai/tw/i/merton/matthew-effect/): 羅伯特·K·默頓 · 凡有的還要加給他——功勞按名氣分，不按出力分。活是你幹的，記住的卻是另一個名字。這一篇要回答的是：這件事多半不是有人搶，是系統按名氣發錢。
+- [約翰·密爾 · 假如明天全實現了](https://ourword.ai/tw/i/mill/all-realized/): 約翰·密爾 · 假如明天全實現了——目標放得夠遠，就不用回答到了以後高不高興。目標還在，勁沒了。這一篇要回答的是：一個從小被當成樣板培養的人，為什麼在二十歲那年，被自己問的一個問題問塌了。
+- [約翰·密爾 · 不是木石](https://ourword.ai/tw/i/mill/stock-or-stone/): 約翰·密爾 · 不是木石——心裡那股勁，不是想回來的，是被碰回來的。勁沒了，想也想不回來。這一篇要回答的是：最灰的那個冬天過去之後，密爾是怎麼發現自己心裡的東西其實沒有死的。
 - [蒙田 · 哲學就是學習死亡](https://ourword.ai/tw/i/montaigne/learning-to-die/): 蒙田 · 哲學就是學習死亡——他從馬上摔下來之後。夜裡想到死就睜著眼的人，能拿它怎麼辦。這一篇要回答的是：蒙田為什麼說要天天想死，而且他真的死過一回。
 - [蒙田 · 我知道什麼？](https://ourword.ai/tw/i/montaigne/what-do-i-know/): 蒙田 · 我知道什麼？——把自己的短處先寫出來。怕被人看穿自己其實不行，怎麼辦。這一篇要回答的是：蒙田為什麼把自己的怯懦、健忘、優柔寡斷全寫進書裡。
 - [蒙田 · 三十八歲退進塔樓](https://ourword.ai/tw/i/montaigne/the-tower/): 蒙田 · 三十八歲退進塔樓——他給自己劃了一塊地方。日子被別人的事佔滿，想給自己留一塊，怎麼做。這一篇要回答的是：蒙田三十八歲那年做了什麼，為什麼之後二十年都在那間房裡。
@@ -622,7 +624,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫檢測儀](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (241 entrys)
+## Index (242 entrys)
 
 - [BJ·福格](https://ourword.ai/tw/i/bj-fogg/): BJ·福格（2019年·斯坦福行為設計實驗室）——小到不會失敗。斯坦福行為設計實驗室創始人，研究行為如何被設計出來。他給出一個公式：行為發生需要動機、能力、提示三者同時到位。多數人失敗在只調動機——靠決心和自我激勵——而動機天然起伏，靠它維持的習慣必然崩。他的主張相反：把行為縮到小得不需要動機，然後掛在一個已有的動作後面。
 - [C.S.劉易斯](https://ourword.ai/tw/i/cs-lewis/): C.S.劉易斯（1898-1963年·英國牛津）——妻子死後幾個月的日記。作家，牛津和劍橋的教授，寫過《納尼亞傳奇》和大量勸人信仰的書。五十八歲結婚，妻子喬伊四年後因癌症去世。之後幾個月他在四本練習簿上記自己的狀態，後來用筆名出版，就是《卿卿如晤》。收他是因為「重要的人走了」那六個問題，原來靠弗蘭克爾和蘇軾在答——一個是集中營的倖存者，一個是被貶的官員
@@ -792,6 +794,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [約翰·博伊德](https://ourword.ai/tw/i/boyd/): 約翰·博伊德（美國·1927-1997）——節奏優勢。美國空軍上校，外號「四十秒博伊德」——他曾公開下戰書：任何飛行員，我從劣勢位置起飛，四十秒之內咬到你尾後，做不到賠你40美元。據說無人贏過。他一生沒當上將軍，沒出版過一本書（全部思想留在一份叫《制勝與失敗》的講稿裡），卻重塑了美國戰鬥機的設計標準（F-15、F-16、A-10都受
 - [約翰·博格](https://ourword.ai/tw/i/bogle/): 約翰·博格（美國·1929-2019）——成本。美國先鋒集團（Vanguard）創始人，1976 年推出面向普通人的第一隻指數基金，開創了指數投資這個行業。他的主張只有兩句：扣費之前，所有投資者合起來拿的就是市場的回報，扣費之後整體一定落後；既然挑不出贏家，就把整個市場買下來，把成本壓到最低，然後別動。收他是因為「讓錢生錢」那
 - [約翰·卡喬波](https://ourword.ai/tw/i/cacioppo/): 約翰·卡喬波（1951-2018·芝加哥大學）——孤獨是信號不是缺陷。社會神經科學的創立者之一，一輩子研究一件事：孤獨在身體和大腦裡到底是什麼。他做的第一件事是把定義擰緊——孤獨不是身邊沒人，是你想要的聯結和實際有的之間那道差，所以熱鬧的房間裡也可以很孤獨。定義一改，孤獨就從性格問題變成了信號，和飢餓、口渴、疼痛歸進同一類：都在提醒你去補一樣對生存
+- [約翰·密爾](https://ourword.ai/tw/i/mill/): 約翰·密爾（英國·1806—1873）——直認。約翰·斯圖爾特·密爾，1806年生於倫敦，英國哲學家、經濟學家，寫過《論自由》《功利主義》《政治經濟學原理》。他的教育全由父親詹姆斯·密爾一手包辦，據他自己說三歲開始學希臘文；在東印度公司做了三十五年，1865年當選下議院議員，在議會裡提議讓婦女和男人一樣有選舉權。二十歲那年，這
 - [約翰·戈特曼](https://ourword.ai/tw/i/gottman/): 約翰·戈特曼（1994年·華盛頓大學）——四種致命信號。心理學家，在實驗室裡錄下幾千對夫妻的對話，逐幀標記表情、語氣、心率，然後追蹤他們幾年後是否離婚。他的結論不靠理論：只看一段十五分鐘的爭吵，他判斷這對夫妻會不會分開，準確率超過九成。真正預測破裂的不是吵得兇不兇，是吵的時候有沒有出現四種特定的信號。（注意：那個「九成」是模型在自己擬
 - [約翰·洛克](https://ourword.ai/tw/i/locke/): 約翰·洛克（英國·1632—1704）——開口。約翰·洛克，1632年生於英國，哲學家，學過醫，做過沙夫茨伯裡伯爵的醫生。1689到1690年間他出版了《政府論》和《人類理解論》，前一本是現代自由主義政治思想的源頭之一，後一本開了英國經驗論的頭。1693年的《教育漫話》原是他寫給朋友談帶孩子的信，印了三百多年。收他是因為「孩子
 - [約翰·瑞迪](https://ourword.ai/tw/i/john-ratey/): 約翰·瑞迪（2008年·哈佛醫學院）——先動再想。哈佛醫學院精神科教授。他把運動重新定義了一遍：運動的首要收益不是身材，是大腦。運動會促使大腦分泌一類支持神經元生長與連接的蛋白，他稱之為「大腦的肥料」，直接影響學習效率、情緒調節和抗壓能力。他的主張是，把運動當成健身房裡的事，等於把最便宜的認知與情緒藥物放著不用。

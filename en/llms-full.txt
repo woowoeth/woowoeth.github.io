@@ -1,7 +1,7 @@
-# OurWord — 241 people and books on how the world actually works, across 2,600 years
+# OurWord — 242 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 241 entrys.
+# Full corpus, plain text. 242 entrys.
 
 ========================================================================
 ## Abraham Lincoln
@@ -3490,7 +3490,7 @@ It is never too early to reason with a child. A love of credit outlasts the fear
 Franz Kafka — Locke urged fathers to drop the stiff manner as their sons grew and to talk over the family's affairs with them. At thirty-six Kafka wrote his father a long letter about a father who never dropped it, and a son who found it harder and harder to speak in front of him. One is advice to fathers; the other reads like a reply from a house where the advice was never taken.
 
 ### Further
-Maria Montessori Donald Winnicott Thomas Gordon
+Maria Montessori Donald Winnicott Thomas Gordon John Stuart Mill
 
 ========================================================================
 ## John Maynard Keynes
@@ -3562,6 +3562,40 @@ Robert Sapolsky — Same system, two handles: Sapolsky on what keeps it switched
 
 ### Further
 Robert Sapolsky Rat Park Cal Newport The Yellow Emperor's Inner Classic Nathaniel Kleitman
+
+========================================================================
+## John Stuart Mill
+URL: https://ourword.ai/en/i/mill/
+Tags: Reading people, The industrial age, Owning it
+
+John Stuart Mill (England · 1806–1873) — Owning it. John Stuart Mill was born in London in 1806 and educated entirely by his father, James Mill; by his own account he began Greek at three.
+
+### Q: What did this one leave behind?
+John Stuart Mill was born in London in 1806 and educated entirely by his father, James Mill; by his own account he began Greek at three. He worked at the East India Company for thirty-five years and wrote On Liberty, Utilitarianism and the Principles of Political Economy. Elected to Parliament in 1865, he moved to give women the vote on the same terms as men. At twenty, the model pupil found he no longer wanted anything, and his Autobiography describes that winter in detail.
+
+### Q: What actually happened?
+In 1865 some electors asked Mill to stand for Westminster. He refused to spend money or canvass. About a week before nomination he went to a meeting made up mostly of working men. An opponent had printed a line from an old pamphlet of his on a placard: the working classes, though ashamed of lying, are yet generally liars. Was this his? He answered at once, "I did." The hall broke into applause.
+
+### The parts · They were waiting for you to dodge
+Mill's own reading: working people were used to evasion from anyone asking for their votes. A man who owned something unwelcome without hedging was, they concluded, a man they could trust. The plain admission weighed more than the sentence itself. e.g. A client points to an error in last year's quote. Start with 'we got that wrong', then say how you will fix it.
+
+### The parts · Say first what you will not answer
+He announced from the start that he would take no questions on his religious opinions, and answered everything else plainly. Drawing the line in advance meant the rest could be answered directly, and nobody thought he was hiding. e.g. At a staff Q&A, say up front that individual pay is not for this room, then answer the rest on the spot.
+
+### The parts · Own it, and they will hear their faults
+The first working man to speak afterwards, George Odger, said the working classes had no wish to be spared their faults: they wanted friends, not flatterers. Having owned his words, Mill had earned the right to keep talking. e.g. In a team review, own your part of the failure first; then your point about someone else's part will land.
+
+### Q: How do I use it today?
+Next time someone quotes back to you something harsh you once said, skip the context for the first sentence. Say 'yes, I said that', then explain why, and whether you still think it.
+
+### Lines to keep
+When people expect you to dodge, not dodging is the answer. Name what you will not answer, and the rest comes easily. Own the harsh line, and you may point out theirs.
+
+### Q: What should I read alongside?
+Shang Yang — Both faced people who did not believe them. Shang Yang set up a log at the city gate, promised a reward for moving it, and paid in full: trust bought by keeping a promise. Mill was handed his own harsh sentence in public and owned it at once: trust earned by not dodging. One gave, the other admitted.
+
+### Further
+Wei Zheng Shang Yang John Locke
 
 ========================================================================
 ## Joseph Schumpeter
@@ -6069,10 +6103,10 @@ Before you push any new rule, do one small thing that proves you deliver: a visi
 When the law is not carried out, it is those above who break it. A sage who can strengthen the state does not copy the past. Do not change the law for less than a hundredfold gain.
 
 ### Q: What should I read alongside?
-Zhang Juzheng — The same fate, opposite legacies: Shang Yang died and his system lived, Zhang Juzheng died and his was taken apart. The difference is who was left with a reason to defend it. Han Feizi — Theory and practice of the same school: Han Feizi wrote the system down, Shang Yang ran it, and both were killed by the thing they had built. Guan Zhong — Two routes to a strong state: Guan Zhong enriches the people and the state follows, Shang Yang installs the law and the wealth follows. Wu Zetian — Two people who broke a settled order: Shang Yang broke aristocratic privilege, she broke the bar on her sex, and both paid heavily for it. The Wealth of Nations — Both are designing a route to a strong state. Shang Yang binds people to the land and suppresses trade, Smith credits division and exchange. Both routes work, at wildly different prices. King Wuling of Zhao — Both rewrote a state's old rules. Shang Yang put down opposition with decrees and heavy penalties, building trust first and law second, and did not argue with opponents. Wuling walked to the opponent's door and argued to the point he cared about. Cao Can — Both took charge of a state at a new beginning. Shang Yang's first act in Qin was to overturn the laws, setting up a pole at the south gate of the capital and paying gold to whoever carried it to the north gate, so people would believe the change was real. Cao Can's first act in the capital was to change nothing, and when the emperor asked why, he asked whether the emperor measured up to the founder. One used a pole to make people believe things would change; the other used wine to make them believe nothing would.
+Zhang Juzheng — The same fate, opposite legacies: Shang Yang died and his system lived, Zhang Juzheng died and his was taken apart. The difference is who was left with a reason to defend it. Han Feizi — Theory and practice of the same school: Han Feizi wrote the system down, Shang Yang ran it, and both were killed by the thing they had built. Guan Zhong — Two routes to a strong state: Guan Zhong enriches the people and the state follows, Shang Yang installs the law and the wealth follows. Wu Zetian — Two people who broke a settled order: Shang Yang broke aristocratic privilege, she broke the bar on her sex, and both paid heavily for it. John Stuart Mill — Both faced people who did not believe them. Shang Yang set up a log at the city gate, promised a reward for moving it, and paid in full: trust bought by keeping a promise. Mill was handed his own harsh sentence in public and owned it at once: trust earned by not dodging. One gave, the other admitted. The Wealth of Nations — Both are designing a route to a strong state. Shang Yang binds people to the land and suppresses trade, Smith credits division and exchange. Both routes work, at wildly different prices. King Wuling of Zhao — Both rewrote a state's old rules. Shang Yang put down opposition with decrees and heavy penalties, building trust first and law second, and did not argue with opponents. Wuling walked to the opponent's door and argued to the point he cared about. Cao Can — Both took charge of a state at a new beginning. Shang Yang's first act in Qin was to overturn the laws, setting up a pole at the south gate of the capital and paying gold to whoever carried it to the north gate, so people would believe the change was real. Cao Can's first act in the capital was to change nothing, and when the emperor asked why, he asked whether the emperor measured up to the founder. One used a pole to make people believe things would change; the other used wine to make them believe nothing would.
 
 ### Further
-Han Feizi Zhang Juzheng Guan Zhong Cao Cao Li Shimin The Wealth of Nations Mencius Lee Kuan Yew Napoleon Bai Gui The Old Regime and the Revolution Why Nations Fail King Wuling of Zhao The Duke of Zhou Wang Anshi Wu Qi
+Han Feizi Zhang Juzheng Guan Zhong Cao Cao Li Shimin The Wealth of Nations Mencius Lee Kuan Yew Napoleon John Stuart Mill Bai Gui The Old Regime and the Revolution Why Nations Fail King Wuling of Zhao The Duke of Zhou Wang Anshi Wu Qi
 
 ========================================================================
 ## Shi Tiesheng
@@ -7932,7 +7966,7 @@ It is because you draw me out that I dare to speak. Do not nod to his face and c
 Yan Ying — Both said unwelcome things to their lords. Yan Ying went round it: the market price of crutches against shoes, and the duke cut the punishments himself. Wei Zheng said it to his face, and could, because Taizong was willing to be pushed and let him go on. Duke Wen of Jin — Duke Wen is the man whose old enemy comes knocking; Wei Zheng is the one who knocks, asked by Li Shimin about the past. The two pages look at the same meeting from either end. Fan Zhongyan — Both said no to power to its face. Wei Zheng was telling an emperor, and was kept on as a remonstrator; Fan Zhongyan was taking on a chief minister, was sent away, and had to share a court with him afterwards. One is about getting those above you to listen, the other about the day after.
 
 ### Further
-Li Shimin Yan Ying Duke Wen of Jin Xiao He Kou Zhun Liu Xiu Fan Zhongyan
+Li Shimin Yan Ying Duke Wen of Jin Xiao He Kou Zhun John Stuart Mill Liu Xiu Fan Zhongyan
 
 ========================================================================
 ## Why Nations Fail
@@ -19448,6 +19482,72 @@ For unto every one that hath shall be given, and he shall have abundance
 The extra portion is paid on reputation, not on contribution.
 The forty-first chair is not occupied by people who fell short.
 An early lead compounds; outsiders see only the final distance.
+
+========================================================================
+## John Stuart Mill · If It All Came True Tomorrow
+URL: https://ourword.ai/en/i/mill/all-realized/
+Source: John Stuart Mill, Autobiography, chapter V, 1873
+Tags: Deep read, John Stuart Mill, Put the goal far enough away and you never have to ask whether you would be glad
+
+The goal was still there; the wish for it was gone. How did one question, put to himself at twenty, bring down the life Mill had been trained for?
+
+### Q: What actually happened?
+From fifteen Mill had one object: to be a reformer of the world. He placed his happiness in something distant that could never be completed, so it could never run out. In the autumn of 1826, in a dull mood, he asked himself directly: suppose every change you are working for happened at this very instant, would you be overjoyed? An irrepressible self-consciousness distinctly answered, "No!" Everything he had built his life on gave way.
+
+### The parts · Distance can be a hiding place
+He says it plainly: happiness placed in something far off, always progressing and never finished, could not be used up. It worked for years. The price was that he never had to ask whether arriving would make him glad.
+e.g. You say things will be fine once you make director. Imagine the promotion lands tomorrow, and notice whether you feel relief or nothing.
+
+### The parts · Knowing it would please you is not being pleased
+Everyone he admired said that working for others was the surest source of happiness, and he agreed. But knowing a feeling would make him happy, he wrote, did not give him the feeling. The argument was right and nothing moved.
+e.g. You know the job matters and your family is proud of you, and you still dread Monday. Stop arguing with yourself and admit the feeling is missing.
+
+### The parts · The hardest person to tell is the one who shaped you
+He told no one. His father was the natural person to turn to, but the whole education had been his father's work. Mill saw no use in giving him the pain of a failed plan, nor any sign he could cure it.
+e.g. You followed your parents' plan all the way to a top school and now want out. Tell someone outside that plan first.
+
+### Q: How do I use it today?
+Where you are: you have followed the goal for years. It is still there, and you feel nothing for it.
+Ask first: if it came true tomorrow, would I be glad? If not, what has really been carrying me?
+Where it goes wrong: this is not permission to drop a goal the moment it feels flat. Mill went on writing and later sat in Parliament for his causes; he simply stopped resting all his happiness on one end. The question is a mirror, not an exit.
+
+### Lines to keep
+Would this be a great joy and happiness to you?
+A well-equipped ship and a rudder, but no sail.
+The whole foundation on which my life was constructed fell down.
+
+========================================================================
+## John Stuart Mill · Not a Stock or a Stone
+URL: https://ourword.ai/en/i/mill/stock-or-stone/
+Source: John Stuart Mill, Autobiography, chapter V, 1873
+Tags: Deep read, John Stuart Mill, The feeling does not come back by thinking; something has to touch it
+
+You cannot think your way back into feeling. After the worst winter of his life, how did Mill find out that what he thought was dead was still there?
+
+### Q: What actually happened?
+Through the winter of 1826 Mill kept working, by the mere force of habit. His favourite books gave him nothing; he read all of Byron to see if anything stirred, and felt worse. Within six months he was reading Marmontel's memoirs by chance and reached the passage where the father dies and the boy makes his family feel he will be everything to them. A vivid conception of the scene and its feelings came over me, and I was moved to tears. The weight began to lift.
+
+### The parts · Keep going before you understand
+That winter he did not stop. He even wrote and gave speeches at his debating society, and later remembered almost none of it. Trying to analyse his way out only made things look more hopeless. Sometimes the task is just to keep the days running.
+e.g. In the months after a breakup, eat, go to work, and do not demand an explanation of yourself first.
+
+### The parts · Do not soak in something as grey as you
+At his lowest he read Byron, hoping a poet of strong passions would wake something. Byron's mood was too like his own, and it made things worse. What helped later was Wordsworth, poems about the feeling of quietly watching hills and fields.
+e.g. When you are low, stop scrolling the bleakest posts and looping the saddest song. Try something that settles you.
+
+### The parts · One tear is enough evidence
+What turned him was not an argument but a scene from someone else's family. Crying proved the feeling was not dead. Afterwards sunshine, sky, books and conversation gave him pleasure again: not intense, but enough for cheerfulness.
+e.g. After a long numb stretch, an old song catches in your throat. Do not shut it down. It means you are still there.
+
+### Q: How do I use it today?
+Where you are: nothing moves you, and the harder you try to work out why, the further down you go.
+Ask first: which ordinary tasks can I still keep doing? Has anything touched me lately, even for a moment?
+Where it goes wrong: this does not mean low moods lift if you just wait. Mill wrote that he doubted he could bear it beyond a year. If it lasts and daily life is slipping, see a doctor; do not wait for a tear.
+
+### Lines to keep
+I was not a stock or a stone.
+From this moment my burden grew lighter.
+Byron was exactly what did not suit my condition.
 
 ========================================================================
 ## Montaigne · To philosophise is to learn to die

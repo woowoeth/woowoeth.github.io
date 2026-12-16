@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>OurWord — 241 people and books on how the world actually works, across 2,600 years</title>
+    <title>OurWord — 242 people and books on how the world actually works, across 2,600 years</title>
     <link>https://ourword.ai/</link>
     <atom:link href="https://ourword.ai/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 241 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.</description>
+    <description>A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 242 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 +0800</lastBuildDate>
 <!-- chapters:begin -->
     <item><title>阿德勒 · 课题分离</title><link>https://ourword.ai/i/adler/separation-of-tasks/</link><guid isPermaLink="true">https://ourword.ai/i/adler/separation-of-tasks/</guid><description>阿德勒 · 课题分离——先分清这是谁的事。人际关系的痛苦大半来自越界。这一篇要回答的是：边界到底画在哪。</description><pubDate>Tue, 01 Sep 2026 08:00:00 +0800</pubDate></item>
     <item><title>阿德勒 · 不是因为，是为了</title><link>https://ourword.ai/i/adler/teleology/</link><guid isPermaLink="true">https://ourword.ai/i/adler/teleology/</guid><description>阿德勒 · 不是因为，是为了——把原因换成目的。弗洛伊德问你经历过什么，阿德勒问你想用它做什么。这一篇要回答的是：这个换问法为什么能解冻。</description><pubDate>Sun, 30 Aug 2026 08:00:00 +0800</pubDate></item>
@@ -328,6 +328,8 @@
     <item><title>孟德尔 · 印出来，放着</title><link>https://ourword.ai/i/mendel/on-the-record/</link><guid isPermaLink="true">https://ourword.ai/i/mendel/on-the-record/</guid><description>孟德尔 · 印出来，放着——做的东西没人看，先让它被找得到。做得扎实，却没人理。这一篇要回答的是：没人看的时候，该把它怎么放着。</description><pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate></item>
     <item><title>罗伯特·K·默顿 · 假话怎么变成真事</title><link>https://ourword.ai/i/merton/self-fulfilling-prophecy/</link><guid isPermaLink="true">https://ourword.ai/i/merton/self-fulfilling-prophecy/</guid><description>罗伯特·K·默顿 · 假话怎么变成真事——怀疑会替自己造出证据。有人开始防着你，你越澄清越像心虚。这一篇要回答的是：这个圈是怎么合上的，又只能从哪里断开。</description><pubDate>Wed, 16 Sep 2026 08:00:00 +0800</pubDate></item>
     <item><title>罗伯特·K·默顿 · 凡有的还要加给他</title><link>https://ourword.ai/i/merton/matthew-effect/</link><guid isPermaLink="true">https://ourword.ai/i/merton/matthew-effect/</guid><description>罗伯特·K·默顿 · 凡有的还要加给他——功劳按名气分，不按出力分。活是你干的，记住的却是另一个名字。这一篇要回答的是：这件事多半不是有人抢，是系统按名气发钱。</description><pubDate>Wed, 16 Sep 2026 08:00:00 +0800</pubDate></item>
+    <item><title>约翰·密尔 · 假如明天全实现了</title><link>https://ourword.ai/i/mill/all-realized/</link><guid isPermaLink="true">https://ourword.ai/i/mill/all-realized/</guid><description>约翰·密尔 · 假如明天全实现了——目标放得够远，就不用回答到了以后高不高兴。目标还在，劲没了。这一篇要回答的是：一个从小被当成样板培养的人，为什么在二十岁那年，被自己问的一个问题问塌了。</description><pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate></item>
+    <item><title>约翰·密尔 · 不是木石</title><link>https://ourword.ai/i/mill/stock-or-stone/</link><guid isPermaLink="true">https://ourword.ai/i/mill/stock-or-stone/</guid><description>约翰·密尔 · 不是木石——心里那股劲，不是想回来的，是被碰回来的。劲没了，想也想不回来。这一篇要回答的是：最灰的那个冬天过去之后，密尔是怎么发现自己心里的东西其实没有死的。</description><pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate></item>
     <item><title>蒙田 · 哲学就是学习死亡</title><link>https://ourword.ai/i/montaigne/learning-to-die/</link><guid isPermaLink="true">https://ourword.ai/i/montaigne/learning-to-die/</guid><description>蒙田 · 哲学就是学习死亡——他从马上摔下来之后。夜里想到死就睁着眼的人，能拿它怎么办。这一篇要回答的是：蒙田为什么说要天天想死，而且他真的死过一回。</description><pubDate>Wed, 02 Sep 2026 08:00:00 +0800</pubDate></item>
     <item><title>蒙田 · 我知道什么？</title><link>https://ourword.ai/i/montaigne/what-do-i-know/</link><guid isPermaLink="true">https://ourword.ai/i/montaigne/what-do-i-know/</guid><description>蒙田 · 我知道什么？——把自己的短处先写出来。怕被人看穿自己其实不行，怎么办。这一篇要回答的是：蒙田为什么把自己的怯懦、健忘、优柔寡断全写进书里。</description><pubDate>Wed, 02 Sep 2026 08:00:00 +0800</pubDate></item>
     <item><title>蒙田 · 三十八岁退进塔楼</title><link>https://ourword.ai/i/montaigne/the-tower/</link><guid isPermaLink="true">https://ourword.ai/i/montaigne/the-tower/</guid><description>蒙田 · 三十八岁退进塔楼——他给自己划了一块地方。日子被别人的事占满，想给自己留一块，怎么做。这一篇要回答的是：蒙田三十八岁那年做了什么，为什么之后二十年都在那间房里。</description><pubDate>Wed, 02 Sep 2026 08:00:00 +0800</pubDate></item>

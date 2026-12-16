@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 241 people and books on how the world actually works, across 2,600 years
+> 242 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 241 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 242 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 241 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 242 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -18,7 +18,7 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 
 ## Topics
 
-- [工业时代](https://ourword.ai/t/industrial-age/) — 77
+- [工业时代](https://ourword.ai/t/industrial-age/) — 78
 - [现代](https://ourword.ai/t/modern/) — 63
 - [权力与组织](https://ourword.ai/t/power/) — 41
 - [先秦与古典时代](https://ourword.ai/t/classical-era/) — 39
@@ -26,11 +26,11 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [学习与成长](https://ourword.ai/t/learning/) — 24
 - [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 23
 - [财富与风险](https://ourword.ai/t/wealth/) — 23
+- [识人与相处](https://ourword.ai/t/people/) — 22
 - [创业与产品](https://ourword.ai/t/startups/) — 22
 - [世界如何运转](https://ourword.ai/t/world/) — 22
 - [家庭与关系](https://ourword.ai/t/family/) — 21
 - [中古](https://ourword.ai/t/medieval/) — 21
-- [识人与相处](https://ourword.ai/t/people/) — 21
 - [谋略与竞争](https://ourword.ai/t/strategy/) — 21
 - [身心与生活](https://ourword.ai/t/living/) — 19
 - [近世](https://ourword.ai/t/early-modern/) — 18
@@ -364,6 +364,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [孟德尔 · 印出来，放着](https://ourword.ai/i/mendel/on-the-record/): 孟德尔 · 印出来，放着——做的东西没人看，先让它被找得到。做得扎实，却没人理。这一篇要回答的是：没人看的时候，该把它怎么放着。
 - [罗伯特·K·默顿 · 假话怎么变成真事](https://ourword.ai/i/merton/self-fulfilling-prophecy/): 罗伯特·K·默顿 · 假话怎么变成真事——怀疑会替自己造出证据。有人开始防着你，你越澄清越像心虚。这一篇要回答的是：这个圈是怎么合上的，又只能从哪里断开。
 - [罗伯特·K·默顿 · 凡有的还要加给他](https://ourword.ai/i/merton/matthew-effect/): 罗伯特·K·默顿 · 凡有的还要加给他——功劳按名气分，不按出力分。活是你干的，记住的却是另一个名字。这一篇要回答的是：这件事多半不是有人抢，是系统按名气发钱。
+- [约翰·密尔 · 假如明天全实现了](https://ourword.ai/i/mill/all-realized/): 约翰·密尔 · 假如明天全实现了——目标放得够远，就不用回答到了以后高不高兴。目标还在，劲没了。这一篇要回答的是：一个从小被当成样板培养的人，为什么在二十岁那年，被自己问的一个问题问塌了。
+- [约翰·密尔 · 不是木石](https://ourword.ai/i/mill/stock-or-stone/): 约翰·密尔 · 不是木石——心里那股劲，不是想回来的，是被碰回来的。劲没了，想也想不回来。这一篇要回答的是：最灰的那个冬天过去之后，密尔是怎么发现自己心里的东西其实没有死的。
 - [蒙田 · 哲学就是学习死亡](https://ourword.ai/i/montaigne/learning-to-die/): 蒙田 · 哲学就是学习死亡——他从马上摔下来之后。夜里想到死就睁着眼的人，能拿它怎么办。这一篇要回答的是：蒙田为什么说要天天想死，而且他真的死过一回。
 - [蒙田 · 我知道什么？](https://ourword.ai/i/montaigne/what-do-i-know/): 蒙田 · 我知道什么？——把自己的短处先写出来。怕被人看穿自己其实不行，怎么办。这一篇要回答的是：蒙田为什么把自己的怯懦、健忘、优柔寡断全写进书里。
 - [蒙田 · 三十八岁退进塔楼](https://ourword.ai/i/montaigne/the-tower/): 蒙田 · 三十八岁退进塔楼——他给自己划了一块地方。日子被别人的事占满，想给自己留一块，怎么做。这一篇要回答的是：蒙田三十八岁那年做了什么，为什么之后二十年都在那间房里。
@@ -622,7 +624,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (241 entrys)
+## Index (242 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -792,6 +794,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [约翰·博伊德](https://ourword.ai/i/boyd/): 约翰·博伊德（美国·1927-1997）——节奏优势。美国空军上校，外号「四十秒博伊德」——他曾公开下战书：任何飞行员，我从劣势位置起飞，四十秒之内咬到你尾后，做不到赔你40美元。据说无人赢过。他一生没当上将军，没出版过一本书（全部思想留在一份叫《制胜与失败》的讲稿里），却重塑了美国战斗机的设计标准（F-15、F-16、A-10都受
 - [约翰·博格](https://ourword.ai/i/bogle/): 约翰·博格（美国·1929-2019）——成本。美国先锋集团（Vanguard）创始人，1976 年推出面向普通人的第一只指数基金，开创了指数投资这个行业。他的主张只有两句：扣费之前，所有投资者合起来拿的就是市场的回报，扣费之后整体一定落后；既然挑不出赢家，就把整个市场买下来，把成本压到最低，然后别动。收他是因为「让钱生钱」那
 - [约翰·卡乔波](https://ourword.ai/i/cacioppo/): 约翰·卡乔波（1951-2018·芝加哥大学）——孤独是信号不是缺陷。社会神经科学的创立者之一，一辈子研究一件事：孤独在身体和大脑里到底是什么。他做的第一件事是把定义拧紧——孤独不是身边没人，是你想要的联结和实际有的之间那道差，所以热闹的房间里也可以很孤独。定义一改，孤独就从性格问题变成了信号，和饥饿、口渴、疼痛归进同一类：都在提醒你去补一样对生存
+- [约翰·密尔](https://ourword.ai/i/mill/): 约翰·密尔（英国·1806—1873）——直认。约翰·斯图尔特·密尔，1806年生于伦敦，英国哲学家、经济学家，写过《论自由》《功利主义》《政治经济学原理》。他的教育全由父亲詹姆斯·密尔一手包办，据他自己说三岁开始学希腊文；在东印度公司做了三十五年，1865年当选下议院议员，在议会里提议让妇女和男人一样有选举权。二十岁那年，这
 - [约翰·戈特曼](https://ourword.ai/i/gottman/): 约翰·戈特曼（1994年·华盛顿大学）——四种致命信号。心理学家，在实验室里录下几千对夫妻的对话，逐帧标记表情、语气、心率，然后追踪他们几年后是否离婚。他的结论不靠理论：只看一段十五分钟的争吵，他判断这对夫妻会不会分开，准确率超过九成。真正预测破裂的不是吵得凶不凶，是吵的时候有没有出现四种特定的信号。（注意：那个「九成」是模型在自己拟
 - [约翰·洛克](https://ourword.ai/i/locke/): 约翰·洛克（英国·1632—1704）——开口。约翰·洛克，1632年生于英国，哲学家，学过医，做过沙夫茨伯里伯爵的医生。1689到1690年间他出版了《政府论》和《人类理解论》，前一本是现代自由主义政治思想的源头之一，后一本开了英国经验论的头。1693年的《教育漫话》原是他写给朋友谈带孩子的信，印了三百多年。收他是因为「孩子
 - [约翰·瑞迪](https://ourword.ai/i/john-ratey/): 约翰·瑞迪（2008年·哈佛医学院）——先动再想。哈佛医学院精神科教授。他把运动重新定义了一遍：运动的首要收益不是身材，是大脑。运动会促使大脑分泌一类支持神经元生长与连接的蛋白，他称之为「大脑的肥料」，直接影响学习效率、情绪调节和抗压能力。他的主张是，把运动当成健身房里的事，等于把最便宜的认知与情绪药物放着不用。

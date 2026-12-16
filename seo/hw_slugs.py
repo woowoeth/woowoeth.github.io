@@ -46,6 +46,7 @@ SLUGS = {
     "赵匡胤": "zhao-kuangyin",
     "弗洛伊德": "freud",
     "寇准": "kou-zhun",
+    "约翰·密尔": "mill",
     "熊彼特": "schumpeter",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",

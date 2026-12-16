@@ -99,6 +99,7 @@ NAMES = {
     "zhao-kuangyin": ("Zhao Kuangyin", "Power and organisation"),
     "freud": ("Sigmund Freud", "Mind and feeling"),
     "kou-zhun": ("Kou Zhun", "Power and organisation"),
+    "mill": ("John Stuart Mill", "Reading people"),
     "feng-yi": ("Feng Yi", "Reading people"),
     "analects": ("The Analects", "Reading people"),
     "art-of-worldly-wisdom": ("The Art of Worldly Wisdom", "Reading people"),

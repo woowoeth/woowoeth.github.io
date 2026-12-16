@@ -901,4 +901,10 @@ QUOTE_ASKS = {
         "要的拿不到了，剩下那条线我还守吗？",
     "kou-zhun/the-last-stake":
         "事办成了，却被说成我拿他去赌。",
+
+    # 约翰·密尔
+    "mill/all-realized":
+        "要是全实现了，我好像也不会高兴。",
+    "mill/stock-or-stone":
+        "越想把自己想通，就越提不起劲。",
 }
