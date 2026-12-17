@@ -252,6 +252,10 @@ SCENES = [
      [("lynch", "tenbagger-at-the-mall"), ("thinking-fast-and-slow", "loss-aversion")]),
     ("别人都说好，我就该跟吗？",
      [("lynch", "tenbagger-at-the-mall"), ("bai-gui", "take-what-others-drop")]),
+    ("我今天买得起，以后下得来吗。",
+     [("sima-guang", "step-down")]),
+    ("我这点花销，孩子会当成平常。",
+     [("sima-guang", "what-they-copy")]),
 ]),
 ("怕错过", "钱的事", [
     ("这趟不上，是不是就没了？",
@@ -1472,6 +1476,8 @@ SCENES = [
      [("murakami", "focus-and-endurance"), ("bj-fogg", "tiny-habits")]),
     ("我总跟自己说，就这一次不算。",
      [("william-james", "no-exceptions")]),
+    ("升了一档，我就退不回来了。",
+     [("sima-guang", "step-down")]),
 ]),
 ("长期紧绷", "身体与精力", [
     ("我好像很久没真正松下来了。",

@@ -1,7 +1,7 @@
-# OurWord — 242 people and books on how the world actually works, across 2,600 years
+# OurWord — 243 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 242 entrys.
+# Full corpus, plain text. 243 entrys.
 
 ========================================================================
 ## Abraham Lincoln
@@ -2833,7 +2833,7 @@ To do less, first write the costs down. A price is the days you will pay with. B
 Montaigne — Montaigne retired to his tower on income from the family estate and used the time to read and think. Thoreau went to the pond on a number he had worked out himself. One could afford to step back; the other first checked whether he could.
 
 ### Further
-Zhuangzi Montaigne Warren Buffett Leo Tolstoy Bertrand Russell
+Zhuangzi Montaigne Warren Buffett Sima Guang Leo Tolstoy Bertrand Russell
 
 ========================================================================
 ## Henry Ford
@@ -3888,7 +3888,7 @@ Advice that is not spelled out has to be looked up. Do not let a line you did no
 Zhang Liang — Both did something that saved their dynasty, and afterwards behaved in opposite ways. Offered his pick of thirty thousand households, Zhang Liang asked only for the small town where he had first met the emperor, and later said he wanted to leave worldly affairs. Kou Zhun was rather proud of Chanyuan, and one word from a rival, 'gamble', was enough to cool the emperor on him. One made his credit small; the other wore it.
 
 ### Further
-Wei Zheng Fan Zhongyan Zhang Liang
+Wei Zheng Fan Zhongyan Zhang Liang Sima Guang
 
 ========================================================================
 ## Kristin Neff
@@ -6211,6 +6211,40 @@ Alfred Adler — Both asked why a person keeps doing the same thing. Freud looke
 Carl Jung Alfred Adler John Gottman
 
 ========================================================================
+## Sima Guang
+URL: https://ourword.ai/en/i/sima-guang/
+Tags: Money and risk, Medieval, The way back
+
+Sima Guang (Northern Song · 1019–1086) — The way back. Sima Guang (1019–1086), courtesy name Junshi, was a chancellor of the Northern Song, with a biography in the History of Song.
+
+### Q: What did this one leave behind?
+Sima Guang (1019–1086), courtesy name Junshi, was a chancellor of the Northern Song, with a biography in the History of Song. For nineteen years he directed the Comprehensive Mirror; that book has its own entry here, on talent and virtue and on what a history should keep. This one leaves the book alone. It takes the letter he wrote to his son Sima Kang: a standard, once raised, is hard to step back down from, and spending that merit has covered becomes the next generation's ordinary day.
+
+### Q: What actually happened?
+At twenty he passed the jinshi examination. At the banquet for the new graduates everyone wore the flowers; he did not. A classmate said the flowers were the emperor's gift and could not be refused, so he put on one. Years later, writing to his son, he set that evening first: clothes were for keeping off the cold, food for filling the stomach. He would not dress in deliberate rags to buy a name for austerity. He was only following his own bent.
+
+### The parts · One flower, not the whole table
+He left the flower off not to show the room how plain he was. When they invoked the emperor's gift he put on a single flower, took the part he could not refuse, and did not take the rest of the display with it. e.g. Accept the one obligatory toast at a client dinner, and skip the round of bottles that is only custom.
+
+### The parts · A gift and a fashion are different pressures
+The emperor's flower was one concrete gift he could not decline. Everyone wearing flowers was fashion. He bent for the first, once, and by one flower. He did not follow the second. e.g. Wear the badge the office requires on the day of the visit. Do not rebuild your wardrobe because the office wears it.
+
+### The parts · Austerity can be a sign too
+He adds that he would not dress in dirt and rags to purchase a reputation. Living plainly, if it is done for an audience, is the same fault as living high. Only the sign has changed. e.g. Refusing every shared lunch so people will notice you are frugal is still spending attention on being seen.
+
+### Q: How do I use it today?
+Next time you want to refuse a cost everyone around you is paying, split it in two: the part you cannot decline, and the part that exists only because everyone does it. Take the smallest share of the first. Leave the rest, and do not dress the refusal up as a display.
+
+### Lines to keep
+Take the smallest share of what you cannot refuse. Do not follow the spending, or perform the poverty. A gift you cannot decline is not the same as a fashion.
+
+### Q: What should I read alongside?
+Thorstein Veblen — Veblen asks whether you would still buy the thing if nobody could see it: the test is other people's eyes. Sima Guang asks whether the household could step back down if the income stopped: the test is the floor under your own house. One measures the gaze, the other the way back.
+
+### Further
+Thorstein Veblen Kou Zhun Henry David Thoreau The Comprehensive Mirror
+
+========================================================================
 ## Sima Qian
 URL: https://ourword.ai/en/i/sima-qian/
 Tags: Mind and feeling, Qin, Han and the Six Dynasties, Disgraced, and finished the book
@@ -7093,7 +7127,7 @@ Good faith is the ruler's greatest treasure. No duty of a ruler is greater than 
 Records of the Grand Historian — The two histories that complete each other: the Records puts people at the centre, the Mirror puts power at the centre, and you need both. The Innovator's Dilemma — Structural failure, ancient and modern: the Mirror on why regimes rot, the Dilemma on why good companies lose. The underlying pattern is the same.
 
 ### Further
-Records of the Grand Historian Sima Qian Cao Cao Zhuge Liang Li Bi Li Shimin Wu Zetian The Old Regime and the Revolution Sapiens
+Records of the Grand Historian Sima Qian Cao Cao Zhuge Liang Li Bi Li Shimin Wu Zetian Sima Guang The Old Regime and the Revolution Sapiens
 
 ========================================================================
 ## The Crowd
@@ -7608,10 +7642,10 @@ Take your three largest recent purchases and write one line after each: bought t
 Esteem is given to what can be seen. The neighbour shows and you follow. Making money and making things are different jobs.
 
 ### Q: What should I read alongside?
-The Wealth of Nations — Both are about buying and selling. Smith has people trading from self-interest, with price as a signal; Veblen adds a kind of trade where the buyer uses the goods to say something about himself, and the price goes home with the goods. Robert K. Merton — Both ask who people measure themselves against. Merton gives the reference group; Veblen notices that most people use the rung just above them, so the yardstick moves up as they do. Henry Ford — Veblen saw people want a thing more because it is expensive, so the price itself is the reason to buy. Ford bet on the other end: make the car cheap enough for ordinary families and so many will buy that the costs come down. One explains why the rich buy dear; the other how to let everyone else buy at all.
+The Wealth of Nations — Both are about buying and selling. Smith has people trading from self-interest, with price as a signal; Veblen adds a kind of trade where the buyer uses the goods to say something about himself, and the price goes home with the goods. Robert K. Merton — Both ask who people measure themselves against. Merton gives the reference group; Veblen notices that most people use the rung just above them, so the yardstick moves up as they do. Sima Guang — Veblen asks whether you would still buy the thing if nobody could see it: the test is other people's eyes. Sima Guang asks whether the household could step back down if the income stopped: the test is the floor under your own house. One measures the gaze, the other the way back. Henry Ford — Veblen saw people want a thing more because it is expensive, so the price itself is the reason to buy. Ford bet on the other end: make the car cheap enough for ordinary families and so many will buy that the costs come down. One explains why the rich buy dear; the other how to let everyone else buy at all.
 
 ### Further
-The Wealth of Nations John Maynard Keynes Robert K. Merton Albert O. Hirschman David Ricardo
+The Wealth of Nations John Maynard Keynes Robert K. Merton Albert O. Hirschman Sima Guang David Ricardo
 
 ========================================================================
 ## Thucydides
@@ -22565,6 +22599,72 @@ Where it goes wrong: reading it as 'forgive and prop up family whatever they do'
 Money and a title, yes. The knife, no.
 No hidden anger, no grudge, and no power.
 Kindness that someone else pays for is not kindness.
+
+========================================================================
+## Sima Guang · Hard to Step Back Down
+URL: https://ourword.ai/en/i/sima-guang/step-down/
+Source: Sima Guang, letter to his son, quoting Zhang Zhibai
+Tags: Deep read, Sima Guang, Before you raise the household, ask whether it can live back down
+
+You can afford it today. That is not the question. Why did a Song chancellor keep a clerk's household after the salary arrived?
+
+### Q: What actually happened?
+Zhang Zhibai, called Wenjie in the letter, was chancellor and still lived as a clerk at Heyang. A relative warned him that the salary was large, and that people would call the plainness a show, the old jibe at Gongsun Hong and his cloth quilt. Spend a little; go along. Zhang answered that silk and good food were easy on this salary. A salary does not last, and neither does the man. Once the family has learnt the higher life, it cannot step straight back down. Let office and retirement, life and death, all be one day. Sima Guang set this in the letter to his son.
+
+### The parts · Affording it only clears today
+Zhang said it plainly: on that salary, silk and delicacies were easy. What stopped him was not a tight purse. Once that life became ordinary, the day the income stopped there was no way back. Affording it only clears today.
+e.g. The bonus lands and you want a flat at twice the rent. Price the year with no bonus before you sign.
+
+### The parts · The advice was to stop the gossip
+The relative cited Gongsun Hong, a Han chancellor mocked for a cloth quilt, as if plainness were an act. They wanted a little more spending so the gossip would stop. Zhang did not try to prove he was poor. He asked whether the house could live this way once the post ended.
+e.g. A colleague says you dress below your rank. Ask whether that pulls you into his level of spending.
+
+### The parts · Four days, one standard
+He named four days: in office, out of office, alive, and gone, and wanted them to look the same. The day you set the standard is not the day the salary is fattest. What you can live today has to be what you can still live later.
+e.g. Pick a monthly number the household could keep if income were cut in half, and do not raise it for three months after a pay rise.
+
+### Q: How do I use it today?
+Where you are: you can afford the thing, and people around you think a person on your income ought to live a step higher.
+Ask first: if this income were gone next year, could the household live back down to where it is now?
+Where it goes wrong: this is not a call to stay poor, or to make poverty into something other people are meant to see. In the same letter he says he would not dress in deliberate rags to buy a name for austerity. Hold the level you can step back down from.
+
+### Lines to keep
+A full purse is no reason to raise the floor.
+Spending added to stop gossip is the hardest to cut.
+Set the line on the day the income stops.
+
+========================================================================
+## Sima Guang · What the Children Copy
+URL: https://ourword.ai/en/i/sima-guang/what-they-copy/
+Source: Sima Guang, letter to his son
+Tags: Deep read, Sima Guang, The spending your success excuses becomes the household's ordinary
+
+Children copy the spending, not the merit that excused it. Why was Kou Zhun's luxury let pass, and why were his descendants the ones left poor?
+
+### Q: What actually happened?
+Near the end of the letter to his son, Sima Guang comes to Kou Zhun, of his own dynasty. Kou's luxury, he writes, stood first in that age, and because his achievements were so great, nobody blamed him for it. The sons and grandsons learnt the household's ways, and most of them are now poor. He tells his son to live the lesson first, then teach it on: what passes down is how the elders spent, not what they achieved. The pardon stayed with the man. What the house saw every day was the spending.
+
+### The parts · What was forgiven was the merit
+The letter is explicit. Nobody blamed Kou Zhun, because his achievements were large. The spending was not judged right. It was covered. What covers one man does not cover the people after him who lack that merit.
+e.g. You win the quarter and talk about a new car as money you earned. The household remembers that a new car is possible.
+
+### The parts · Eyes learn what they can see
+What the children learnt was the household style, not the feat that earned the pardon. Meals, clothes and guests are there to be seen. Why their father was forgiven, they were not there for, and they cannot learn it.
+e.g. One client dinner costs a colleague a month's pay, and you call it business. The next generation will host at that number.
+
+### The parts · An exception becomes the rule
+You did something hard and decided this purchase was not too much. The people at home did not see how hard it was. They saw that the purchase was allowed. Next time they will spend it without the achievement.
+e.g. Before a one-time luxury, ask whether the house will treat it as the new ordinary when you are not in the room.
+
+### Q: How do I use it today?
+Where you are: you have just pulled something off, and you want to spend on the household, because with this achievement the amount does not seem like much.
+Ask first: could someone without this achievement live at this rate?
+Where it goes wrong: this does not say a success may not improve how you live, and it does not shrink Kou Zhun's achievements. The letter does not blame the merit. It says the merit covered the spending, and the spending became the household's ordinary day. Improve it if you must. Do not let "I have earned this" become a reason the next generation can spend without earning it.
+
+### Lines to keep
+Merit can quiet the room. It cannot pay the heirs.
+Children see the spending, not why you had earned it.
+One treat for a success becomes the ordinary day.
 
 ========================================================================
 ## Sima Qian · Why he did not kill himself

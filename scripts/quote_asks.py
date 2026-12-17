@@ -907,4 +907,10 @@ QUOTE_ASKS = {
         "要是全实现了，我好像也不会高兴。",
     "mill/stock-or-stone":
         "越想把自己想通，就越提不起劲。",
+
+    # 司马光
+    "sima-guang/step-down":
+        "我今天买得起，以后下得来吗。",
+    "sima-guang/what-they-copy":
+        "我这点花销，孩子会当成平常。",
 }

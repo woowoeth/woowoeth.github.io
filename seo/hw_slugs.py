@@ -47,6 +47,7 @@ SLUGS = {
     "弗洛伊德": "freud",
     "寇准": "kou-zhun",
     "约翰·密尔": "mill",
+    "司马光": "sima-guang",
     "熊彼特": "schumpeter",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",

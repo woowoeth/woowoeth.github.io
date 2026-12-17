@@ -1,9 +1,9 @@
 # OurWord (OurWord)
 
-> 242 people and books on how the world actually works, across 2,600 years
+> 243 people and books on how the world actually works, across 2,600 years
 > See how people before you handled it.
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 242 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 243 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
 ## Read it
 
@@ -24,14 +24,14 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [Mind and feeling](https://ourword.ai/en/t/mind-and-feeling/) — 26
 - [Learning and growth](https://ourword.ai/en/t/learning-and-growth/) — 25
 - [How the world works](https://ourword.ai/en/t/how-the-world-works/) — 23
-- [Money and risk](https://ourword.ai/en/t/money-and-risk/) — 22
+- [Money and risk](https://ourword.ai/en/t/money-and-risk/) — 23
 - [Reading people](https://ourword.ai/en/t/reading-people/) — 22
 - [Starting and building](https://ourword.ai/en/t/starting-and-building/) — 22
 - [Family and relationships](https://ourword.ai/en/t/family-and-relationships/) — 21
 - [Strategy and competition](https://ourword.ai/en/t/strategy-and-competition/) — 21
 - [Body and daily life](https://ourword.ai/en/t/body-and-daily-life/) — 19
+- [Medieval](https://ourword.ai/en/t/medieval/) — 19
 - [Early modern](https://ourword.ai/en/t/early-modern/) — 18
-- [Medieval](https://ourword.ai/en/t/medieval/) — 18
 
 <!-- chapters:begin -->
 ## Deep reads
@@ -451,6 +451,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [Shi Tiesheng · Death Is a Festival That Will Certainly Arrive](https://ourword.ai/en/i/shi-tiesheng/death-is-not-urgent/): Shi Tiesheng · Death Is a Festival That Will Certainly Arrive — Nothing to hurry toward. For people who lie awake until dawn thinking about dying. Why Shi Tiesheng called death a festival, and what that did for him.
 - [Shun · Out of reach, never out of call](https://ourword.ai/en/i/shun/never-caught/): Shun · Out of reach, never out of call — Step away from the harm without walking away from the people. His whole household wanted him dead. Between giving in and cutting them off, is there a third way to stand?
 - [Shun · Wealth, but no power](https://ourword.ai/en/i/shun/rich-not-ruling/): Shun · Wealth, but no power — Give family everything except the hand that can hurt others. His brother tried to kill him more than once. Help a relative who wronged you, and how far?
+- [Sima Guang · Hard to Step Back Down](https://ourword.ai/en/i/sima-guang/step-down/): Sima Guang · Hard to Step Back Down — Before you raise the household, ask whether it can live back down. You can afford it today. That is not the question. Why did a Song chancellor keep a clerk's household after the salary arrived?
+- [Sima Guang · What the Children Copy](https://ourword.ai/en/i/sima-guang/what-they-copy/): Sima Guang · What the Children Copy — The spending your success excuses becomes the household's ordinary. Children copy the spending, not the merit that excused it. Why was Kou Zhun's luxury let pass, and why were his descendants the ones left poor?
 - [Sima Qian · Why he did not kill himself](https://ourword.ai/en/i/sima-qian/letter-to-ren-an/): Sima Qian · Why he did not kill himself — The letter to Ren An. The convention was clear and he broke it. Years later he wrote one man a letter explaining exactly why.
 - [Sima Qian · Those books were all written at the worst time](https://ourword.ai/en/i/sima-qian/written-in-adversity/): Sima Qian · Those books were all written at the worst time — King Wen was in captivity when he expanded the Changes. One paragraph of the letter is almost entirely a list of names. What the names have in common is not talent.
 - [Sima Qian · Staying alive takes one unfinished thing](https://ourword.ai/en/i/sima-qian/one-thing-to-finish/): Sima Qian · Staying alive takes one unfinished thing — To complete the words of one school. The task he set himself was absurdly large. That size is doing work, and so is the fact that he did not choose it.
@@ -618,7 +620,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [AI Bubble Monitor](https://ourword.ai/ai/)
 - [Zouni](https://ourword.ai/zouni/)
 
-## Index (242 entrys)
+## Index (243 entrys)
 
 - [Abraham Lincoln](https://ourword.ai/en/i/lincoln/): Abraham Lincoln (United States · 1809–1865) — Command. Born in a log cabin in Kentucky in 1809, he taught himself enough law to practise it and became the sixteenth President of the United States in…
 - [Albert Einstein](https://ourword.ai/en/i/einstein/): Albert Einstein (Germany · 1879–1955) — Imagination. The physicist, and the father of relativity — but the legacy that travels furthest is not a formula, it is a way of working.
@@ -791,6 +793,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [Shi Tiesheng](https://ourword.ai/en/i/shi-tiesheng/): Shi Tiesheng (1951–2010 · Beijing) — Illness is the job, writing the sideline. A writer. His legs stopped working at twenty-one, and for fifteen years after that he wheeled himself almost daily to…
 - [Shun](https://ourword.ai/en/i/shun/): Shun (Legendary age · Records of the Grand Historian) — Family. Shun, one of the legendary Five Emperors. Yao passed the realm to him and he passed it to Yu, and 'Yao and Shun' became the Chinese…
 - [Sigmund Freud](https://ourword.ai/en/i/freud/): Sigmund Freud (Austria · 1856–1939) — Free association. Born in Moravia in 1856, he practised medicine in Vienna for half a century and founded psychoanalysis: let the patient say whatever comes to…
+- [Sima Guang](https://ourword.ai/en/i/sima-guang/): Sima Guang (Northern Song · 1019–1086) — The way back. Sima Guang (1019–1086), courtesy name Junshi, was a chancellor of the Northern Song, with a biography in the History of Song.
 - [Sima Qian](https://ourword.ai/en/i/sima-qian/): Sima Qian (Han · c. 145–86 BC) — Disgraced, and finished the book. Court historian to Emperor Wu of Han, and the author of the Records of the Grand Historian, the founding work of Chinese history…
 - [Sima Yi](https://ourword.ai/en/i/sima-yi/): Sima Yi (Three Kingdoms · 179–251) — Patience. He outlasted four rulers of Wei and at seventy took control of the state in a single morning.
 - [Simone Weil](https://ourword.ai/en/i/weil/): Simone Weil (France · 1909-1943) — Attention. A French philosopher who qualified to teach philosophy at twenty-two and then spent a decade putting herself inside the situations she wanted to…

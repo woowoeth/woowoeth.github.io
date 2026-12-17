@@ -100,6 +100,7 @@ NAMES = {
     "freud": ("Sigmund Freud", "Mind and feeling"),
     "kou-zhun": ("Kou Zhun", "Power and organisation"),
     "mill": ("John Stuart Mill", "Reading people"),
+    "sima-guang": ("Sima Guang", "Money and risk"),
     "feng-yi": ("Feng Yi", "Reading people"),
     "analects": ("The Analects", "Reading people"),
     "art-of-worldly-wisdom": ("The Art of Worldly Wisdom", "Reading people"),

@@ -1,11 +1,11 @@
 # OurWord (人类世界生存法则)
 
-> 242 people and books on how the world actually works, across 2,600 years
+> 243 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎么处理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 242 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 243 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 242 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
+一个关于「世界到底怎么运转」的知识库：战略、财富、权力、人性、创业，取自 243 位人物与典籍，跨越 2600 年。每一条都写清楚这个人真正留下的那一个想法、背后的故事、拆开的分则与例子，以及今天怎么用。
 
 ## Read it
 
@@ -24,13 +24,13 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [先秦与古典时代](https://ourword.ai/t/classical-era/) — 39
 - [心智与情绪](https://ourword.ai/t/mind/) — 27
 - [学习与成长](https://ourword.ai/t/learning/) — 24
+- [财富与风险](https://ourword.ai/t/wealth/) — 24
 - [秦汉至魏晋](https://ourword.ai/t/han-wei/) — 23
-- [财富与风险](https://ourword.ai/t/wealth/) — 23
+- [中古](https://ourword.ai/t/medieval/) — 22
 - [识人与相处](https://ourword.ai/t/people/) — 22
 - [创业与产品](https://ourword.ai/t/startups/) — 22
 - [世界如何运转](https://ourword.ai/t/world/) — 22
 - [家庭与关系](https://ourword.ai/t/family/) — 21
-- [中古](https://ourword.ai/t/medieval/) — 21
 - [谋略与竞争](https://ourword.ai/t/strategy/) — 21
 - [身心与生活](https://ourword.ai/t/living/) — 19
 - [近世](https://ourword.ai/t/early-modern/) — 18
@@ -457,6 +457,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [史铁生 · 死是一个必然会降临的节日](https://ourword.ai/i/shi-tiesheng/death-is-not-urgent/): 史铁生 · 死是一个必然会降临的节日——不必急于求成。夜里想到死就睁眼到天亮的人，怎么办。这一篇要回答的是：史铁生为什么把死叫做节日，这话对他起了什么作用。
 - [舜 · 躲开刀，不躲人](https://ourword.ai/i/shun/never-caught/): 舜 · 躲开刀，不躲人——伤害要躲开，人不必走远。一家人都想要他的命。这一篇要回答的是：家里人对你狠，迁就和断掉之外，还有没有第三条路。
 - [舜 · 给他富贵，不给他权](https://ourword.ai/i/shun/rich-not-ruling/): 舜 · 给他富贵，不给他权——亲情照给，伤人的那只手不交到他手上。弟弟害过他好几次。这一篇要回答的是：坑过你的亲人，帮还是不帮，帮到哪一步为止。
+- [司马光 · 由奢入俭难](https://ourword.ai/i/sima-guang/step-down/): 司马光 · 由奢入俭难——抬上去的日子，要问以后下得来吗。买得起，只是今天。这一篇要回答的是：张知白做了宰相，为什么吃用还停在当年小官的标准上。
+- [司马光 · 子孙习其家风](https://ourword.ai/i/sima-guang/what-they-copy/): 司马光 · 子孙习其家风——功劳盖住的花法，会变成家里的普通。孩子学的是花法。这一篇要回答的是：寇准奢侈冠于当时，为什么没人说他，子孙却跟着穷了。
 - [司马迁 · 他为什么没有去死](https://ourword.ai/i/sima-qian/letter-to-ren-an/): 司马迁 · 他为什么没有去死——报任安书。受了说不出口的辱之后，人靠什么活下去。这一篇要回答的是：司马迁在信里怎么解释自己没有自杀。
 - [司马迁 · 那些书都是在最坏的时候写的](https://ourword.ai/i/sima-qian/written-in-adversity/): 司马迁 · 那些书都是在最坏的时候写的——文王拘而演周易。身处最坏的境地，做得出东西吗。这一篇要回答的是：司马迁为什么在信里列了一长串倒霉人的名单。
 - [司马迁 · 活下去需要一件没做完的事](https://ourword.ai/i/sima-qian/one-thing-to-finish/): 司马迁 · 活下去需要一件没做完的事——成一家之言。撑不住的时候，靠什么撑。这一篇要回答的是：司马迁给自己定的那件事为什么定得那么大。
@@ -624,7 +626,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫检测仪](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (242 entrys)
+## Index (243 entrys)
 
 - [BJ·福格](https://ourword.ai/i/bj-fogg/): BJ·福格（2019年·斯坦福行为设计实验室）——小到不会失败。斯坦福行为设计实验室创始人，研究行为如何被设计出来。他给出一个公式：行为发生需要动机、能力、提示三者同时到位。多数人失败在只调动机——靠决心和自我激励——而动机天然起伏，靠它维持的习惯必然崩。他的主张相反：把行为缩到小得不需要动机，然后挂在一个已有的动作后面。
 - [C.S.刘易斯](https://ourword.ai/i/cs-lewis/): C.S.刘易斯（1898-1963年·英国牛津）——妻子死后几个月的日记。作家，牛津和剑桥的教授，写过《纳尼亚传奇》和大量劝人信仰的书。五十八岁结婚，妻子乔伊四年后因癌症去世。之后几个月他在四本练习簿上记自己的状态，后来用笔名出版，就是《卿卿如晤》。收他是因为「重要的人走了」那六个问题，原来靠弗兰克尔和苏轼在答——一个是集中营的幸存者，一个是被贬的官员
@@ -670,6 +672,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [原子习惯](https://ourword.ai/i/atomic-habits/): 原子习惯（2018年·詹姆斯·克利尔）——改系统不改目标。克利尔高中时被棒球棒击中面部重伤，康复过程让他对「微小改进的累积」有了切身认识。这本书的主张是：人们高估了目标的作用，低估了系统的作用——因为赢家和输家的目标往往完全相同，区别在系统。他给出的操作层面比多数习惯书更细：从行为的四个环节（提示、渴求、反应、奖赏）分别下手，而不是靠意
 - [史记](https://ourword.ai/i/records-of-the-grand-historian/): 史记（西汉·前104-前91）——究。司马迁因李陵事件受宫刑，在极度屈辱中完成了这部书。130篇，52万字，记录了从黄帝到汉武帝约3000年的历史——但他写的不是帝王的丰功伟绩，而是人。他是中国历史上第一个为商人立传（货殖列传）、为游侠立传、为刺客立传的史学家。在一个「皇帝写历史」的时代，他坚持让事实和判断都进入记录
 - [史铁生](https://ourword.ai/i/shi-tiesheng/): 史铁生（1951-2010年·北京）——职业是生病，业余在写作。作家。二十一岁双腿瘫痪，之后十五年几乎每天摇着轮椅去家附近的地坛公园坐着，《我与地坛》写的就是那段。四十七岁起患尿毒症，每周三次透析，直到五十九岁去世，《病隙碎笔》是在透析间隙写的。收他是因为「身心与生活」这个领域里原来九条全是研究者——瑞迪、萨波尔斯基、马斯拉赫——没有一个自己
+- [司马光](https://ourword.ai/i/sima-guang/): 司马光（北宋·1019—1086）——退路。司马光，1019年生于陕州夏县，字君实，北宋名臣，官至宰相，《宋史》有传。他用十九年主持编成《资治通鉴》，那部书站里另有一条，讲才与德、什么该写进史书。这一条不写编书，取的是他写给儿子司马康的《训俭示康》：标准一旦抬高就很难退回；被功劳遮住的开销，会变成后人的普通日子。
 - [司马懿](https://ourword.ai/i/sima-yi/): 司马懿（三国·179-251）——忍。熬过曹操、曹丕、曹叡、曹芳四代，在70岁时发动高平陵之变，一夜夺取曹魏实际控制权。他用一生证明：在长期博弈里，活得最久的那个人赢。
 - [司马迁](https://ourword.ai/i/sima-qian/): 司马迁（前145-约前86年·夏阳）——受辱之后把书写完。太史令，《史记》的作者。天汉二年李陵兵败投降，他替李陵说了几句话，触怒武帝下狱，第二年受腐刑。按当时士人的规矩，受这种刑体面的做法是自杀，他没有。多年后给狱中的任安写信，把这件事说透了：不是不知道该死，是书没写完。《史记》这部书早在库里，收他本人是因为他自己那件事——真受过辱、真
 - [吉姆·西蒙斯](https://ourword.ai/i/simons/): 吉姆·西蒙斯（美国·1938-2024）——概率优势。数学家出身——23岁拿到博士，在MIT和哈佛教书，为国防部破译过冷战密码，与陈省身合作提出「陈-西蒙斯理论」，这是他在数学史上的位置，和投资毫无关系。他48岁才全职做投资，创立文艺复兴科技。旗舰的大奖章基金1988年至今费前年化约66%，在收取5%管理费和44%业绩提成之后仍有约
