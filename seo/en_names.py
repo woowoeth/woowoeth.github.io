@@ -101,6 +101,7 @@ NAMES = {
     "kou-zhun": ("Kou Zhun", "Power and organisation"),
     "mill": ("John Stuart Mill", "Reading people"),
     "sima-guang": ("Sima Guang", "Money and risk"),
+    "jia-yi": ("Jia Yi", "Mind and feeling"),
     "feng-yi": ("Feng Yi", "Reading people"),
     "analects": ("The Analects", "Reading people"),
     "art-of-worldly-wisdom": ("The Art of Worldly Wisdom", "Reading people"),

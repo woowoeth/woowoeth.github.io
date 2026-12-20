@@ -1,9 +1,9 @@
 # OurWord (OurWord)
 
-> 243 people and books on how the world actually works, across 2,600 years
+> 244 people and books on how the world actually works, across 2,600 years
 > See how people before you handled it.
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 243 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 244 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
 ## Read it
 
@@ -20,8 +20,8 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [Modern](https://ourword.ai/en/t/modern/) — 67
 - [Power and organisation](https://ourword.ai/en/t/power-and-organisation/) — 41
 - [Pre-Qin and classical](https://ourword.ai/en/t/pre-qin-and-classical/) — 37
-- [Qin, Han and the Six Dynasties](https://ourword.ai/en/t/qin-han-and-the-six-dynasties/) — 28
-- [Mind and feeling](https://ourword.ai/en/t/mind-and-feeling/) — 26
+- [Qin, Han and the Six Dynasties](https://ourword.ai/en/t/qin-han-and-the-six-dynasties/) — 29
+- [Mind and feeling](https://ourword.ai/en/t/mind-and-feeling/) — 27
 - [Learning and growth](https://ourword.ai/en/t/learning-and-growth/) — 25
 - [How the world works](https://ourword.ai/en/t/how-the-world-works/) — 23
 - [Money and risk](https://ourword.ai/en/t/money-and-risk/) — 23
@@ -249,6 +249,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [Influence · Social proof](https://ourword.ai/en/i/influence/social-proof/): Influence · Social proof — When unsure, we watch each other. Everyone hates canned laughter and everyone laughs more with it. This is about the conditions that make the principle strongest.
 - [The Innovator's Dilemma · Beaten by good management](https://ourword.ai/en/i/innovators-dilemma/good-management-fails/): The Innovator's Dilemma · Beaten by good management — The textbook moves that put you out. Every generation of disk-drive leaders was killed by the next. Why the autopsy keeps reading: cause of death, good management.
 - [The Innovator's Dilemma · Small markets cannot save big companies](https://ourword.ai/en/i/innovators-dilemma/small-markets/): The Innovator's Dilemma · Small markets cannot save big companies — A mismatch of growth needs. Big firms do not fail to see the new market; they decline it. Why the refusal is arithmetic, and the remedy he proposes.
+- [Jia Yi · Speaking of Himself](https://ourword.ai/en/i/jia-yi/self-explained/): Jia Yi · Speaking of Himself — Borrow someone's story and you may borrow the ending too. He had been sent away to Changsha. Why does the historian say that Jia Yi, mourning Qu Yuan, was speaking of himself?
+- [Jia Yi · Widening Himself](https://ourword.ai/en/i/jia-yi/widen-himself/): Jia Yi · Widening Himself — An omen says things will change, not that they will change for the worse. A bird flew into the room. Why did Jia Yi, who thought he would not live long, come out of this rhapsody less gripped by it?
 - [Duke Wen of Jin · Longing and Ease](https://ourword.ai/en/i/jin-wengong/ease-ruins-a-name/): Duke Wen of Jin · Longing and Ease — The place you least want to leave deserves the most suspicion. It's comfortable here, so comfortable it has started to worry you, and you can't say whether you should go. Why was it Chong'er's wife who sent him away?
 - [Duke Wen of Jin · The Cut Sleeve](https://ourword.ai/en/i/jin-wengong/the-cut-sleeve/): Duke Wen of Jin · The Cut Sleeve — When someone who hurt you knocks, hear him out first. Someone who once hurt you is back and asking to see you. Why did the duke shut the door on the man who had hunted him, then open it?
 - [Duke Wen of Jin · Three Stages Back](https://ourword.ai/en/i/jin-wengong/three-stages-back/): Duke Wen of Jin · Three Stages Back — Pay the debt first, then see whether they keep coming. You are about to fall out with someone you owe, and you want to give ground first. Is backing off the same as losing?
@@ -620,7 +622,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [AI Bubble Monitor](https://ourword.ai/ai/)
 - [Zouni](https://ourword.ai/zouni/)
 
-## Index (243 entrys)
+## Index (244 entrys)
 
 - [Abraham Lincoln](https://ourword.ai/en/i/lincoln/): Abraham Lincoln (United States · 1809–1865) — Command. Born in a log cabin in Kentucky in 1809, he taught himself enough law to practise it and became the sixteenth President of the United States in…
 - [Albert Einstein](https://ourword.ai/en/i/einstein/): Albert Einstein (Germany · 1879–1955) — Imagination. The physicist, and the father of relativity — but the legacy that travels furthest is not a formula, it is a way of working.
@@ -712,6 +714,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [Jeff Bezos](https://ourword.ai/en/i/bezos/): Jeff Bezos (United States · 1964–) — The flywheel. Left a Wall Street job in 1994 to sell books out of a garage and built it into a two-trillion-dollar company across retail, cloud, logistics and…
 - [Jensen Huang](https://ourword.ai/en/i/huang/): Jensen Huang (Contemporary · 1963–) — Zero-billion markets. Founder and chief executive of Nvidia, still in the seat after more than thirty years. In 2006 he made a decision that looked like burning…
 - [Jesse Livermore](https://ourword.ai/en/i/livermore/): Jesse Livermore (United States · 1877–1940) — Sitting tight. The most famous speculator in American history and the model for Reminiscences of a Stock Operator.
+- [Jia Yi](https://ourword.ai/en/i/jia-yi/): Jia Yi (Western Han · 200–168 BC) — Self and omen. Jia Yi (200–168 BC) of Luoyang was a writer of political prose and rhapsodies under Emperor Wen of the Western Han, with biographies in both the…
 - [Jim Simons](https://ourword.ai/en/i/simons/): Jim Simons (United States · 1938–2024) — A small edge, repeated. A mathematician first: a doctorate at twenty-three, teaching at MIT and Harvard, code-breaking for the defence establishment, and the…
 - [John Boyd](https://ourword.ai/en/i/boyd/): John Boyd (United States · 1927–1997) — Tempo. A US Air Force colonel known as Forty-Second Boyd, from a standing bet: any pilot, he starts from the disadvantaged position, and if he isn't on their…
 - [John C. Bogle](https://ourword.ai/en/i/bogle/): John C. Bogle (United States · 1929–2019) — Cost. Founder of Vanguard, who in 1976 launched the first index fund for ordinary investors and so created the index-investing industry. His case comes…

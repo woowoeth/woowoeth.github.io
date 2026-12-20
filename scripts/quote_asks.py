@@ -913,4 +913,10 @@ QUOTE_ASKS = {
         "我今天买得起，以后下得来吗。",
     "sima-guang/what-they-copy":
         "我这点花销，孩子会当成平常。",
+
+    # 贾谊
+    "jia-yi/self-explained":
+        "被挪开以后，我认定自己完了。",
+    "jia-yi/widen-himself":
+        "碰上一个坏兆头，我当成都完了。",
 }

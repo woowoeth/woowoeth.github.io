@@ -48,6 +48,7 @@ SLUGS = {
     "寇准": "kou-zhun",
     "约翰·密尔": "mill",
     "司马光": "sima-guang",
+    "贾谊": "jia-yi",
     "熊彼特": "schumpeter",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",

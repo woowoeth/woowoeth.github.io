@@ -1,7 +1,7 @@
-# OurWord — 243 people and books on how the world actually works, across 2,600 years
+# OurWord — 244 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 243 entrys.
+# Full corpus, plain text. 244 entrys.
 
 ========================================================================
 ## Abraham Lincoln
@@ -2395,7 +2395,7 @@ This is because I did not listen to you. Give the key post to whoever fits it be
 Xiang Yu — Both lost a decisive war down to almost nothing. Goujian, trapped at Kuaiji, bowed as a vassal, went home to farm, and twenty-odd years later destroyed Wu. Xiang Yu, at the Wu River, was urged to cross home and start again; eight thousand men had crossed with him and none returned, he said, and he could not face their elders. One dropped his dignity and started over. The other kept it and did not.
 
 ### Further
-Fan Li Xiang Yu Sima Yi
+Fan Li Xiang Yu Sima Yi Jia Yi
 
 ========================================================================
 ## Gregor Mendel
@@ -3281,6 +3281,40 @@ Warren Buffett — Speculation against investment: Livermore took the price move
 
 ### Further
 George Soros Nassim Taleb Warren Buffett Fan Li Charles P. Kindleberger
+
+========================================================================
+## Jia Yi
+URL: https://ourword.ai/en/i/jia-yi/
+Tags: Mind and feeling, Qin, Han and the Six Dynasties, Self and omen
+
+Jia Yi (Western Han · 200–168 BC) — Self and omen. Jia Yi (200–168 BC) of Luoyang was a writer of political prose and rhapsodies under Emperor Wen of the Western Han, with biographies in both the Records of the Grand…
+
+### Q: What did this one leave behind?
+Jia Yi (200–168 BC) of Luoyang was a writer of political prose and rhapsodies under Emperor Wen of the Western Han, with biographies in both the Records of the Grand Historian and the Book of Han. At eighteen he was known in his commandery for reciting the classics and writing; in his early twenties he became an erudite and within a year rose to grand palace grandee. He was then sent away to be tutor to the king of Changsha, recalled some years later, and made tutor to the king of Liang. He died at thirty-three. This entry takes the two rhapsodies of the Changsha years: mourning Qu Yuan as a way of speaking of himself, and, after an owl flew into his room, writing to widen himself.
+
+### Q: What actually happened?
+Some years after Jia Yi was sent to Changsha, Emperor Wen thought of him and summoned him back. On the day of the audience the emperor had just received the sacrificial meat and was sitting in the Xuan hall. His mind was on spirits and gods, so he asked what they fundamentally were. Jia Yi set out the reasons why things were so, and talked until midnight. The emperor, on his mat, moved forward towards him without noticing. Afterwards the emperor said: I have not seen Jia Yi for a long time; I thought I had gone beyond him, and now I see I have not. He then made him tutor to the king of Liang.
+
+### The parts · Being set aside was not the verdict
+A few years earlier he had been pushed out of court and sent to Changsha. After the recall the emperor listened until midnight, moved forward on his mat, and admitted that he had thought himself ahead of Jia Yi and was not. Being set aside once does not settle what a person is. e.g. Two years after being moved off the core project, the person who doubted you asks you to explain the business, and changes his mind.
+
+### The parts · What drew him forward was the explaining
+The history does not record what he said about spirits. It records that he set out the reasons why things were so, layer by layer. What made the emperor move forward was that clarity, not the years away themselves. e.g. After leaving a team, write up the work you owned so someone else can follow it. When someone asks later, you have it.
+
+### The parts · Being recognised is not being restored
+The emperor said he was not Jia Yi's equal, and still appointed him tutor to a prince, not the ministerial post that had been discussed before. Being seen again and being put back where you were are two different things. e.g. A former boss admits he misjudged you, and offers a different role. Take the admission as real, then see whether it changes the arrangement.
+
+### Q: How do I use it today?
+Next time you are set aside and later remembered, do not use this reception to rewrite the earlier one. Make what you know clear first, then see whether the other person's admission changes anything in practice.
+
+### Lines to keep
+Being set aside once does not settle what you are. What drew the emperor forward was a clear account. Being seen again is not the same as being restored.
+
+### Q: What should I read alongside?
+Su Shi — Both were sent away to distant places. Su Shi farmed, cooked and helped repair a dike where he was exiled, putting his strength into the work in front of him. Jia Yi wrote rhapsodies in Changsha, first speaking of himself through Qu Yuan, then writing to widen himself. One turns to the work; the other turns to how he reads his own situation.
+
+### Further
+Su Shi Goujian of Yue Sima Qian
 
 ========================================================================
 ## Jim Simons
@@ -6276,7 +6310,7 @@ The shame was real and so was the work. He let the work speak. The books that la
 Brené Brown — Both on shame. She is the researcher and gives the mechanism; he is the subject and gives the sample of someone finishing the work while carrying it. Pu Songling — Two kinds of it never worked. Pu Songling came close for forty years with no turning point; Sima Qian has one catastrophe and a life visibly divided by it. Records of the Grand Historian — The same story from two sides: his page is about why a man chose to stay alive in order to finish it, this one is about the method the book itself laid down. Thucydides — Both were historians who wanted the facts straight. Sima Qian travelled the country and questioned the people involved. Thucydides checked each eyewitness against the others, and asked why they differed. One relied on going and asking, the other on checking and asking why they do not match. Xu Xiake — Both crossed much of China and both turned their worst years into a book. Sima Qian travelled widely from the age of twenty and finished his history after castration; Xu was robbed and lost his companion and kept writing day by day. One recorded people, the other mountains and rivers.
 
 ### Further
-Records of the Grand Historian Su Shi Viktor Frankl Brené Brown The Comprehensive Mirror Du Fu Thucydides Xu Xiake Emperor Wu of Han
+Records of the Grand Historian Su Shi Viktor Frankl Brené Brown The Comprehensive Mirror Jia Yi Du Fu Thucydides Xu Xiake Emperor Wu of Han
 
 ========================================================================
 ## Sima Yi
@@ -6563,10 +6597,10 @@ Next time you're overruled, shelved, or watching something fail, try treating th
 A bamboo stick and straw sandals beat a horse. Who's afraid? Looking back at that bleak road — no wind, no rain, no sun. Where the heart is at rest, that is my home.
 
 ### Q: What should I read alongside?
-Zhuangzi — Two ways of not being owned: Zhuangzi refuses the post, Su Shi takes it and refuses to be defined by losing it. C.S. Lewis — Both wrote through the worst of it. Lewis to find out what he actually believed, Su Shi to find out what was still enjoyable. Chu Shijian — Both began with one small concrete job after losing the position: Su Shi broke ground at Huangzhou, Chu Shijian built the irrigation first. Neither waited to be recognised again. Seneca — Two ways of writing out of adversity: Seneca writes about restraint from inside the machinery of power, Su Shi writes about lightness on the road into exile, and both had been tested before either wrote a line. Viktor Frankl — Creation under punishment: Su Shi wrote his best work in exile, Frankl finished logotherapy in the camps — both took the worst stretch of a life and made it the productive one. Du Fu — Both rebuilt after forty: Su Shi broke ground at Huangzhou, Du Fu put up a roof at Chengdu, and both took what a life runs on before any position. Su Shi went back; Du Fu never did. Tao Yuanming — Two ways out of office: Su Shi was exiled and moved by other people, Tao Yuanming walked out himself on the day. One is about living well inside an arrangement, the other about making the decision. Li Qingzhao — Her father was Su Shi's student, and she still wrote that his lyrics often missed the music. Both lived through exile and loss: Su Shi wrote the hard years as breadth of mind, she wrote them as an exact list of what was lost. Wang Anshi — Both were among the great prose masters and both were spotted early by Ouyang Xiu: Zeng Gong carried Wang's essays to him, and Ouyang was the chief examiner when Su passed. On the New Policies they stood apart. Wang, in the History of Song's words, was set on his own judgment and pushed the reform through; Su opposed it, and later opposed the old party when it tried to scrap all of it. One would not turn back; the other would not follow either side all the way.
+Zhuangzi — Two ways of not being owned: Zhuangzi refuses the post, Su Shi takes it and refuses to be defined by losing it. C.S. Lewis — Both wrote through the worst of it. Lewis to find out what he actually believed, Su Shi to find out what was still enjoyable. Chu Shijian — Both began with one small concrete job after losing the position: Su Shi broke ground at Huangzhou, Chu Shijian built the irrigation first. Neither waited to be recognised again. Jia Yi — Both were sent away to distant places. Su Shi farmed, cooked and helped repair a dike where he was exiled, putting his strength into the work in front of him. Jia Yi wrote rhapsodies in Changsha, first speaking of himself through Qu Yuan, then writing to widen himself. One turns to the work; the other turns to how he reads his own situation. Seneca — Two ways of writing out of adversity: Seneca writes about restraint from inside the machinery of power, Su Shi writes about lightness on the road into exile, and both had been tested before either wrote a line. Viktor Frankl — Creation under punishment: Su Shi wrote his best work in exile, Frankl finished logotherapy in the camps — both took the worst stretch of a life and made it the productive one. Du Fu — Both rebuilt after forty: Su Shi broke ground at Huangzhou, Du Fu put up a roof at Chengdu, and both took what a life runs on before any position. Su Shi went back; Du Fu never did. Tao Yuanming — Two ways out of office: Su Shi was exiled and moved by other people, Tao Yuanming walked out himself on the day. One is about living well inside an arrangement, the other about making the decision. Li Qingzhao — Her father was Su Shi's student, and she still wrote that his lyrics often missed the music. Both lived through exile and loss: Su Shi wrote the hard years as breadth of mind, she wrote them as an exact list of what was lost. Wang Anshi — Both were among the great prose masters and both were spotted early by Ouyang Xiu: Zeng Gong carried Wang's essays to him, and Ouyang was the chief examiner when Su passed. On the New Policies they stood apart. Wang, in the History of Song's words, was set on his own judgment and pushed the reform through; Su opposed it, and later opposed the old party when it tried to scrap all of it. One would not turn back; the other would not follow either side all the way.
 
 ### Further
-Wang Yangming Fan Li Zhuangzi Tao Te Ching Huineng Winston Churchill Feng Dao Nelson Mandela Sima Qian Seneca Du Fu Shi Tiesheng Tao Yuanming Bai Juyi Lin Xiangru Xu Xiake Li Qingzhao Wang Anshi
+Wang Yangming Fan Li Zhuangzi Tao Te Ching Huineng Winston Churchill Feng Dao Nelson Mandela Sima Qian Jia Yi Seneca Du Fu Shi Tiesheng Tao Yuanming Bai Juyi Lin Xiangru Xu Xiake Li Qingzhao Wang Anshi
 
 ========================================================================
 ## Su Yu
@@ -15859,6 +15893,72 @@ Where it goes wrong: independence turned into abandonment, with no resources and
 Small markets don't solve the growth needs of large companies.
 Markets that don't exist can't be analyzed.
 Match the size of the organization to the size of the market.
+
+========================================================================
+## Jia Yi · Speaking of Himself
+URL: https://ourword.ai/en/i/jia-yi/self-explained/
+Source: Book of Han, biography of Jia Yi; cf. Records of the Grand Historian
+Tags: Deep read, Jia Yi, Borrow someone's story and you may borrow the ending too
+
+He had been sent away to Changsha. Why does the historian say that Jia Yi, mourning Qu Yuan, was speaking of himself?
+
+### Q: What actually happened?
+In his early twenties Jia Yi rose within a year to grand palace grandee. When the emperor thought of making him a minister, senior nobles said he was young, newly learned and wanted power. The emperor drew away from him and sent him to tutor the king of Changsha. Unhappy, he crossed the Xiang and wrote a rhapsody to mourn Qu Yuan, the Chu minister who was slandered, banished and drowned himself. Ban Gu writes that he grieved for Qu Yuan and used him to speak of himself. Near the end he asks: wander the nine provinces looking for a lord to serve; why cling to this one capital?
+
+### The parts · A precedent can set your ending
+Someone pushed aside rarely looks only at his own case. He finds an earlier person who looks like him. Jia Yi found Qu Yuan, slandered, banished, drowned. Once the precedent is chosen, how that person ended starts to look like how you will end.
+e.g. After a layoff you keep thinking of a colleague who never recovered. Ask whether that came from the layoff or from something else.
+
+### The parts · The grief is his, the subject is me
+Ban Gu's phrase is that Jia Yi used Qu Yuan to speak of himself. Borrowing another person's misfortune makes the feeling sayable. The cost is that the other person's hurt gets charged, unchanged, to your own account.
+e.g. A post about being let go at thirty-five reads more and more like you. Read it once as someone else's story and see how much still fits.
+
+### The parts · The rhapsody leaves another road open
+The rhapsody does not stop at the drowning. At the end he asks why cling to this one capital when there are nine provinces and other lords to serve. Mourning someone does not mean taking his ending as the only possible one.
+e.g. Leaving a company, do not stare only at the old seat. List three places you could go and would want to, then judge the move again.
+
+### Q: How do I use it today?
+Where you are: you have just been moved off your old position, you feel it is unfair, and the person who comes to mind is someone in a similar spot who ended badly.
+Ask first: was that person's ending forced by the situation, or a road he took afterwards? Jia Yi mourned Qu Yuan and still asked why he had to cling to one capital. Are there other precedents besides this one?
+Where it goes wrong: this does not say do not grieve for the earlier person, or that the hurt of being sent away is false. Jia Yi's grief for Qu Yuan was real. What to watch is treating someone else's ending as the ending of your own case.
+
+### Lines to keep
+A borrowed precedent often brings its ending with it.
+Writing of someone else's hurt, you may be speaking of your own.
+The same setback can be told as more than one road.
+
+========================================================================
+## Jia Yi · Widening Himself
+URL: https://ourword.ai/en/i/jia-yi/widen-himself/
+Source: Book of Han, biography of Jia Yi; cf. Records of the Grand Historian
+Tags: Deep read, Jia Yi, An omen says things will change, not that they will change for the worse
+
+A bird flew into the room. Why did Jia Yi, who thought he would not live long, come out of this rhapsody less gripped by it?
+
+### Q: What actually happened?
+In his third year as tutor to the king of Changsha, an owl flew into Jia Yi's house and settled beside his seat. The bird was thought to be unlucky. Banished to Changsha, which lay low and damp, he pitied himself and believed he would not live long, so he wrote a rhapsody to widen himself. He opened the books of divination, and they said: a wild bird enters the house, the master is about to leave. He asked the bird where he was to go.
+
+### The parts · The verdict came before the omen
+Before the bird arrived he had already decided, because of the banishment and the damp climate, that he would not live long. The line about the master leaving landed on a conclusion already made. When you are low, an ordinary sign is easily read as a sentence written long ago.
+e.g. Your project has just been stopped, and a client takes a day to answer. You decide the deal is dead. Ask whether this is news or your old worry finding a receipt.
+
+### The parts · Change is not the same as decline
+In the rhapsody the bird answers that the transformation of things never rests. Among his examples, Wu was powerful, yet Fuchai was defeated; the king of Yue was cornered at Kuaiji, yet Goujian became hegemon. Change itself is not decline. The bad end was filled in by him.
+e.g. The company announces a reorganisation and you assume you will be cut. Write down several possible outcomes, not only the worst.
+
+### The parts · Widening is not pretending
+The biography says he wrote the rhapsody to widen himself. That is not calling the event good. It is stepping out of the narrow opening. The rhapsody ends by asking why such small irritants are worth worrying over. He does not deny the bird. He stops letting it decide the ending.
+e.g. One number on a check-up is high. Get it retested and explained. Do not read it that night as a verdict.
+
+### Q: How do I use it today?
+Where you are: you are in a rough stretch, and then a bad sign arrives, a comment, a number, a message left unanswered, and it feels as if the worst is confirmed.
+Ask first: what did the sign itself say? Did it say things will change, or did I add that they will change for the worse?
+Where it goes wrong: this does not say bad news can be ignored, or that a change of mood fixes anything. Check what should be checked and prepare what should be prepared. What Jia Yi does is refuse to let an unclear sign settle the ending for him.
+
+### Lines to keep
+When you are low, a sign is easily read as a sentence.
+It said things would change. You supplied the worse.
+Widening yourself means the omen no longer decides.
 
 ========================================================================
 ## Duke Wen of Jin · Longing and Ease

@@ -1698,6 +1698,10 @@ SCENES = [
      [("su-shi", "three-exiles"), ("su-shi", "no-wind-no-rain")]),
     ("从头来，我放不下原来的身份。",
      [("gou-jian", "the-gall")]),
+    ("被挪开以后，我认定自己完了。",
+     [("jia-yi", "self-explained")]),
+    ("碰上一个坏兆头，我当成都完了。",
+     [("jia-yi", "widen-himself")]),
 ]),
 ("扛不动了", "人生转弯", [
     ("撑着我的那套说法，这回撑不住了。",
@@ -1780,6 +1784,8 @@ SCENES = [
      [("old-regime", "centralization-survived"), ("why-nations-fail", "two-nogales")]),
     ("木已成舟，我还在跟它较劲。",
      [("zhuangzi", "equalizing-things"), ("zhuangzi", "ox-carving")]),
+    ("事情还没定，我已经替它写好了结局。",
+     [("jia-yi", "widen-himself")]),
 ]),
 ("努力也没用", "使不上劲", [
     ("使了这么久劲，什么都没变。",
