@@ -1,11 +1,11 @@
 # OurWord (人類世界生存法則)
 
-> 244 people and books on how the world actually works, across 2,600 years
+> 245 people and books on how the world actually works, across 2,600 years
 > 遇到事了，看看以前的人怎麼處理
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 244 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 245 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
-一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 244 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
+一個關於「世界到底怎麼運轉」的知識庫：戰略、財富、權力、人性、創業，取自 245 位人物與典籍，跨越 2600 年。每一條都寫清楚這個人真正留下的那一個想法、背後的故事、拆開的分則與例子，以及今天怎麼用。
 
 ## Read it
 
@@ -32,8 +32,8 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [世界如何運轉](https://ourword.ai/tw/t/world/) — 22
 - [家庭與關係](https://ourword.ai/tw/t/family/) — 21
 - [謀略與競爭](https://ourword.ai/tw/t/strategy/) — 21
-- [身心與生活](https://ourword.ai/tw/t/living/) — 19
-- [近世](https://ourword.ai/tw/t/early-modern/) — 18
+- [身心與生活](https://ourword.ai/tw/t/living/) — 20
+- [近世](https://ourword.ai/tw/t/early-modern/) — 19
 
 ## How it is built
 
@@ -174,6 +174,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [費曼 · 講不明白就是沒懂](https://ourword.ai/tw/i/feynman/teach-to-understand/): 費曼 · 講不明白就是沒懂——術語是遮羞布。能複述、能考高分，不等於懂。這一篇要回答的是：怎麼驗。
 - [有限與無限的遊戲 · 兩種遊戲](https://ourword.ai/tw/i/finite-and-infinite-games/two-kinds/): 有限與無限的遊戲 · 兩種遊戲——先認清自己在玩哪種。全書第一句話就是全部結論。這一篇要回答的是：分清這兩種遊戲，能少犯哪幾類錯。
 - [有限與無限的遊戲 · 與邊界遊戲](https://ourword.ai/tw/i/finite-and-infinite-games/playing-with-boundaries/): 有限與無限的遊戲 · 與邊界遊戲——規則是道具不是牢籠。兩種玩家對規則的態度截然相反。這一篇要回答的是：改規則和破壞規則的區別在哪裡。
+- [弗朗西斯·培根 · 像集市，也像西比爾](https://ourword.ai/tw/i/francis-bacon/stay-a-little/): 弗朗西斯·培根 · 像集市，也像西比爾——同是等一等，有的機會會降價，有的會變少。該不該再等等。這一篇要回答的是：培根為什麼說，命運有時像集市，有時像西比爾賣書。
+- [弗朗西斯·培根 · 什麼對我合適](https://ourword.ai/tw/i/francis-bacon/what-agrees/): 弗朗西斯·培根 · 什麼對我合適——通用的養生說法，不如自己身上試出來的。別人的養生法我照做了。這一篇要回答的是：培根為什麼說，最好的醫藥是自己的觀察。
 - [弗蘭克爾 · 最後的自由](https://ourword.ai/tw/i/frankl/the-last-freedom/): 弗蘭克爾 · 最後的自由——態度是拿不走的。這句話如果出自書房，只是格言。這一篇要回答的是：它的證據是在什麼地方收集的。
 - [弗蘭克爾 · 幸福不能被追求](https://ourword.ai/tw/i/frankl/happiness-ensues/): 弗蘭克爾 · 幸福不能被追求——副產品定律。把幸福當目標的人，恰恰最難幸福。這一篇要回答的是：他給出的機制和替代路徑。
 - [富蘭克林 · 一週只練一條](https://ourword.ai/tw/i/franklin/one-virtue-a-week/): 富蘭克林 · 一週只練一條——美德也要排期。他列了十三種美德，然後做了一件所有立志者都不做的事。這一篇要回答的是：那個小本子的設計。
@@ -628,7 +630,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [AI Bubble Monitor / AI 泡沫檢測儀](https://ourword.ai/ai/)
 - [Zouni / 走你](https://ourword.ai/zouni/)
 
-## Index (244 entrys)
+## Index (245 entrys)
 
 - [BJ·福格](https://ourword.ai/tw/i/bj-fogg/): BJ·福格（2019年·斯坦福行為設計實驗室）——小到不會失敗。斯坦福行為設計實驗室創始人，研究行為如何被設計出來。他給出一個公式：行為發生需要動機、能力、提示三者同時到位。多數人失敗在只調動機——靠決心和自我激勵——而動機天然起伏，靠它維持的習慣必然崩。他的主張相反：把行為縮到小得不需要動機，然後掛在一個已有的動作後面。
 - [C.S.劉易斯](https://ourword.ai/tw/i/cs-lewis/): C.S.劉易斯（1898-1963年·英國牛津）——妻子死後幾個月的日記。作家，牛津和劍橋的教授，寫過《納尼亞傳奇》和大量勸人信仰的書。五十八歲結婚，妻子喬伊四年後因癌症去世。之後幾個月他在四本練習簿上記自己的狀態，後來用筆名出版，就是《卿卿如晤》。收他是因為「重要的人走了」那六個問題，原來靠弗蘭克爾和蘇軾在答——一個是集中營的倖存者，一個是被貶的官員
@@ -716,6 +718,7 @@ Cite the individual entry page. Quotes from classical texts inside an entry belo
 - [莊子](https://ourword.ai/tw/i/zhuangzi/): 莊子（戰國·約前369-前286年）——逍遙齊物。名周，宋國蒙人，道家第二座高峰。老子講柔弱勝剛強，是給用世者的兵法；莊子講逍遙齊物，是給個體的精神出路。他做過漆園小吏，此後終身不仕，窮到向人借米，卻拒絕了楚國相位。《莊子》三十三篇，用寓言把一件事說透：人被功名、是非、得失捆住時，如何贏回內心的自由。兩千年來，中國讀書人得意時讀
 - [弗蘭克爾](https://ourword.ai/tw/i/frankl/): 弗蘭克爾（奧地利·1905-1997）——意義。心理學家，納粹集中營倖存者，意義療法（Logotherapy）創始人。他在奧斯維辛集中營裡觀察到一個現象：同樣的極端條件下，有人崩潰，有人存活，差別不在於體力，而在於「有沒有活下去的理由」。他的核心命題：人類最後的自由，是在任何境遇中選擇自己態度的自由。
 - [弗吉尼亞·伍爾夫](https://ourword.ai/tw/i/woolf/): 弗吉尼亞·伍爾夫（英國·1882-1941）——自己的房間。弗吉尼亞·伍爾夫，英國小說家、評論家，《達洛維夫人》《到燈塔去》的作者，二十世紀現代主義小說的代表人物之一。1928 年 10 月她在劍橋的兩所女子學院講「女性與小說」，次年擴寫成《一間自己的房間》出版，結論只有一句：女人要寫小說，得有錢，還得有一間自己的房間。書裡的「我」是她設
+- [弗朗西斯·培根](https://ourword.ai/tw/i/francis-bacon/): 弗朗西斯·培根（英國·1561—1626）——等與試。弗朗西斯·培根（1561—1626），英國哲學家、政治家，做過英格蘭大法官。《隨筆》是他生前流傳最廣的著作：1597 年初版只有十篇，1612 年增至三十八篇，1625 年定本五十八篇，談的是公私生活裡的處世與判斷。他也被看作經驗主義的先驅，《新工具》主張從具體觀察一步步上升到一
 - [弗洛伊德](https://ourword.ai/tw/i/freud/): 弗洛伊德（奧地利·1856—1939）——自由聯想。西格蒙德·弗洛伊德，1856年生於摩拉維亞，在維也納行醫半個世紀，創立了精神分析：讓病人想到什麼說什麼，從說出來的東西裡找被壓下去的那部分。他的不少理論，尤其是關於性的那一套，今天多半不被接受；留下來的是幾種做法：談話本身能治病、留意一個人怎麼重複、聽的時候不急著挑。1938年納
 - [張一鳴](https://ourword.ai/tw/i/zhang-yiming/): 張一鳴（當代·1983-）——延遲滿足。字節跳動創始人，抖音和今日頭條的締造者。他的特點：極度理性，反對模糊，用算法驅動一切。他相信人的認知偏差是最大的效率損耗，因此把「延遲滿足」和「反模糊」當成了個人和團隊的核心操作系統。
 - [張居正](https://ourword.ai/tw/i/zhang-juzheng/): 張居正（明·1525-1582）——改。明朝兩百七十餘年，唯一一個真正做到「改變國家」的宰相。萬曆新政期間，他推行一條鞭法（稅制改革）、考成法（官員考核）、清丈田畝——國庫從虧空變為儲銀400萬兩。他活著時權傾天下，死後不到一年被清算，家破人亡。這是知識庫裡改革者宿命的最完整版本。

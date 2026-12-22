@@ -102,6 +102,7 @@ NAMES = {
     "mill": ("John Stuart Mill", "Reading people"),
     "sima-guang": ("Sima Guang", "Money and risk"),
     "jia-yi": ("Jia Yi", "Mind and feeling"),
+    "francis-bacon": ("Francis Bacon", "Body and daily life"),
     "feng-yi": ("Feng Yi", "Reading people"),
     "analects": ("The Analects", "Reading people"),
     "art-of-worldly-wisdom": ("The Art of Worldly Wisdom", "Reading people"),

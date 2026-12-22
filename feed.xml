@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>OurWord — 244 people and books on how the world actually works, across 2,600 years</title>
+    <title>OurWord — 245 people and books on how the world actually works, across 2,600 years</title>
     <link>https://ourword.ai/</link>
     <atom:link href="https://ourword.ai/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 244 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.</description>
+    <description>A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 245 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:00:00 +0800</lastBuildDate>
 <!-- chapters:begin -->
     <item><title>阿德勒 · 课题分离</title><link>https://ourword.ai/i/adler/separation-of-tasks/</link><guid isPermaLink="true">https://ourword.ai/i/adler/separation-of-tasks/</guid><description>阿德勒 · 课题分离——先分清这是谁的事。人际关系的痛苦大半来自越界。这一篇要回答的是：边界到底画在哪。</description><pubDate>Tue, 01 Sep 2026 08:00:00 +0800</pubDate></item>
     <item><title>阿德勒 · 不是因为，是为了</title><link>https://ourword.ai/i/adler/teleology/</link><guid isPermaLink="true">https://ourword.ai/i/adler/teleology/</guid><description>阿德勒 · 不是因为，是为了——把原因换成目的。弗洛伊德问你经历过什么，阿德勒问你想用它做什么。这一篇要回答的是：这个换问法为什么能解冻。</description><pubDate>Sun, 30 Aug 2026 08:00:00 +0800</pubDate></item>
@@ -138,6 +138,8 @@
     <item><title>费曼 · 讲不明白就是没懂</title><link>https://ourword.ai/i/feynman/teach-to-understand/</link><guid isPermaLink="true">https://ourword.ai/i/feynman/teach-to-understand/</guid><description>费曼 · 讲不明白就是没懂——术语是遮羞布。能复述、能考高分，不等于懂。这一篇要回答的是：怎么验。</description><pubDate>Sun, 30 Aug 2026 08:00:00 +0800</pubDate></item>
     <item><title>有限与无限的游戏 · 两种游戏</title><link>https://ourword.ai/i/finite-and-infinite-games/two-kinds/</link><guid isPermaLink="true">https://ourword.ai/i/finite-and-infinite-games/two-kinds/</guid><description>有限与无限的游戏 · 两种游戏——先认清自己在玩哪种。全书第一句话就是全部结论。这一篇要回答的是：分清这两种游戏，能少犯哪几类错。</description><pubDate>Sat, 29 Aug 2026 08:00:00 +0800</pubDate></item>
     <item><title>有限与无限的游戏 · 与边界游戏</title><link>https://ourword.ai/i/finite-and-infinite-games/playing-with-boundaries/</link><guid isPermaLink="true">https://ourword.ai/i/finite-and-infinite-games/playing-with-boundaries/</guid><description>有限与无限的游戏 · 与边界游戏——规则是道具不是牢笼。两种玩家对规则的态度截然相反。这一篇要回答的是：改规则和破坏规则的区别在哪里。</description><pubDate>Sat, 29 Aug 2026 08:00:00 +0800</pubDate></item>
+    <item><title>弗朗西斯·培根 · 像集市，也像西比尔</title><link>https://ourword.ai/i/francis-bacon/stay-a-little/</link><guid isPermaLink="true">https://ourword.ai/i/francis-bacon/stay-a-little/</guid><description>弗朗西斯·培根 · 像集市，也像西比尔——同是等一等，有的机会会降价，有的会变少。该不该再等等。这一篇要回答的是：培根为什么说，命运有时像集市，有时像西比尔卖书。</description><pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate></item>
+    <item><title>弗朗西斯·培根 · 什么对我合适</title><link>https://ourword.ai/i/francis-bacon/what-agrees/</link><guid isPermaLink="true">https://ourword.ai/i/francis-bacon/what-agrees/</guid><description>弗朗西斯·培根 · 什么对我合适——通用的养生说法，不如自己身上试出来的。别人的养生法我照做了。这一篇要回答的是：培根为什么说，最好的医药是自己的观察。</description><pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate></item>
     <item><title>弗兰克尔 · 最后的自由</title><link>https://ourword.ai/i/frankl/the-last-freedom/</link><guid isPermaLink="true">https://ourword.ai/i/frankl/the-last-freedom/</guid><description>弗兰克尔 · 最后的自由——态度是拿不走的。这句话如果出自书房，只是格言。这一篇要回答的是：它的证据是在什么地方收集的。</description><pubDate>Sat, 29 Aug 2026 08:00:00 +0800</pubDate></item>
     <item><title>弗兰克尔 · 幸福不能被追求</title><link>https://ourword.ai/i/frankl/happiness-ensues/</link><guid isPermaLink="true">https://ourword.ai/i/frankl/happiness-ensues/</guid><description>弗兰克尔 · 幸福不能被追求——副产品定律。把幸福当目标的人，恰恰最难幸福。这一篇要回答的是：他给出的机制和替代路径。</description><pubDate>Sat, 29 Aug 2026 08:00:00 +0800</pubDate></item>
     <item><title>富兰克林 · 一周只练一条</title><link>https://ourword.ai/i/franklin/one-virtue-a-week/</link><guid isPermaLink="true">https://ourword.ai/i/franklin/one-virtue-a-week/</guid><description>富兰克林 · 一周只练一条——美德也要排期。他列了十三种美德，然后做了一件所有立志者都不做的事。这一篇要回答的是：那个小本子的设计。</description><pubDate>Sat, 29 Aug 2026 08:00:00 +0800</pubDate></item>

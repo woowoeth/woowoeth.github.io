@@ -1,7 +1,7 @@
-# OurWord — 244 people and books on how the world actually works, across 2,600 years
+# OurWord — 245 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 244 entrys.
+# Full corpus, plain text. 245 entrys.
 
 ========================================================================
 ## Abraham Lincoln
@@ -1482,10 +1482,10 @@ This week find one thing you know is wrong and are still doing, and stop it. You
 Do the right thing, and then do the thing right. However large the cost of stopping today, it is the smallest one. Dare to be last, then come first from behind. I know a great many things not to do.
 
 ### Q: What should I read alongside?
-Warren Buffett — Duan Yongping is Buffett's most serious Chinese student, but he moved the moat from investing to operating: Buffett buys the company that has one, Duan builds one by entering last and building better. Peter Thiel — Thiel says be first into a category nobody believes in; Duan says be last into one somebody else has already proved. Both are refusals to fight in a crowd, from opposite ends. Jensen Huang — Opposite entries into a new category. Huang goes in before it exists and pays for a decade; Duan waits until somebody else has proved it and then builds the better version. Michael Porter — Both are about whether to learn from others. Duan says dare to be last: let others test the road, then do it well. Porter says that if everyone studies the same best practice they end up alike and the profit thins together. One is about turning what you learn into your own; the other is about why learning is not enough. Zhang Qian — Duan Yongping prefers to come second, entering only once the ground is clear. Zhang Qian went first, when even the Yuezhi's location was hearsay. One warns you off racing to be first; the other says that if you do go first, expect the original goal to fail and be ready to live on what you recorded along the way.
+Warren Buffett — Duan Yongping is Buffett's most serious Chinese student, but he moved the moat from investing to operating: Buffett buys the company that has one, Duan builds one by entering last and building better. Peter Thiel — Thiel says be first into a category nobody believes in; Duan says be last into one somebody else has already proved. Both are refusals to fight in a crowd, from opposite ends. Jensen Huang — Opposite entries into a new category. Huang goes in before it exists and pays for a decade; Duan waits until somebody else has proved it and then builds the better version. Francis Bacon — Duan Yongping argues for daring to be last: wait until demand is proven, and use the waiting time to prepare. In Of Delays Bacon splits waiting in two: some opportunities get cheaper if you wait, others shrink. One says when waiting can work; the other says first tell which kind of wait you are in. Michael Porter — Both are about whether to learn from others. Duan says dare to be last: let others test the road, then do it well. Porter says that if everyone studies the same best practice they end up alike and the profit thins together. One is about turning what you learn into your own; the other is about why learning is not enough. Zhang Qian — Duan Yongping prefers to come second, entering only once the ground is clear. Zhang Qian went first, when even the Yuezhi's location was hearsay. One warns you off racing to be first; the other says that if you do go first, expect the original goal to fail and be ready to live on what you recorded along the way.
 
 ### Further
-Warren Buffett Kazuo Inamori Jensen Huang Chu Shijian Andy Grove Kevin Kelly Konosuke Matsushita Zhang Yiming Peter Lynch Michael Porter Zhang Qian
+Warren Buffett Kazuo Inamori Jensen Huang Chu Shijian Andy Grove Kevin Kelly Konosuke Matsushita Zhang Yiming Francis Bacon Peter Lynch Michael Porter Zhang Qian
 
 ========================================================================
 ## Duke Huan of Qi
@@ -2103,6 +2103,40 @@ Marie Curie — Two women who went to war with their skills: Nightingale took nu
 
 ### Further
 Marie Curie Lin Huiyin Nelson Mandela Virginia Woolf
+
+========================================================================
+## Francis Bacon
+URL: https://ourword.ai/en/i/francis-bacon/
+Tags: Body and daily life, Early modern, Waiting and trying
+
+Francis Bacon (England · 1561–1626) — Waiting and trying. Francis Bacon (1561–1626) was an English philosopher and statesman who served as Lord Chancellor.
+
+### Q: What did this one leave behind?
+Francis Bacon (1561–1626) was an English philosopher and statesman who served as Lord Chancellor. The Essays were the most widely read of his works in his lifetime: ten essays in 1597, thirty-eight in 1612, fifty-eight in the final edition of 1625, on judgement in public and private life. He is also counted among the founders of empiricism; the Novum Organum argues for rising from particular observations to general conclusions. This entry takes two essays: Of Delays, on what a wait brings, and Of Regiment of Health, on what agrees with you.
+
+### Q: What actually happened?
+In 1625 Bacon dedicated the enlarged Essays to the Duke of Buckingham. He wrote that of all his works they had been most current, for that, as it seems, they come home to men's business and bosoms. He added that he had enlarged them both in number and weight, so that they are indeed a new work. He had kept revising them: ten essays at first, a second edition fifteen years later, and the final edition thirteen years after that, each fuller than the one before.
+
+### The parts · The most current work stayed close to daily life
+He wrote the Novum Organum and a history of Henry VII, yet he said the essays had been the most current of all his works. His reason was that they come home to men's business and bosoms: delays, health, friendship, anger. What stays near ordinary days gets read again. e.g. In a summary of what you learned, start with the few things colleagues meet every week, rather than a large framework.
+
+### The parts · Revised piece by piece over twenty-eight years
+Ten essays in 1597, thirty-eight in 1612, fifty-eight in 1625. He did not treat the first edition as final, but enlarged and rewrote it piece by piece. In the dedication he called the new edition indeed a new work. The most current of his works was the one he kept revising. e.g. A handbook used for years can be kept alive by changing a few entries each year to match how they were actually used.
+
+### The parts · On one subject, he gives both sides
+Of Delays begins by saying fortune is like the market, where waiting lowers the price, and then says it is sometimes like the Sibyl's offer, where waiting leaves less. He does not give one rule for every case. He sets out both sides and leaves the reader to tell which one is in front of him. e.g. When you set a rule for a team, say when to wait and when to move at once, rather than only saying be careful.
+
+### Q: How do I use it today?
+Next time you meet a piece of advice that sounds true everywhere, such as wait a little or this is the healthy way, split it into two sides: where it holds, and where it turns around. Then check which side your own case falls on.
+
+### Lines to keep
+What stays close to daily business gets read again. The first edition was not the last word; he revised for twenty-eight years. Before taking advice, ask where it holds and where it turns.
+
+### Q: What should I read alongside?
+Duan Yongping — Duan Yongping argues for daring to be last: wait until demand is proven, and use the waiting time to prepare. In Of Delays Bacon splits waiting in two: some opportunities get cheaper if you wait, others shrink. One says when waiting can work; the other says first tell which kind of wait you are in.
+
+### Further
+Montaigne Duan Yongping The Yellow Emperor's Inner Classic
 
 ========================================================================
 ## Franz Kafka
@@ -4965,7 +4999,7 @@ He put his own cowardice in the book, and nobody has been able to use it since. 
 Brené Brown — Both take shame and fear apart. She has the laboratory findings; he has one man running the experiment on himself four hundred years earlier. Seneca — Both on learning to die. Seneca instructs from above; Montaigne writes outward from the afternoon he was thrown off a horse. Henry David Thoreau — Montaigne retired to his tower on income from the family estate and used the time to read and think. Thoreau went to the pond on a number he had worked out himself. One could afford to step back; the other first checked whether he could. Blaise Pascal — Both were French and both wrote about a person alone in a room; Pascal read Montaigne closely and argued with him throughout the Pensées. Montaigne withdrew to his tower at thirty-eight and wrote there for twenty years, treating a room of one's own as a good. Pascal said people are exactly the creatures who cannot stay in that room. One teaches how to stay; the other asks first why we can't.
 
 ### Further
-Seneca Marcus Aurelius Brené Brown Shi Tiesheng Henry David Thoreau Blaise Pascal
+Seneca Marcus Aurelius Brené Brown Shi Tiesheng Francis Bacon Henry David Thoreau Blaise Pascal
 
 ========================================================================
 ## Mozi
@@ -7500,7 +7534,7 @@ Medicine after illness is a well dug in thirst. The random, made the routine, is
 Robert Sapolsky — Both ask why staying tense wears you down. Sapolsky is about the stress response: the zebra's ends when the lion leaves, ours stays switched on for things that have not happened. The Inner Classic is about timing: don't wait until thirst to dig the well, act while it can still be adjusted. Seneca — Both write about anger. Seneca is about how to stop it in the moment it rises; the Inner Classic is about where it goes when it can't be stopped: anger sends qi up, travels the body, and stays.
 
 ### Further
-The Book of Rites Zhuangzi Robert Sapolsky Seneca John Ratey
+The Book of Rites Zhuangzi Robert Sapolsky Seneca John Ratey Francis Bacon
 
 ========================================================================
 ## Thinking in Systems
@@ -13203,6 +13237,72 @@ Where it goes wrong: using the rules should change as a sore loser's excuse, or 
 The rules of an infinite game must change in the course of play.
 Whoever must play, cannot play.
 To be prepared for surprise is to be educated.
+
+========================================================================
+## Francis Bacon · The Market and the Sibyl
+URL: https://ourword.ai/en/i/francis-bacon/stay-a-little/
+Source: Bacon, Essays, Of Delays (1625)
+Tags: Deep read, Francis Bacon, The same wait can lower the price or shrink the offer
+
+Should you wait a little longer? Why does Bacon say fortune is sometimes like the market and sometimes like the Sibyl's offer?
+
+### Q: What actually happened?
+Bacon opens Of Delays by saying that fortune is like the market, where many times if you can stay a little, the price will fall. Then he says it is sometimes like Sibylla's offer, which at first offers the commodity at full, then consumes part and part, and still holds up the price. There is, he writes, no greater wisdom than well to time the beginnings of things. He commits the beginnings of great actions to Argus with his hundred eyes, and the ends to Briareus with his hundred hands: first to watch, and then to speed.
+
+### The parts · Ask what the wait will bring
+The same wait runs in opposite directions. Where fortune is like the market, waiting a little lowers the price, the other side gives way, things grow clearer. Where it is like the Sibyl's offer, the goods are burned bit by bit while the price holds, and less is left.
+e.g. An offer of partnership is on the table. Ask whether a month's delay improves the terms or lets someone else take the place.
+
+### The parts · Watch at the start, then move fast
+He gives the beginnings of great actions to Argus and the ends to Briareus: first watch, then speed. Waiting is not sitting still. It puts the looking at the beginning. Once things are clear, act quickly; delay after that is not caution.
+e.g. Before changing jobs, look at several places and ask several people. Once you decide, set the date and stop half-agreeing while you keep looking.
+
+### The parts · Watch too long and you fall asleep
+He says it is better to meet dangers half way than to keep too long a watch, for if a man watches too long, it is odds he will fall asleep. Shooting too early, deceived by long shadows when the moon is low, is the other extreme. What matters is whether the occasion is ripe.
+e.g. You have watched a risk for six months and each time said you would look again. Set a date: deal with it then, or write down why you still do not.
+
+### Q: How do I use it today?
+Where you are: an opportunity is in front of you, and you cannot tell whether to go in now or wait a little longer.
+Ask first: if I wait, does this opportunity get cheaper and clearer, or does it shrink and go to someone else? While I wait, am I watching, or only not moving?
+Where it goes wrong: reading this as always wait, or as rush in the moment an opportunity appears. Bacon separates two kinds of waiting, and says to watch at the start and be quick at the end. The mistake is to treat waiting as safe before you know which kind you are in.
+
+### Lines to keep
+Before waiting, ask what the waiting shrinks.
+Watch at the beginning, and be quick at the end.
+Watch too long, and you may fall asleep.
+
+========================================================================
+## Francis Bacon · What Agrees with Me
+URL: https://ourword.ai/en/i/francis-bacon/what-agrees/
+Source: Bacon, Essays, Of Regiment of Health (1597; final text 1625)
+Tags: Deep read, Francis Bacon, General advice on health counts for less than what you observe in yourself
+
+You followed the routine everyone recommends. Why does Bacon say the best physic is a person's own observation?
+
+### Q: What actually happened?
+Bacon begins Of Regiment of Health by saying there is a wisdom beyond the rules of physic: a man's own observation, what he finds good of and what he finds hurt of, is the best physic to preserve health. But he adds a caution. It is safer to say, this agrees not well with me, therefore I will not continue it, than to say, I find no offence of this, therefore I may use it. The strength of nature in youth, he writes, passes over many excesses, which are owing a man till his age.
+
+### The parts · Good in general is not the same as good for you
+He says it is hard to distinguish what is generally held good and wholesome from what is good particularly, and fit for your own body. A practice everyone praises may not suit you. The test is in your own case: after doing it, are you better, or worse?
+e.g. Your friends all do a hard workout, and you need days to recover. Before blaming your discipline, write down how your body responded.
+
+### The parts · No harm noticed is not permission
+The two lines sound alike, yet differ in safety. Stopping what disagrees steps back from a mismatch already seen; finding no harm treats no trouble yet as leave to go on. What youth bears is owed until age, and he warns not to keep doing the same things: age will not be defied.
+e.g. You stay up late and still get through the day. That does not show it is fine. Note your sleep and energy over several weeks before deciding.
+
+### The parts · If you change, change little by little
+He warns against sudden change in any great point of diet. If you mean to drop something you judge hurtful, discontinue it by little and little, and if the change brings inconvenience, go back to it. Slow change shows which thing is doing what, and leaves room to step back.
+e.g. To give up a late snack, start by dropping it two nights a week, note your sleep, and step back if you feel worse.
+
+### Q: How do I use it today?
+Where you are: you tried a routine or exercise everyone says is good, and your body feels wrong, and you do not know whether to keep going.
+Ask first: what changed in me after I did this? When I say I noticed no harm, is it really suiting me, or has nothing gone wrong yet?
+Where it goes wrong: reading this as ignoring other people's experience, or as letting your own feeling replace a doctor. Bacon is writing about preserving health, and he says not to despise any new accident in the body, but to ask opinion of it. Nothing here judges anyone's illness.
+
+### Lines to keep
+Good in general may not fit your own body.
+No harm noticed is not leave to carry on.
+Drop a habit little by little, and step back if needed.
 
 ========================================================================
 ## Viktor Frankl · The last freedom

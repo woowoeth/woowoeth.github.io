@@ -973,6 +973,8 @@ SCENES = [
      [("keynes", "we-simply-do-not-know")]),
     ("大家都说有用，我拿什么验？",
      [("mozi", "three-tests")]),
+    ("我再等等，等到的会是什么？",
+     [("francis-bacon", "stay-a-little")]),
 ]),
 ("日子被工具占满", "AI 来了", [
     ("装了一堆省时间的工具，日子反而更满。",
@@ -1448,6 +1450,8 @@ SCENES = [
      [("liji", "one-tension-one-release")]),
     ("我身体就这样了，还能做成事吗？",
      [("darwin", "a-good-days-work")]),
+    ("别人说好的做法，我照做却不舒服。",
+     [("francis-bacon", "what-agrees")]),
 ]),
 ("坐不住", "身体与精力", [
     ("我一会儿就想去看手机。",

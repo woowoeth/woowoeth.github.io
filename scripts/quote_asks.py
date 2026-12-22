@@ -919,4 +919,10 @@ QUOTE_ASKS = {
         "被挪开以后，我认定自己完了。",
     "jia-yi/widen-himself":
         "碰上一个坏兆头，我当成都完了。",
+
+    # 弗朗西斯·培根
+    "francis-bacon/stay-a-little":
+        "我再等等，等到的会是什么？",
+    "francis-bacon/what-agrees":
+        "别人说好的做法，我照做却不舒服。",
 }

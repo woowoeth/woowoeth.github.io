@@ -1,9 +1,9 @@
 # OurWord (OurWord)
 
-> 244 people and books on how the world actually works, across 2,600 years
+> 245 people and books on how the world actually works, across 2,600 years
 > See how people before you handled it.
 
-A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 244 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
+A knowledge base of the durable rules people have worked out about strategy, money, power, human nature and building things — drawn from 245 figures and classic texts across 2,600 years. Each entry gives the one idea that person is actually remembered for, the story behind it, the sub-principles with worked examples, and how it applies today.
 
 ## Read it
 
@@ -29,9 +29,9 @@ A knowledge base of the durable rules people have worked out about strategy, mon
 - [Starting and building](https://ourword.ai/en/t/starting-and-building/) — 22
 - [Family and relationships](https://ourword.ai/en/t/family-and-relationships/) — 21
 - [Strategy and competition](https://ourword.ai/en/t/strategy-and-competition/) — 21
-- [Body and daily life](https://ourword.ai/en/t/body-and-daily-life/) — 19
+- [Body and daily life](https://ourword.ai/en/t/body-and-daily-life/) — 20
+- [Early modern](https://ourword.ai/en/t/early-modern/) — 19
 - [Medieval](https://ourword.ai/en/t/medieval/) — 19
-- [Early modern](https://ourword.ai/en/t/early-modern/) — 18
 
 <!-- chapters:begin -->
 ## Deep reads
@@ -168,6 +168,8 @@ Long-form chapters hanging off a person page. Not part of the entry index above.
 - [Richard Feynman · If you cannot teach it, you have not got it](https://ourword.ai/en/i/feynman/teach-to-understand/): Richard Feynman · If you cannot teach it, you have not got it — Jargon is where the hole hides. The internet sells this as a study hack in four steps. This page is about the harder claim sitting underneath it.
 - [Finite and Infinite Games · Two kinds of games](https://ourword.ai/en/i/finite-and-infinite-games/two-kinds/): Finite and Infinite Games · Two kinds of games — Work out which one you are in. The first sentence of the book is the whole conclusion. What the two categories save you from getting wrong.
 - [Finite and Infinite Games · Playing with the boundaries](https://ourword.ai/en/i/finite-and-infinite-games/playing-with-boundaries/): Finite and Infinite Games · Playing with the boundaries — Rules are props, not walls. The two kinds of player treat rules in opposite ways. What separates changing the rules from simply cheating.
+- [Francis Bacon · The Market and the Sibyl](https://ourword.ai/en/i/francis-bacon/stay-a-little/): Francis Bacon · The Market and the Sibyl — The same wait can lower the price or shrink the offer. Should you wait a little longer? Why does Bacon say fortune is sometimes like the market and sometimes like the Sibyl's offer?
+- [Francis Bacon · What Agrees with Me](https://ourword.ai/en/i/francis-bacon/what-agrees/): Francis Bacon · What Agrees with Me — General advice on health counts for less than what you observe in yourself. You followed the routine everyone recommends. Why does Bacon say the best physic is a person's own observation?
 - [Viktor Frankl · The last freedom](https://ourword.ai/en/i/frankl/the-last-freedom/): Viktor Frankl · The last freedom — Where the sentence was collected matters as much as the sentence. Written from a study it would be a maxim. The question worth asking is where the evidence for it was gathered.
 - [Viktor Frankl · Happiness cannot be pursued](https://ourword.ai/en/i/frankl/happiness-ensues/): Viktor Frankl · Happiness cannot be pursued — Some targets disappear the moment you aim at them. The people who make happiness the goal are the ones who miss it. The mechanism he gives, and the route around it.
 - [Benjamin Franklin · One virtue a week](https://ourword.ai/en/i/franklin/one-virtue-a-week/): Benjamin Franklin · One virtue a week — Even character has to be put on a schedule. He drew up thirteen virtues, then did the thing nobody resolving to improve ever does. The design of the little book.
@@ -622,7 +624,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [AI Bubble Monitor](https://ourword.ai/ai/)
 - [Zouni](https://ourword.ai/zouni/)
 
-## Index (244 entrys)
+## Index (245 entrys)
 
 - [Abraham Lincoln](https://ourword.ai/en/i/lincoln/): Abraham Lincoln (United States · 1809–1865) — Command. Born in a log cabin in Kentucky in 1809, he taught himself enough law to practise it and became the sixteenth President of the United States in…
 - [Albert Einstein](https://ourword.ai/en/i/einstein/): Albert Einstein (Germany · 1879–1955) — Imagination. The physicist, and the father of relativity — but the legacy that travels furthest is not a formula, it is a way of working.
@@ -682,6 +684,7 @@ Cite the individual page URL, not the homepage — each entry page is stable and
 - [Feng Yi](https://ourword.ai/en/i/feng-yi/): Feng Yi (Eastern Han · died 34 CE) — Not boasting. A founding general of the Eastern Han, from Fucheng in Yingchuan, who read the Zuo Commentary and Sun Tzu.
 - [Finite and Infinite Games](https://ourword.ai/en/i/finite-and-infinite-games/): Finite and Infinite Games (1986 · James P. Carse) — Win, or keep playing. A slim book by a professor of religious history at New York University: 101 short sections, no argument, only statements.
 - [Florence Nightingale](https://ourword.ai/en/i/nightingale/): Florence Nightingale (Britain · 1820-1910) — Care. The founder of modern nursing. In 1854 she took a party of nurses to the British army hospital at Scutari in the Crimean War and became famous as…
+- [Francis Bacon](https://ourword.ai/en/i/francis-bacon/): Francis Bacon (England · 1561–1626) — Waiting and trying. Francis Bacon (1561–1626) was an English philosopher and statesman who served as Lord Chancellor.
 - [Franz Kafka](https://ourword.ai/en/i/kafka/): Franz Kafka (Prague, Austria-Hungary · 1883–1924) — Fathers. A German-language writer from Prague and the author of The Metamorphosis, The Trial and The Castle.
 - [Friedrich Hayek](https://ourword.ai/en/i/hayek/): Friedrich Hayek (Austria–Britain · 1899–1992) — Dispersed knowledge. The man who turned why planning goes systematically wrong into economics. Not because planners are lazy, but because the knowledge…
 - [Fukuzawa Yukichi](https://ourword.ai/en/i/fukuzawa/): Fukuzawa Yukichi (Japan · 1835–1901) — Relearning. Educator of the Meiji period and founder of Keio Gijuku. In his early twenties he learned Dutch in Osaka and learned it extremely well; in 1859 he…
