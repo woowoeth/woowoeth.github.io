@@ -539,6 +539,8 @@ SCENES = [
      [("liu-bang", "three-i-cannot"), ("zhuge-liang", "close-the-worthy"), ("cao-can", "leave-the-markets-alone")]),
     ("人不差，可就是拧不成一股。",
      [("xunzi", "division-makes-groups"), ("zeng-guofan", "solid-camp-dull-fight")]),
+    ("我盯得这么紧，怎么反而越管越乱？",
+     [("liu-zongyuan", "planting-trees")]),
 ]),
 
 # ── 做事 ──
@@ -1720,6 +1722,8 @@ SCENES = [
      [("napoleon", "decisive-point"), ("mao", "on-protracted-war")]),
     ("这事赢不了，我只能一直带着。",
      [("kleinman", "caring-when-curing-fails"), ("frankl", "the-last-freedom")]),
+    ("我怎么越累越往身上揽？",
+     [("liu-zongyuan", "the-little-bug")]),
 ]),
 ("换个地方重来", "人生转弯", [
     ("退出来之后，我先要一个小目标。",

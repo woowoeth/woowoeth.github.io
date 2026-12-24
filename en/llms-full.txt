@@ -1,7 +1,7 @@
-# OurWord — 245 people and books on how the world actually works, across 2,600 years
+# OurWord — 246 people and books on how the world actually works, across 2,600 years
 # OurWord — See how people before you handled it.
 # https://ourword.ai/en/
-# Full corpus, plain text. 245 entrys.
+# Full corpus, plain text. 246 entrys.
 
 ========================================================================
 ## Abraham Lincoln
@@ -911,10 +911,10 @@ This week pick one thing you have been itching to step into and have not yet. Wr
 Holding on to what works is a skill too. Not every mess is waiting for you to tidy it. Get the people right and the rules can stay still.
 
 ### Q: What should I read alongside?
-Shang Yang — Both took charge of a state at a new beginning. Shang Yang's first act in Qin was to overturn the laws, setting up a pole at the south gate of the capital and paying gold to whoever carried it to the north gate, so people would believe the change was real. Cao Can's first act in the capital was to change nothing, and when the emperor asked why, he asked whether the emperor measured up to the founder. One used a pole to make people believe things would change; the other used wine to make them believe nothing would. Wu Qi — Both arrived in a new place to serve as chief minister. Wu Qi, in Chu, tightened the laws, cut offices and stripped distant royal kin; Chu grew strong quickly, and when his king died the nobles killed him. Cao Can, in the Han capital, changed none of his predecessor's rules and spent his days drinking; he died in office three years later and the people sang about him. One governed by moving, the other by staying still, and Wu Qi was the one who had said it lies in virtue, not in terrain.
+Shang Yang — Both took charge of a state at a new beginning. Shang Yang's first act in Qin was to overturn the laws, setting up a pole at the south gate of the capital and paying gold to whoever carried it to the north gate, so people would believe the change was real. Cao Can's first act in the capital was to change nothing, and when the emperor asked why, he asked whether the emperor measured up to the founder. One used a pole to make people believe things would change; the other used wine to make them believe nothing would. Liu Zongyuan — Cao Can left prisons and markets undisturbed to avoid upsetting a working macro order. Liu Zongyuan's Camel Guo diagnoses a closer, more personal impulse: hovering, checking, and interrupting out of anxious care until you ruin what you meant to protect. Wu Qi — Both arrived in a new place to serve as chief minister. Wu Qi, in Chu, tightened the laws, cut offices and stripped distant royal kin; Chu grew strong quickly, and when his king died the nobles killed him. Cao Can, in the Han capital, changed none of his predecessor's rules and spent his days drinking; he died in office three years later and the people sang about him. One governed by moving, the other by staying still, and Wu Qi was the one who had said it lies in virtue, not in terrain.
 
 ### Further
-Xiao He Liu Bang Tao Te Ching Wu Qi Emperor Wen of Han
+Xiao He Liu Bang Tao Te Ching Liu Zongyuan Wu Qi Emperor Wen of Han
 
 ========================================================================
 ## Cao Cao
@@ -2867,7 +2867,7 @@ To do less, first write the costs down. A price is the days you will pay with. B
 Montaigne — Montaigne retired to his tower on income from the family estate and used the time to read and think. Thoreau went to the pond on a number he had worked out himself. One could afford to step back; the other first checked whether he could.
 
 ### Further
-Zhuangzi Montaigne Warren Buffett Sima Guang Leo Tolstoy Bertrand Russell
+Zhuangzi Montaigne Warren Buffett Sima Guang Liu Zongyuan Leo Tolstoy Bertrand Russell
 
 ========================================================================
 ## Henry Ford
@@ -4531,6 +4531,40 @@ Bai Gui — Two routes to making money work: Bai Gui buys what others discard an
 
 ### Further
 Bai Gui Fan Li Guan Zhong Zhang Juzheng Han Feizi
+
+========================================================================
+## Liu Zongyuan
+URL: https://ourword.ai/en/i/liu-zongyuan/
+Tags: Body and daily life, Medieval, Letting grow and letting go
+
+Liu Zongyuan (Tang dynasty · 773–819) — Letting grow and letting go. Liu Zongyuan (773–819) was a Tang-dynasty writer, thinker, and official, counted among the Eight Masters of the Tang and Song.
+
+### Q: What did this one leave behind?
+Liu Zongyuan (773–819) was a Tang-dynasty writer, thinker, and official, counted among the Eight Masters of the Tang and Song. Exiled after the failed reform of 805, he spent his last fourteen years in remote southern prefectures and turned ordinary sights into razor-sharp essays and fables. This entry takes two short biographies: the Fuban, on the habit of piling on weight until you collapse, and Camel Guo, on the anxious care that ruins what it tries to grow.
+
+### Q: What actually happened?
+In 805, at thirty-three, Liu Zongyuan was demoted to Yongzhou after a brief court reform collapsed, and stayed there ten years. Recalled to the capital in 815, he was sent even farther south as prefect of Liuzhou. Rather than giving up, he asked whether a remote post was not still a place to govern. Local custom allowed poor families to pawn their children for loans and lose them into bondage if unpaid. He devised a rule crediting their labour toward the debt; within a year, nearly a thousand people went free.
+
+### The parts · Do the real work where you are placed
+Demoted twice to the empire's southern edge, he did not spend his term sulking for a recall. In Liuzhou he studied local custom and fixed one concrete harm—debt bondage—with a practical wage-credit rule that freed nearly a thousand people in a year. e.g. When handed a smaller or less prestigious post than you wanted, find the one concrete bottleneck hurting the people there and fix it cleanly.
+
+### The parts · Small creatures reveal large habits
+His sharpest essays are only a few hundred characters long: a tiny bug that grabs everything in its path, a hunchbacked tree planter outside Chang'an. By stripping away grand slogans, he makes self-inflicted habits impossible to hide behind excuses. e.g. When explaining a recurring team dysfunction, describe one concrete episode everyone recognizes rather than lecturing in abstract management terms.
+
+### The parts · Know when to release and when to stop
+Across both biographies runs the same discipline of restraint: stop piling new burdens onto an already strained back, and stop shaking the trunk once a tree is properly planted. Knowing where to hold back is half of getting anything to last. e.g. Review your week for two opposite leaks: one extra task you should stop picking up, and one delegated task you should stop interrupting.
+
+### Q: How do I use it today?
+Next time you feel either crushed by your own workload or frustrated by a team you watch closely, check whether the trouble comes from not stopping—grabbing one more thing you passed, or shaking a tree you already planted.
+
+### Lines to keep
+Even a remote post is a place to do real work. Restraint is knowing what not to pick up and what not to touch. Put care into the setup, then leave room for things to grow.
+
+### Q: What should I read alongside?
+Cao Can — Cao Can left prisons and markets undisturbed to avoid upsetting a working macro order. Liu Zongyuan's Camel Guo diagnoses a closer, more personal impulse: hovering, checking, and interrupting out of anxious care until you ruin what you meant to protect.
+
+### Further
+Cao Can Tao Yuanming Henry David Thoreau
 
 ========================================================================
 ## Lu Buwei
@@ -6881,7 +6915,7 @@ He left at forty-one and never went back in twenty-odd years. Own the price of t
 Su Shi — Two ways out of office: Su Shi was exiled and moved by other people, Tao Yuanming walked out himself on the day. One is about living well inside an arrangement, the other about making the decision. Pu Songling — Both were poor for life: Pu Songling kept sitting the exam and never passed, Tao Yuanming stopped sitting it on purpose. One had no choice, the other chose. Du Fu — One walked, one had no choice: Tao Yuanming knew where he was going the day he resigned, while Du Fu left office and searched the whole way southwest before stopping at Chengdu. Bai Juyi — One problem, two answers: Tao Yuanming would not bend for five pecks of rice and resigned the same day, while Bai Juyi kept the rice and cut the bending down to the minimum. Xu Xiake — Neither took the road of office. Tao went back to his own fields so as not to live against his heart; Xu went outward so as to see with his own eyes. One turned inward, the other set out, and both began by knowing what they wanted.
 
 ### Further
-Su Shi Pu Songling Du Fu Viktor Frankl Bai Juyi Xu Xiake Li Qingzhao
+Su Shi Pu Songling Du Fu Viktor Frankl Liu Zongyuan Bai Juyi Xu Xiake Li Qingzhao
 
 ========================================================================
 ## Technological Revolutions
@@ -18432,6 +18466,72 @@ Where it goes wrong: using it to justify trusting only your own circle. He chose
 A man with rank values his name above the immediate gain.
 Audit and cash went to the ranked; clerks kept the paperwork.
 Only Yan could work it, and no one else.
+
+========================================================================
+## Liu Zongyuan · Heavier by the step, still picking up
+URL: https://ourword.ai/en/i/liu-zongyuan/the-little-bug/
+Source: Liu Zongyuan, Biography of the Fuban
+Tags: Deep read, Liu Zongyuan, Half the weight crushing you is what you kept picking up
+
+Why exhaustion never makes you put things down. How a tiny insect keeps piling more onto its back even after collapsing.
+
+### Q: What actually happened?
+Liu Zongyuan wrote of a tiny insect called the fuban. Whenever it crawls past an object, it grabs it and heaves it onto its back. The load grows heavier, yet even in exhaustion it will not stop. Because its back is rough, nothing slides off, until at last it collapses and cannot rise. A passer-by sometimes takes pity and clears its back; the moment it can crawl again, it starts picking things up just as before. It also loves climbing high, straining until it falls to its death. Liu then turns to people greedy for goods, rank, and salary, and says that in mind they are this little insect.
+
+### The parts · Most of the load was picked up along the way
+Nothing was forced onto the insect; it grabbed whatever it met on the road. Liu's target is people who cannot pass up goods, rank, or salary. Each gain looks like one more thing owned, but on the rough back nothing slides off, and the pile grows until it brings the insect down.
+e.g. List the ten obligations draining you this month and separate what is truly yours from what you picked up simply because you walked past it.
+
+### The parts · Clearing the back does not cure the habit
+The chilling turn comes after the collapse. Even when someone kindly removes the entire burden, the insect resumes collecting the moment it can move. Liu writes that such people, dismissed or banished after a fall, do not repent once they can rise again. An outside blow clears the back only for a while.
+e.g. Think back to the last time you burned out and cut back. Find the exact moment you started saying yes again instead of blaming the workload.
+
+### The parts · Overloaded, yet still climbing higher
+The insect also loves climbing high and strains until it falls to its death. Its human counterpart, Liu says, thinks daily of raising his rank and salary, grows greedier, draws near a fatal fall, and sees earlier deaths without taking warning.
+e.g. During an overloaded stretch, make a hard rule: nothing new goes onto your back unless two existing commitments come off it first.
+
+### Q: How do I use it today?
+Where you are: You feel close to breaking under everything you carry, and on a closer look, much of it is what you could not bring yourself to refuse or let go.
+Ask first: Of what is on my back now, what could I not avoid, and what did I take on because I wanted a little more? If someone cleared it all today, would I pick it up again tomorrow?
+Where it goes wrong: Treating this as an excuse to drop your core responsibilities. The bug's folly is grabbing indiscriminately, not carrying anything at all.
+
+### Lines to keep
+The heavier its back grows, the less it stops.
+Freed by pity, it crawls on and grabs as before.
+Tall in body and human in name, with an insect's mind.
+
+========================================================================
+## Liu Zongyuan · Plant it, then stop shaking the trunk
+URL: https://ourword.ai/en/i/liu-zongyuan/planting-trees/
+Source: Liu Zongyuan, Biography of Camel Guo, the Tree Planter
+Tags: Deep read, Liu Zongyuan, Anxious checking ruins what it means to protect
+
+Why watching closer makes the work worse. How Camel Guo kept every tree alive while anxious planters killed theirs.
+
+### Q: What actually happened?
+West of Chang'an lived a hunchbacked planter called Camel Guo, sought after by rich estates and orchard owners alike. Every tree he planted lived, grew tall, and bore fruit early. Asked for his secret, he said he only followed the tree's own nature: spread the roots, level the mound, keep the old soil, pack it firm. Once planted, do not touch it or fret over it; walk away and do not look back. Others did the opposite: out of anxious care they inspected morning and night, scratched the bark to test for life, and shook the trunk to check the roots, killing what they tried to guard.
+
+### The parts · Put the care into the planting, not the hovering
+Camel Guo was not negligent; he put all his precision into the four opening steps—roots, soil, mound, and firmness. Only after getting the setup right did he step back. Many managers invert this: they hand off vague work, then hover every hour once it starts.
+e.g. Before delegating a task, settle the goal, boundaries, and resources in one clear pass; then agree on check-in points and stay out of the way in between.
+
+### The parts · Scratching the bark is anxiety, not care
+The failing planters loved their trees too eagerly and worried too constantly. Checking at dawn, stroking at dusk, scratching bark, and shaking trunks tore the young roots loose. Every unscheduled status check feels like diligence to the manager, but pulls the builder out of deep work.
+e.g. Before sending an urgent message to ask how a task is going, ask whether you are helping the tree grow or shaking the trunk to calm your own nerves.
+
+### The parts · Answering inspections leaves no time to work
+Asked whether this applied to governing, Guo pointed to local officials who beat drums morning and night to urge farmers to plough, weave, and raise children. Common people had to drop their meals just to greet the inspectors, leaving no time to actually live or produce.
+e.g. Count the hours your team spends each week on status reports, sync meetings, and ad-hoc pings; cut the non-decision check-ins in half and watch output.
+
+### Q: How do I use it today?
+Where you are: Your team is capable and you watch closely, yet work slows down and comes back lifeless.
+Ask first: Did I set the roots and soil properly at the start, or am I shaking the trunk every day to quiet my own worry?
+Where it goes wrong: Reading 'leave it as if abandoned' as an excuse for lazy delegation. Guo could walk away only because he planted with full care first.
+
+### Lines to keep
+Follow a tree's heaven, and let its nature unfold.
+Plant it like a child; leave it as if abandoned.
+Called love, it harms; called worry, it becomes an enemy.
 
 ========================================================================
 ## Jesse Livermore · Sitting tight

@@ -925,4 +925,10 @@ QUOTE_ASKS = {
         "我再等等，等到的会是什么？",
     "francis-bacon/what-agrees":
         "别人说好的做法，我照做却不舒服。",
+
+    # 柳宗元
+    "liu-zongyuan/the-little-bug":
+        "我怎么越累越往身上揽？",
+    "liu-zongyuan/planting-trees":
+        "我盯得这么紧，怎么反而越管越乱？",
 }

@@ -50,6 +50,7 @@ SLUGS = {
     "司马光": "sima-guang",
     "贾谊": "jia-yi",
     "弗朗西斯·培根": "francis-bacon",
+    "柳宗元": "liu-zongyuan",
     "熊彼特": "schumpeter",
     "刘备": "liu-bei",
     "卡夫卡": "kafka",

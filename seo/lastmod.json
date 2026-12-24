@@ -352,8 +352,8 @@
   "h": "c6bc0d3daaf3d0e8"
  },
  "i/cao-can/": {
-  "d": "2026-12-09",
-  "h": "dde0eebd20b81da5"
+  "d": "2026-12-23",
+  "h": "9de6edb3f3e0e991"
  },
  "i/cao-can/keep-what-works/": {
   "d": "2026-12-03",
@@ -1647,6 +1647,18 @@
   "d": "2026-09-18",
   "h": "666f1e2dba1392ae"
  },
+ "i/liu-zongyuan/": {
+  "d": "2026-12-23",
+  "h": "5cba3dfba7417eb7"
+ },
+ "i/liu-zongyuan/planting-trees/": {
+  "d": "2026-12-23",
+  "h": "d229db2c382955db"
+ },
+ "i/liu-zongyuan/the-little-bug/": {
+  "d": "2026-12-24",
+  "h": "93acca981b441225"
+ },
  "i/livermore/": {
   "d": "2026-09-14",
   "h": "b574859dc9fd4c65"
@@ -2620,8 +2632,8 @@
   "h": "622fa072fb945c7a"
  },
  "i/tao-yuanming/": {
-  "d": "2026-10-09",
-  "h": "3546ac845adfbab0"
+  "d": "2026-12-23",
+  "h": "62ddbd0d8f02d769"
  },
  "i/tao-yuanming/begging-poem/": {
   "d": "2026-09-02",
@@ -2692,8 +2704,8 @@
   "h": "30484a2d8786db8a"
  },
  "i/thoreau/": {
-  "d": "2026-12-17",
-  "h": "65e992151d23f098"
+  "d": "2026-12-23",
+  "h": "48a9a701c1e3abc1"
  },
  "i/thoreau/count-enough/": {
   "d": "2026-11-05",

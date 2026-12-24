@@ -238,6 +238,7 @@ NAMES = {
     "kleinman": ("Arthur Kleinman", "Body and daily life"),
     "shi-tiesheng": ("Shi Tiesheng", "Body and daily life"),
     "tao-yuanming": ("Tao Yuanming", "Body and daily life"),
+    "liu-zongyuan": ("Liu Zongyuan", "Body and daily life"),
     # ── Family and relationships ──
     "cowan": ("Ruth Schwartz Cowan", "Family and relationships"),
     "lin-xiangru": ("Lin Xiangru", "Strategy and competition"),
